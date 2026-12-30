@@ -13,42 +13,57 @@
 </head>
 <body data-mode="simple" class="app-vector">
 <header id="topbar">
-  <span class="brand">Mosaic Paint</span>
-  <nav class="app-switch seg-btns expert" aria-label="Switch app" title="Vector: tiles as shapes. Raster: paint with pixels. Palettes are shared; copy and paste images between them.">
-    <a href="index.html" data-app="vector" aria-current="page">Vector</a><a href="raster.html" data-app="raster">Raster</a>
-  </nav>
-  <div id="mode-switch" class="seg-btns" title="Simple: only the drawing tools and the colors – for children and quick mosaics. Expert: everything">
-    <button data-mode="simple">Simple</button><button data-mode="expert">Expert</button>
+  <!-- what may scroll in a narrow window … -->
+  <div class="tb-main">
+    <span class="brand">Mosaic Paint</span>
+    <nav class="app-switch seg-btns expert" aria-label="Switch app" title="Vector: tiles as shapes. Raster: paint with pixels. Palettes are shared; copy and paste images between them.">
+      <a href="index.html" data-app="vector" aria-current="page">Vector</a><a href="raster.html" data-app="raster">Raster</a>
+    </nav>
+    <div id="mode-switch" class="seg-btns" title="Simple: only the drawing tools and the colors – for children and quick mosaics. Expert: everything">
+      <button data-mode="simple">Simple</button><button data-mode="expert">Expert</button>
+    </div>
+    <span class="sep"></span>
+    <div class="menu" id="menu-file">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu-file-list">File</button>
+      <div class="menu-pop" id="menu-file-list">
+        <button id="btn-new" title="New drawing">New</button>
+        <button id="btn-open" class="expert" title="Open SVG (Ctrl+O) – you can also drop a file on the canvas">Open…</button>
+        <button id="btn-examples" class="expert" title="Example projects to open">Examples…</button>
+        <button id="btn-save" title="Save SVG (Ctrl+S)">Save</button>
+        <button id="btn-saveas" class="expert" title="Save as (Ctrl+Shift+S)">Save as…</button>
+        <button id="btn-history" class="expert" title="Earlier versions of your drawing">History</button>
+        <button id="btn-install" class="expert" hidden title="Install as an app that also works offline">Install app</button>
+      </div>
+    </div>
+    <div class="menu" id="menu-export">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu-export-list">Export</button>
+      <div class="menu-pop" id="menu-export-list">
+        <button id="btn-png" title="Export a PNG image">PNG</button>
+        <button id="btn-copy-img" class="expert" title="Copy the drawing (or the selected shapes) as an image – paste it into the raster app or any other program (Ctrl+C)">Copy image</button>
+        <button id="btn-3d" class="expert" title="Export a 3D model for printing with filament changes – each color at its own height">3D…</button>
+        <button id="btn-print" class="expert" title="Print a real-size template with color numbers">Print…</button>
+        <button id="btn-layplan" class="expert" title="Split the mosaic into numbered panels and print a laying plan">Plan…</button>
+        <button id="btn-report" class="expert" title="Colors used, areas and a shopping list">Report</button>
+        <button id="btn-share" class="expert" title="Share the mosaic as a link">Share</button>
+      </div>
+    </div>
+    <select id="view-filter" class="expert" title="See the mosaic in black &amp; white or as color-blind people see it (screen only)"></select>
+    <button id="btn-contrast" class="expert" title="Mark tiles that blend into a neighbouring tile of another color">Contrast</button>
+    <span class="grow"></span>
+    <button id="btn-guide" class="icon" title="A short guide to the app" aria-label="Guide"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M7.7 7.8a2.4 2.4 0 1 1 3.3 2.2c-.6.3-1 .8-1 1.5v.5"/><circle cx="10" cy="14.4" r=".5" class="dot"/></svg></button>
+    <select id="lang-select" title="Language" aria-label="Language"></select>
   </div>
-  <span class="sep"></span>
-  <button id="btn-new" title="New drawing">New</button>
-  <button id="btn-open" class="expert" title="Open SVG (Ctrl+O) – you can also drop a file on the canvas">Open…</button>
-  <button id="btn-examples" class="expert" title="Example projects to open">Examples…</button>
-  <button id="btn-save" title="Save SVG (Ctrl+S)">Save</button>
-  <button id="btn-saveas" class="expert" title="Save as (Ctrl+Shift+S)">Save as…</button>
-  <button id="btn-png" title="Export a PNG image">PNG</button>
-  <button id="btn-3d" class="expert" title="Export a 3D model for printing with filament changes – each color at its own height">3D…</button>
-  <button id="btn-copy-img" class="expert" title="Copy the drawing (or the selected shapes) as an image – paste it into the raster app or any other program (Ctrl+C)">Copy image</button>
-  <button id="btn-print" class="expert" title="Print a real-size template with color numbers">Print…</button>
-  <button id="btn-layplan" class="expert" title="Split the mosaic into numbered panels and print a laying plan">Plan…</button>
-  <button id="btn-report" class="expert" title="Colors used, areas and a shopping list">Report</button>
-  <button id="btn-history" class="expert" title="Earlier versions of your drawing">History</button>
-  <button id="btn-share" class="expert" title="Share the mosaic as a link">Share</button>
-  <span class="sep"></span>
-  <button id="btn-undo" class="icon" title="Undo (Ctrl+Z)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5l-4 4 4 4"/><path d="M3.5 8.5h8.25a4.25 4.25 0 0 1 0 8.5H9"/></svg></button>
-  <button id="btn-redo" class="icon" title="Redo (Ctrl+Y)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5l4 4-4 4"/><path d="M16.5 8.5H8.25a4.25 4.25 0 0 0 0 8.5H11"/></svg></button>
-  <span class="sep"></span>
-  <button id="btn-zoomout" class="icon" title="Zoom out (-)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6l4.4 4.4M6 8.5h5"/></svg></button>
-  <span id="zoom-label">100%</span>
-  <button id="btn-zoomin" class="icon" title="Zoom in (+)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6l4.4 4.4M6 8.5h5M8.5 6v5"/></svg></button>
-  <button id="btn-fit" class="icon" title="Fit page (0)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5"/></svg></button>
-  <span class="sep"></span>
-  <select id="view-filter" class="expert" title="See the mosaic in black &amp; white or as color-blind people see it (screen only)"></select>
-  <button id="btn-contrast" class="expert" title="Mark tiles that blend into a neighbouring tile of another color">Contrast</button>
-  <button id="btn-guide" class="icon" title="A short guide to the app" aria-label="Guide"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M7.7 7.8a2.4 2.4 0 1 1 3.3 2.2c-.6.3-1 .8-1 1.5v.5"/><circle cx="10" cy="14.4" r=".5" class="dot"/></svg></button>
-  <select id="lang-select" title="Language" aria-label="Language"></select>
-  <button id="btn-install" class="expert" hidden title="Install as an app that also works offline">Install app</button>
-  <button id="btn-panel" class="icon" title="Show the side panel"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg></button>
+  <!-- … and what is always in reach -->
+  <div class="tb-keep">
+    <button id="btn-undo" class="icon" title="Undo (Ctrl+Z)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5l-4 4 4 4"/><path d="M3.5 8.5h8.25a4.25 4.25 0 0 1 0 8.5H9"/></svg></button>
+    <button id="btn-redo" class="icon" title="Redo (Ctrl+Y)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5l4 4-4 4"/><path d="M16.5 8.5H8.25a4.25 4.25 0 0 0 0 8.5H11"/></svg></button>
+    <span class="sep"></span>
+    <button id="btn-zoomout" class="icon" title="Zoom out (-)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6l4.4 4.4M6 8.5h5"/></svg></button>
+    <span id="zoom-label">100%</span>
+    <button id="btn-zoomin" class="icon" title="Zoom in (+)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6l4.4 4.4M6 8.5h5M8.5 6v5"/></svg></button>
+    <button id="btn-fit" class="icon" title="Fit page (0)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5"/></svg></button>
+    <button id="btn-panel" class="icon" title="Show the side panel"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg></button>
+  </div>
   <input type="file" id="file-input" accept=".svg,image/svg+xml" hidden>
 </header>
 

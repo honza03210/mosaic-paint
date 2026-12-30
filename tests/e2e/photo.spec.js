@@ -27,7 +27,7 @@ test('tiles are colored from the photo with the closest palette colors', async (
 test('report lists colors and replaces one everywhere', async ({ page }) => {
   await photoGrid(page);
   await page.click('#btn-autocolor');
-  await page.click('#btn-report');
+  await h.menu(page, '#btn-report');
   await expect(page.locator('#rep-table tbody tr')).toHaveCount(3);
   await expect(page.locator('#rep-summary')).toContainText('100 painted areas in 3 colors');
   await page.selectOption('#rep-table select[data-from="#457b9d"]', '#264653');
@@ -111,7 +111,7 @@ test('view filters, similar colors in the report and contrast marks (Expert)', a
     await h.setState(page, { fill: c });
     await h.click(page, { x, y: 500 });
   }
-  await page.click('#btn-report');
+  await h.menu(page, '#btn-report');
   await expect(page.locator('#rep-alike li')).toHaveCount(1);
   await expect(page.locator('#rep-alike li')).toContainText('#c8503c and #6e8c3c');
   await expect(page.locator('#rep-alike li')).toContainText('green-blind');

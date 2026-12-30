@@ -2351,9 +2351,9 @@ export const PL: Record<string, string> = {
   'Make a mosaic: draw the lines between the tiles, or fill an area with tiles, then paint each tile.':
     'Zrób mozaikę: narysuj linie między płytkami albo wypełnij obszar płytkami, potem pomaluj każdą płytkę.',
   'Pick a tool on the left: Line, Shapes and Circles draw, Tiles fills an area with tiles, Paint colors a tile when you click it.':
-    'Wybierz narzędzie po lewej: Linia, Kształty i Koła rysują, Płytki wypełniają obszar płytkami, Maluj koloruje płytkę, którą klikniesz.',
+    'Wybierz narzędzie po lewej: Linia, Kształty i Koła rysują, Płytki wypełniają obszar płytkami, Malowanie koloruje płytkę, którą klikniesz.',
   'Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.':
-    'Kliknij kolor, potem płytki narzędziem Maluj. Pomyłka? Strzałka u góry to cofnie.',
+    'Kliknij kolor, potem płytki narzędziem Malowanie. Pomyłka? Strzałka u góry to cofnie.',
   'Shapes':
     'Kształty',
   'Circles':
@@ -2462,18 +2462,18 @@ export const PL: Record<string, string> = {
     'Rozejrzyj się',
   'A ladybird is hiding in the meadow. Zoom in and find it!':
     'Na łące chowa się biedronka. Przybliż obrazek i znajdź ją!',
-  'Zoom in to see details, move around with the hand (or two fingers), and Fit shows the whole picture.':
-    'Przybliżenie pokazuje szczegóły, rączką (albo dwoma palcami) się przesuwasz, a Dopasuj pokazuje cały obraz.',
+  'Zoom in to see details, move around with the four arrows (or two fingers), and Fit shows the whole picture.':
+    'Powiększenie pokazuje szczegóły, czterema strzałkami (albo dwoma palcami) się przesuwasz, a Cały obraz pokazuje znów wszystko.',
   'Tap Zoom in to look closer.':
-    'Stuknij Przybliż, żeby przyjrzeć się z bliska.',
+    'Stuknij Powiększ, żeby przyjrzeć się z bliska.',
   'Spread two fingers on the picture to zoom in.':
     'Rozsuń dwa palce na obrazku, żeby go przybliżyć.',
-  'Tap the hand – it moves the picture.':
-    'Stuknij rączkę – przesuwa obrazek.',
+  'Tap the four arrows – they move the picture.':
+    'Stuknij cztery strzałki – przesuwają obrazek.',
   'Drag the picture until you find the ladybird.':
     'Przeciągaj obrazek, aż znajdziesz biedronkę.',
   'You found it! Now tap Fit to see the whole picture again.':
-    'Jest! Teraz stuknij Dopasuj, żeby znów zobaczyć cały obraz.',
+    'Jest! Teraz stuknij Cały obraz, żeby znów zobaczyć wszystko.',
   'Night sky':
     'Nocne niebo',
   'The night sky needs glowing stars. Paint them with a soft brush.':
@@ -2537,7 +2537,7 @@ export const PL: Record<string, string> = {
   'The Paint bucket fills a whole area at once. Tolerance decides how different the colors in it may be.':
     'Wiadro wypełnia cały obszar naraz. Tolerancja decyduje, jak bardzo mogą się w nim różnić kolory.',
   'Tap the Paint bucket.':
-    'Stuknij Wiadro.',
+    'Stuknij Wiadro z farbą.',
   'Tap the orange color.':
     'Stuknij pomarańczowy kolor.',
   'Tap inside the circle, the square and the triangle.':
@@ -2571,7 +2571,7 @@ export const PL: Record<string, string> = {
   'Tap 6 – a honeycomb cell has 6 sides.':
     'Stuknij 6 – komórka plastra ma 6 boków.',
   'Turn on Fill – the cells will be full of color.':
-    'Włącz Wypełnienie – komórki będą pełne koloru.',
+    'Włącz Wypełnij kolorem malowania – komórki będą pełne koloru.',
   'Drag from the middle of each cell outwards.':
     'Przeciągnij od środka każdej komórki na zewnątrz.',
   'Bubbles':
@@ -2585,7 +2585,7 @@ export const PL: Record<string, string> = {
   'Choose From center.':
     'Wybierz Od środka.',
   'Turn Fill off – a bubble is see-through.':
-    'Wyłącz Wypełnienie – bańka jest przezroczysta.',
+    'Wyłącz Wypełnij kolorem malowania – bańka jest przezroczysta.',
   'Turn Outline on.':
     'Włącz Obrys.',
   'Drag from the middle of each bubble to its edge.':
@@ -2657,7 +2657,7 @@ export const PL: Record<string, string> = {
   'Tap Clear – the sky disappears.':
     'Stuknij Wyczyść – niebo znika.',
   'Now take the Paint bucket.':
-    'Teraz weź Wiadro.',
+    'Teraz weź Wiadro z farbą.',
   'Tap the empty sky – a sunset!':
     'Stuknij puste niebo – zachód słońca!',
   'Name poster':
@@ -2782,4 +2782,22 @@ export const PL: Record<string, string> = {
     'Lekcje: poznaj każde narzędzie krok po kroku →',
   'Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.':
     'Lekcje (learn.html, link w przewodniku ? aplikacji rastrowej): 20 małych zadań, które uczą każdego narzędzia rastrowego, jednego po drugim. Świecąca ramka pokazuje, co stuknąć – narzędzie, jego ustawienie, część obrazka – a następny krok przychodzi sam. Narzędzie Krzywa pokazuje teraz suwak Rozmiar.',
+  'File':
+    'Plik',
+  'JPEG / WebP…':
+    'JPEG / WebP…',
+  'Brightness':
+    'Jasność',
+  'Saturation':
+    'Nasycenie',
+  'Sharpen':
+    'Wyostrz',
+  'Smooth noise':
+    'Wygładź szum',
+  'W':
+    'S',
+  'H':
+    'W',
+  'Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.':
+    'Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia.',
 };

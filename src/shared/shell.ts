@@ -9,6 +9,38 @@ export function initShell(stage: HTMLElement): void {
   ls.value = lang;
   ls.onchange = () => setLang(ls.value);
 
+  // ---- the File and Export menus -----------------------------------------------------------------
+  const menus = [...document.querySelectorAll<HTMLElement>('.menu')];
+  const openMenu = (m: HTMLElement | null) => {
+    for (const x of menus) {
+      x.classList.toggle('open', x === m);
+      x.querySelector('.menu-btn').setAttribute('aria-expanded', String(x === m));
+    }
+    if (!m) return;
+    // under its button (fixed: the bar it is in scrolls), inside the window
+    const r = m.querySelector('.menu-btn').getBoundingClientRect(), pop = m.querySelector<HTMLElement>('.menu-pop');
+    pop.style.top = r.bottom + 4 + 'px';
+    pop.style.left = Math.max(8, Math.min(r.left, innerWidth - pop.offsetWidth - 8)) + 'px';
+  };
+  for (const m of menus) {
+    const b = m.querySelector<HTMLElement>('.menu-btn'), items = () => [...m.querySelectorAll<HTMLElement>('.menu-pop button')].filter(x => x.getClientRects().length);
+    // (Safari doesn't focus a clicked button: the arrow keys and Escape need it)
+    b.onclick = () => { openMenu(m.classList.contains('open') ? null : m); b.focus(); };
+    m.querySelector('.menu-pop').addEventListener('click', () => openMenu(null));
+    m.addEventListener('keydown', (e) => {
+      if (!m.classList.contains('open') && e.key !== 'ArrowDown') return;
+      if (e.key === 'Escape') { openMenu(null); b.focus(); } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        if (!m.classList.contains('open')) openMenu(m);
+        const l = items(), i = l.indexOf(document.activeElement as HTMLElement);
+        l[(i + (e.key === 'ArrowDown' ? 1 : i < 0 ? 0 : -1) + l.length) % l.length]?.focus();
+      } else return;
+      e.preventDefault();
+      e.stopPropagation();
+    });
+  }
+  document.addEventListener('pointerdown', (e) => { if (!(e.target as Element).closest?.('.menu')) openMenu(null); }, true);
+  addEventListener('resize', () => openMenu(null));
+
   // ---- phone / tablet layout ------------------------------------------------------------------
   $('#btn-panel').onclick = () => document.body.classList.toggle('panel-open');
   // the slide-in panel starts below the top bar, so ☰ stays reachable to close it

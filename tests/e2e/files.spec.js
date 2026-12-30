@@ -60,23 +60,23 @@ test('history keeps versions that can be restored', async ({ page }) => {
   await h.open(page);
   await h.key(page, 'l');
   await h.drag(page, { x: 500, y: 0 }, { x: 500, y: 1000 });
-  await page.click('#btn-history');
+  await h.menu(page, '#btn-history');
   await page.click('#hist-save');
   await expect(page.locator('#hist-list .hist-row')).toHaveCount(1);
   await page.keyboard.press('Escape');
   await page.evaluate(() => MZ.loadSVGText('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"></svg>', { restore: true }));
   expect(await h.count(page, '#mz-shapes line')).toBe(0);
-  await page.click('#btn-history');
+  await h.menu(page, '#btn-history');
   await page.locator('#hist-list .hist-row button', { hasText: 'Restore' }).first().click();
   await expect.poll(() => h.count(page, '#mz-shapes line')).toBe(1);
 });
 
 test('history: each version shows its size and colors, can be named and pinned; pinned ones are never cleared', async ({ page }) => {
   await h.open(page, { doc: h.blank(300, 200, 'mm') });
-  await page.click('#btn-examples');
+  await h.menu(page, '#btn-examples');
   await page.click('[data-example=coaster]');
   await expect.poll(() => page.evaluate(() => MZ.allShapes().length)).toBe(100);
-  await page.click('#btn-history');
+  await h.menu(page, '#btn-history');
   await page.click('#hist-save');
   const row = page.locator('#hist-list .hist-row').first();
   // the coaster: 100 × 100 mm, five ring colors
@@ -105,7 +105,7 @@ test('print template: real size split over overlapping A4 sheets, with numbers a
   await h.key(page, 'b');
   await h.setState(page, { fill: '#e76f51' });
   await h.click(page, { x: 75, y: 75 });
-  await page.click('#btn-print');
+  await h.menu(page, '#btn-print');
   await page.selectOption('#print-paper', 'a4');
   await page.check('input[name=print-style][value=both]');
   await page.check('input[name=print-size][value=real]');
@@ -132,7 +132,7 @@ test('print template: real size split over overlapping A4 sheets, with numbers a
 
 test('fit-to-sheet printing makes a single page', async ({ page, context }) => {
   await h.open(page, { mode: 'expert', doc: h.blank(1000, 600, 'mm') });
-  await page.click('#btn-print');
+  await h.menu(page, '#btn-print');
   await page.check('input[name=print-size][value=fit]');
   await page.uncheck('#print-legend');
   await expect(page.locator('#print-info')).toContainText('One A4 sheet (landscape)');
@@ -151,7 +151,7 @@ test('laying plan: numbered panels, each at real size, with tiles per panel (Exp
     await h.setState(page, { fill: c });
     await h.click(page, { x, y: 25 });
   }
-  await page.click('#btn-layplan');
+  await h.menu(page, '#btn-layplan');
   await page.fill('#lp-w', '200');
   await page.fill('#lp-h', '150');
   await page.locator('#lp-h').dispatchEvent('change');

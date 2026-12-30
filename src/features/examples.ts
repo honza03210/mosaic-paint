@@ -51,6 +51,6 @@ initGuide(document.querySelector('#btn-guide'), () => MZ.state.mode === 'simple'
   { title: t('Welcome to Mosaic Paint'), text: t('Design a mosaic: draw lines or lay a tile pattern, then paint the tiles. Everything is measured in real millimetres.') },
   { title: t('Draw'), text: t('The tools are on the left: lines and shapes, the tile pattern, and the paint bucket that fills a tile with one click.'), target: '#tools' },
   { title: t('Colors'), text: t('Pick a color in the palette, then click tiles with the bucket. Palettes are shared with the raster app.'), target: '#palette' },
-  { title: t('When it is done'), text: t('Report gives a shopping list, 3D… a model to print, Share a link. Expert mode adds printing at real size and laying plans.'), target: '#btn-report' },
-  { title: t('Start from an example'), text: t('Not sure where to begin? Open an example. The ? button shows this guide again.'), target: '#btn-examples' },
+  { title: t('When it is done'), text: t('Report gives a shopping list, 3D… a model to print, Share a link. Expert mode adds printing at real size and laying plans.'), target: '#menu-export .menu-btn' },
+  { title: t('Start from an example'), text: t('Not sure where to begin? Open an example. The ? button shows this guide again.'), target: '#menu-file .menu-btn' },
 ], 'mz-guide-vector');

@@ -11,7 +11,7 @@ for (const app of ['raster.html', 'index.html']) {
     // (wider text than here – as on Linux – is what made it overflow)
     await page.addStyleTag({ content: '#topbar button { letter-spacing: .12em; }' });
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-    await page.locator('#topbar > button:visible').last().scrollIntoViewIfNeeded();
+    await page.locator('.tb-main > *:visible').last().scrollIntoViewIfNeeded();
     expect(await page.evaluate(() => [scrollX, document.querySelector('#stage').getBoundingClientRect().left >= 0])).toEqual([0, true]);
   });
 }

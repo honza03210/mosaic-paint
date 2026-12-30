@@ -10,6 +10,7 @@ test('loads cleanly in Simple mode; Expert reveals the extra tools', async ({ pa
   await expect(page.locator('#btn-print')).toBeHidden();
   await page.click('#mode-switch [data-mode=expert]');
   await expect(page.locator('[data-tool=knife]')).toBeVisible();
+  await page.click('#menu-export .menu-btn');
   await expect(page.locator('#btn-print')).toBeVisible();
   await page.click('#mode-switch [data-mode=simple]');
   await expect(page.locator('[data-tool=knife]')).toBeHidden();

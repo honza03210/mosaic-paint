@@ -9,10 +9,11 @@ import { spotlight, type Spotlight } from './engine.ts';
 import type { Ctx, Task } from './types.ts';
 
 const $ = <E extends HTMLElement = HTMLElement>(s: string) => document.querySelector<E>(s);
-const ICON: Record<string, string> = {
-  pan: '✋', brush: '🖌️', pencil: '✏️', eraser: '🧽', picker: '💧', bucket: '🪣', line: '📏', ngon: '⬡', ellipse: '⭕', curve: '〰️',
-  select: '⬚', text: '🔤', clone: '🌸', heal: '🩹', remove: '✨', blur: '🌫️', noise: '✳️', twist: '🌀',
-};
+/** The tools' own icons, from the editor's page – the picture on a card is the button to look for. */
+const icons = fetch('raster.html').then(r => r.text()).then((html) => {
+  const page = new DOMParser().parseFromString(html, 'text/html');
+  return (tool: string) => page.querySelector(`#tools [data-tool="${tool}"] svg`)?.cloneNode(true) as Node | undefined;
+}).catch(() => () => undefined);
 const KEY = 'mz-learn';
 const done = (): Set<string> => { try { return new Set(JSON.parse(lsGet(KEY) || '[]')); } catch { return new Set(); } };
 function markDone(id: string): void { const s = done(); s.add(id); lsSet(KEY, JSON.stringify([...s])); }
@@ -29,8 +30,9 @@ function renderCourse(): void {
     for (const task of TASKS.filter(k => k.unit === i + 1)) {
       const b = document.createElement('button');
       b.className = 'card' + (have.has(task.id) ? ' done' : '') + (task === next ? ' next' : '');
-      b.innerHTML = `<span class="card-icon" aria-hidden="true">${ICON[task.tool] || '★'}</span><span class="card-title"></span><span class="card-star" aria-hidden="true">${have.has(task.id) ? '⭐' : '☆'}</span>`;
+      b.innerHTML = `<span class="card-icon" aria-hidden="true"></span><span class="card-title"></span><span class="card-star" aria-hidden="true">${have.has(task.id) ? '⭐' : '☆'}</span>`;
       b.querySelector('.card-title').textContent = task.title;
+      void icons.then((of) => { const svg = of(task.tool); if (svg) b.querySelector('.card-icon').replaceChildren(svg); });
       b.setAttribute('aria-label', task.title + (have.has(task.id) ? ' – ' + t('done') : ''));
       b.onclick = () => start(task);
       sec.querySelector('.cards').append(b);

@@ -83,7 +83,7 @@ async function start(app: Editor, ready: Promise<void>): Promise<void> {
   post.className = 'primary';
   post.textContent = t('Post to the channel');
   post.title = t('Post the picture in this channel, as a reply to the message it came from');
-  document.querySelector('#btn-new').before(post);
+  document.querySelector('#menu-file').before(post);
   // the video compressor, for a video from the device (posting needs /compress-video or "Compress video" here)
   const channel = encodeURIComponent(sdk.channelId || '');
   const compress: CompressContext = {

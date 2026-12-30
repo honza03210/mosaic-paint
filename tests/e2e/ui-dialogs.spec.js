@@ -7,11 +7,11 @@ const { expect } = h;
 test('New asks in the page – for the raster image size, and before discarding a drawing', async ({ page }) => {
   await page.goto('raster.html');
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
-  await page.click('#btn-new');
+  await h.menu(page, '#btn-new');
   expect(await h.answer(page, '120 × 80')).toContain('Size of the new image');
   await expect.poll(() => page.evaluate(() => [RZ.doc.width, RZ.doc.height])).toEqual([120, 80]);
   // cancelled: nothing changes
-  await page.click('#btn-new');
+  await h.menu(page, '#btn-new');
   await h.answer(page, null, { cancel: true });
   expect(await page.evaluate(() => [RZ.doc.width, RZ.doc.height])).toEqual([120, 80]);
 
@@ -19,10 +19,10 @@ test('New asks in the page – for the raster image size, and before discarding 
   await h.open(page);
   await h.key(page, 'l');
   await h.drag(page, { x: 100, y: 100 }, { x: 900, y: 100 });
-  await page.click('#btn-new');
+  await h.menu(page, '#btn-new');
   expect(await h.answer(page, null, { cancel: true })).toContain('Discard unsaved changes');
   expect(await h.count(page, '#mz-shapes line')).toBe(1);
-  await page.click('#btn-new');
+  await h.menu(page, '#btn-new');
   await h.answer(page);
   await expect.poll(() => h.count(page, '#mz-shapes line')).toBe(0);
 });

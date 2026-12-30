@@ -9813,7 +9813,7 @@
     post.className = "primary";
     post.textContent = t("Post to the channel");
     post.title = t("Post the picture in this channel, as a reply to the message it came from");
-    document.querySelector("#btn-new").before(post);
+    document.querySelector("#menu-file").before(post);
     const channel = encodeURIComponent(sdk.channelId || "");
     const compress = {
       t,

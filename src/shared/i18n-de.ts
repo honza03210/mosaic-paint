@@ -2462,18 +2462,18 @@ export const DE: Record<string, string> = {
     'Schau dich um',
   'A ladybird is hiding in the meadow. Zoom in and find it!':
     'Auf der Wiese versteckt sich ein Marienkäfer. Zoome hinein und finde ihn!',
-  'Zoom in to see details, move around with the hand (or two fingers), and Fit shows the whole picture.':
-    'Mit Zoomen siehst du Details, mit der Hand (oder zwei Fingern) bewegst du dich, und Einpassen zeigt das ganze Bild.',
+  'Zoom in to see details, move around with the four arrows (or two fingers), and Fit shows the whole picture.':
+    'Mit Zoomen siehst du Details, mit den vier Pfeilen (oder zwei Fingern) bewegst du dich, und Ganzes Bild zeigt wieder alles.',
   'Tap Zoom in to look closer.':
     'Tippe auf Vergrößern, um genauer hinzusehen.',
   'Spread two fingers on the picture to zoom in.':
     'Zieh zwei Finger auf dem Bild auseinander, um hineinzuzoomen.',
-  'Tap the hand – it moves the picture.':
-    'Tippe auf die Hand – sie verschiebt das Bild.',
+  'Tap the four arrows – they move the picture.':
+    'Tippe auf die vier Pfeile – sie verschieben das Bild.',
   'Drag the picture until you find the ladybird.':
     'Zieh das Bild, bis du den Marienkäfer findest.',
   'You found it! Now tap Fit to see the whole picture again.':
-    'Gefunden! Tippe jetzt auf Einpassen, um wieder das ganze Bild zu sehen.',
+    'Gefunden! Tippe jetzt auf Ganzes Bild, dann siehst du wieder alles.',
   'Night sky':
     'Nachthimmel',
   'The night sky needs glowing stars. Paint them with a soft brush.':
@@ -2571,7 +2571,7 @@ export const DE: Record<string, string> = {
   'Tap 6 – a honeycomb cell has 6 sides.':
     'Tippe auf 6 – eine Wabenzelle hat 6 Seiten.',
   'Turn on Fill – the cells will be full of color.':
-    'Schalte Füllen ein – die Zellen werden voller Farbe.',
+    'Schalte Mit der Malfarbe füllen ein – die Zellen werden voller Farbe.',
   'Drag from the middle of each cell outwards.':
     'Zieh von der Mitte jeder Zelle nach außen.',
   'Bubbles':
@@ -2579,15 +2579,15 @@ export const DE: Record<string, string> = {
   'Blow 3 round soap bubbles – just the outline, you can see through them.':
     'Puste 3 runde Seifenblasen – nur der Rand, man kann durch sie hindurchsehen.',
   'The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.':
-    'Die Ellipse zeichnet Kreise und Ovale. Von der Mitte beginnt in der Mitte; Füllen und Umriss bestimmen, wie sie aussieht.',
+    'Die Ellipse zeichnet Kreise und Ovale. Vom Mittelpunkt beginnt in der Mitte; Füllung und Kontur bestimmen, wie sie aussieht.',
   'Tap the Ellipse tool.':
     'Tippe auf das Ellipsen-Werkzeug.',
   'Choose From center.':
-    'Wähl Von der Mitte.',
+    'Wähl Vom Mittelpunkt.',
   'Turn Fill off – a bubble is see-through.':
-    'Schalte Füllen aus – eine Seifenblase ist durchsichtig.',
+    'Schalte Mit der Malfarbe füllen aus – eine Seifenblase ist durchsichtig.',
   'Turn Outline on.':
-    'Schalte den Umriss ein.',
+    'Schalte die Kontur ein.',
   'Drag from the middle of each bubble to its edge.':
     'Zieh von der Mitte jeder Seifenblase bis zu ihrem Rand.',
   'Snake':
@@ -2675,7 +2675,7 @@ export const DE: Record<string, string> = {
   'Make the letters big: Size 60.':
     'Mach die Buchstaben groß: Größe 60.',
   'Turn on Outline.':
-    'Schalte den Umriss ein.',
+    'Schalte die Kontur ein.',
   'Tap Done.':
     'Tippe auf Fertig.',
   'Drag your name into the banner.':
@@ -2782,4 +2782,22 @@ export const DE: Record<string, string> = {
     'Lektionen: Lerne jedes Werkzeug Schritt für Schritt →',
   'Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.':
     'Lektionen (learn.html, verlinkt im ?-Leitfaden der Raster-App): 20 kleine Aufgaben, die jedes Raster-Werkzeug beibringen, eins nach dem anderen. Ein leuchtender Rahmen zeigt, was du als Nächstes antippst – das Werkzeug, seine Einstellung, den Teil des Bildes – und der nächste Schritt kommt von selbst. Das Kurven-Werkzeug zeigt jetzt den Größe-Regler.',
+  'File':
+    'Datei',
+  'JPEG / WebP…':
+    'JPEG / WebP…',
+  'Brightness':
+    'Helligkeit',
+  'Saturation':
+    'Sättigung',
+  'Sharpen':
+    'Schärfen',
+  'Smooth noise':
+    'Rauschen glätten',
+  'W':
+    'B',
+  'H':
+    'H',
+  'Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.':
+    'Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt.',
 };

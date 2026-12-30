@@ -48,22 +48,23 @@ test('the raster app has it too (the palettes are shared)', async ({ page }) => 
 });
 
 /** Every bit of text a person can see – in the page, tooltips and labels. */
-const visibleTexts = (page) => page.evaluate(() => {
+const visibleTexts = (page, within = 'body') => page.evaluate((within) => {
   const out = new Set();
   const seen = (el) => !!(el.offsetParent || el.getClientRects().length) && getComputedStyle(el).visibility !== 'hidden';
   const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+    if (!n.parentElement?.closest(within)) continue;
     const s = n.textContent.trim();
     if (s && n.parentElement && !n.parentElement.closest('script,style,svg,#lang-select,select') && seen(n.parentElement)) out.add(s);
   }
   for (const el of document.querySelectorAll('[title],[aria-label],[placeholder]')) {
-    if (!seen(el) || el.closest('#lang-select')) continue;
+    if (!seen(el) || el.closest('#lang-select') || !el.closest(within)) continue;
     for (const a of ['title', 'aria-label', 'placeholder']) { const v = el.getAttribute(a); if (v) out.add(v.trim()); }
   }
   return [...out];
-});
+}, within);
 // the same in every language: names, codes, numbers, symbols
-const SAME = /^(PNG|SVG|JPEG|WebP|CSV|ORA|3D…|Mosaic Paint|Mosaic Paint Raster|Expert|OK|Raster|mm|cm|in|px|%|[\d\s.,:%°×#+\-–…()/]*|v[\d.]+|[A-Z]|.{0,2}|Ctrl\+.*|#[0-9a-f]{6}.*|#\d+ #[0-9a-f]{6}.*|https?:.*|.*#[0-9a-f]{6}, .*|[\d.]+ MB|[A-Z]( [A-Z])+|Alt|Del|Shift(\+[A-Z])?|Enter \/ Esc|\[ \]|[⟲⟳] 90°)$/i;
+const SAME = /^(PNG|SVG|STL|Detail|JPEG|WebP|CSV|ORA|3D…|Mosaic Paint|Mosaic Paint Raster|Expert|OK|Raster|mm|cm|in|px|%|[\d\s.,:%°×#+\-–…()/]*|v[\d.]+|[A-Z]|.{0,2}|Ctrl\+.*|#[0-9a-f]{6}.*|#\d+ #[0-9a-f]{6}.*|https?:.*|.*#[0-9a-f]{6}, .*|[\d.]+ MB|[A-Z]( [A-Z])+|Alt|Del|Shift(\+[A-Z])?|Enter \/ Esc|\[ \]|[⟲⟳] 90°)$/i;
 
 for (const [app, url, ready] of [['vector', 'index.html', 'MZ'], ['raster', 'raster.html', 'RZ']]) {
   for (const mode of ['simple', 'expert']) {
@@ -83,4 +84,30 @@ for (const [app, url, ready] of [['vector', 'index.html', 'MZ'], ['raster', 'ras
       expect(left).toEqual([]);
     });
   }
+}
+
+// the dialogs too: their labels are often put together in code, where a missing translation doesn't show
+const DIALOGS = {
+  vector: ['#btn-3d', '#btn-examples', '#btn-report', '#btn-history', '#btn-print', '#btn-layplan', '#btn-share', '.pal-row ~ * [data-pal-setup] >> visible=true', '#btn-choose-color'],
+  raster: ['#btn-adjust-top', '#btn-mosaic', '#btn-3d', '#btn-examples', '#btn-report', '#btn-history', '#btn-print', '#btn-export', '#btn-share', '#btn-choose-color'],
+};
+for (const [app, url, ready] of [['vector', 'index.html', 'MZ'], ['raster', 'raster.html', 'RZ']]) {
+  test(`${app} app: the dialogs are in Czech too`, async ({ page }) => {
+    const texts = {};
+    for (const lang of ['en', 'cs']) {
+      texts[lang] = {};
+      await page.addInitScript((l) => localStorage.setItem('mz-lang', l), lang);
+      await page.goto(url);
+      await page.waitForFunction((r) => window[r] && window[r].ready, ready);
+      await page.evaluate((r) => window[r].setMode('expert'), ready);
+      for (const id of DIALOGS[app]) {
+        await h.menu(page, id);
+        await page.waitForTimeout(150);
+        texts[lang][id] = await visibleTexts(page, 'dialog[open]');
+        await page.evaluate(() => { for (const d of document.querySelectorAll('dialog[open]')) d.close(); });
+      }
+    }
+    const left = DIALOGS[app].flatMap(id => texts.cs[id].filter(s => texts.en[id].includes(s) && !SAME.test(s)).map(s => id + ': ' + s));
+    expect(left).toEqual([]);
+  });
 }

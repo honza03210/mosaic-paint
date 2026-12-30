@@ -19,7 +19,7 @@ for (const [name, url, open] of [
   await h.expert(page);
     await page.goto(url);
     await ready(page);
-    if (open) { await page.click(open); await page.waitForTimeout(600); }
+    if (open) { await h.menu(page, open); await page.waitForTimeout(600); }
     expect(await problems(page)).toEqual([]);
   });
 }
@@ -36,7 +36,7 @@ test('buttons that show only a symbol are named by their tooltip', async ({ page
   await page.goto('index.html');
   await ready(page);
   await expect(page.locator('#btn-undo')).toHaveAttribute('aria-label', 'Undo (Ctrl+Z)');
-  await page.click('#btn-3d');
+  await h.menu(page, '#btn-3d');
   await expect(page.locator('#m3-order .m3-row')).toHaveCount(0); // a blank drawing: nothing to order
   await expect(page.locator('#dlg-3d .dlg-head button')).toHaveAttribute('aria-label', 'Close');
 });

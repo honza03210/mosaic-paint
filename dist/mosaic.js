@@ -881,9 +881,9 @@
     "Use this color": "Použít tuto barvu",
     "Choose…": "Vybrat…",
     "Choose any color: a color area, a hue slider and a color code": "Vyberte libovolnou barvu: barevná plocha, posuvník odstínu a kód barvy",
-    "Fill color – used by the paint bucket. Click to choose any color": "Barva výplně – používá ji kyblík. Kliknutím vyberete libovolnou barvu",
+    "Fill color – used by the paint bucket. Click to choose any color": "Barva výplně – používá ji kbelík. Kliknutím vyberete libovolnou barvu",
     "Stroke color – used for new lines and polygons. Click to choose any color": "Barva čáry – pro nové čáry a mnohoúhelníky. Kliknutím vyberete libovolnou barvu",
-    "Paint color – brush, pencil, lines, polygons and the bucket. Click to choose any color": "Barva malby – štětec, tužka, čáry, mnohoúhelníky a kyblík. Kliknutím vyberete libovolnou barvu",
+    "Paint color – brush, pencil, lines, polygons and the bucket. Click to choose any color": "Barva malby – štětec, tužka, čáry, mnohoúhelníky a kbelík. Kliknutím vyberete libovolnou barvu",
     "Outline color – the outline of polygons. Click to choose any color": "Barva obrysu – obrys mnohoúhelníků. Kliknutím vyberete libovolnou barvu",
     "Choose any color: a color area, a hue slider and a color code (Choose… under the palette, or click the current colors).": "Vyberte libovolnou barvu: barevná plocha, posuvník odstínu a kód barvy (Vybrat… pod paletou, nebo klikněte na aktuální barvy).",
     "Inside Discord: New, Save as, renaming and the other questions work (they are asked in the page now), and switching between the apps keeps the Post button.": "V Discordu: Nový, Uložit jako, přejmenování a další otázky fungují (ptají se teď přímo na stránce) a přepínání mezi aplikacemi zachová tlačítko pro odeslání.",
@@ -918,7 +918,7 @@
     "Colors adjusted.": "Barvy upraveny.",
     "Heal": "Retuš",
     "Adjust colors…": "Upravit barvy…",
-    "Select, Brush, Pencil, Eraser, Clone, Heal, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Čára, Mnohoúhelník, Elipsa, Křivka, Kyblík, Kapátko, Posun",
+    "Select, Brush, Pencil, Eraser, Clone, Heal, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Čára, Mnohoúhelník, Elipsa, Křivka, Kbelík, Kapátko, Posun",
     "Heal – like Clone, but the copy takes the color and light of the place you paint: for blemishes, spots and scratches (J)": "Retuš – jako Klonování, ale kopie převezme barvu a světlo místa, kam malujete: na skvrny, tečky a škrábance (J)",
     "Brightness, contrast, saturation, levels, sharpening and noise smoothing – for the selection or the whole image": "Jas, kontrast, sytost, úrovně, doostření a vyhlazení šumu – pro výběr nebo celý obrázek",
     "Photo fixes in the raster app: Adjust colors… – brightness, contrast, saturation, levels with Auto, sharpening and noise smoothing, previewed live (hold Before to compare).": "Úpravy fotek v rastrové aplikaci: Upravit barvy… – jas, kontrast, sytost, úrovně s tlačítkem Automaticky, doostření a vyhlazení šumu, s živým náhledem (podržením Předtím porovnáte).",
@@ -940,7 +940,7 @@
     "Surroundings (built in)": "Okolí (vestavěné)",
     "AI (add-on)": "AI (doplněk)",
     "Fill from surroundings": "Vyplnit z okolí",
-    "Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Odstranit, Čára, Mnohoúhelník, Elipsa, Křivka, Kyblík, Kapátko, Posun",
+    "Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Odstranit, Čára, Mnohoúhelník, Elipsa, Křivka, Kbelík, Kapátko, Posun",
     "Shift / Alt + select": "Shift / Alt + výběr",
     "Add to / take away from the selection": "Přidat k výběru / ubrat z výběru",
     "Remove – paint over something to make it disappear: it is filled from the picture around it (R)": "Odstranit – přemalujte něco, aby to zmizelo: vyplní se to z okolního obrázku (R)",
@@ -977,7 +977,7 @@
     "Tap where to copy from (or Alt+click), then paint over the spot – it blends in when you lift": "Klepněte, odkud kopírovat (nebo Alt+klik), pak přemalujte místo – po zvednutí splyne",
     "Paint over what should disappear – it is filled from the surroundings when you lift": "Přemalujte, co má zmizet – po zvednutí se vyplní z okolí",
     "Tap to add text · drag it into place · tap it to edit · Enter places it": "Klepnutím přidáte text · přetáhněte ho na místo · klepnutím ho upravíte · Enter ho umístí",
-    "Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Blur, Noise, Twist, Text, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Odstranit, Rozmazání, Šum, Zkroucení, Text, Čára, Mnohoúhelník, Elipsa, Křivka, Kyblík, Kapátko, Posun",
+    "Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Blur, Noise, Twist, Text, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Odstranit, Rozmazání, Šum, Zkroucení, Text, Čára, Mnohoúhelník, Elipsa, Křivka, Kbelík, Kapátko, Posun",
     "Text – tap to type; fonts, outline, shadow and curved text (T)": "Text – klepněte a pište; písma, obrys, stín a zakřivený text (T)",
     "Text tool in the raster app (T): any font (also the installed ones, where the browser lists them), size, bold, italic, alignment, outline, shadow and curved text. It floats until placed – drag it, tap it to edit.": "Nástroj Text v rastrové aplikaci (T): libovolné písmo (i nainstalovaná, kde je prohlížeč umí zobrazit), velikost, tučné, kurzíva, zarovnání, obrys, stín a zakřivený text. Do umístění plave nad obrázkem – přetáhněte ho, klepnutím upravíte.",
     "The AI could not start in this browser.": "AI se v tomto prohlížeči nepodařilo spustit.",
@@ -1182,8 +1182,8 @@
     "Click inside an area to fill it with tiles": "Klikni dovnitř plochy a vyplň ji dlaždicemi",
     "Pick a color, then click a tile to paint it – or drag across many tiles": "Vyber barvu a klikni na dlaždici, aby se vybarvila – nebo táhni přes víc dlaždic",
     "Make a mosaic: draw the lines between the tiles, or fill an area with tiles, then paint each tile.": "Udělej si mozaiku: nakresli čáry mezi dlaždicemi nebo vyplň plochu dlaždicemi, pak každou dlaždici vybarvi.",
-    "Pick a tool on the left: Line, Shapes and Circles draw, Tiles fills an area with tiles, Paint colors a tile when you click it.": "Vlevo vyber nástroj: Čára, Tvary a Kruhy kreslí, Dlaždice vyplní plochu dlaždicemi, Barva vybarví dlaždici, na kterou klikneš.",
-    "Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.": "Klikni na barvu a pak na dlaždice s nástrojem Barva. Spletl ses? Šipka nahoře to vrátí.",
+    "Pick a tool on the left: Line, Shapes and Circles draw, Tiles fills an area with tiles, Paint colors a tile when you click it.": "Vlevo vyber nástroj: Čára, Tvary a Kruhy kreslí, Dlaždice vyplní plochu dlaždicemi, Malování vybarví dlaždici, na kterou klikneš.",
+    "Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.": "Klikni na barvu a pak na dlaždice s nástrojem Malování. Chybička? Šipka nahoře to vrátí.",
     "Shapes": "Tvary",
     "Circles": "Kruhy",
     "Small tiles": "Malé dlaždice",
@@ -1211,7 +1211,7 @@
     "Clear palette": "Vymazat paletu",
     "Choose any color and add it to the palette": "Vybrat libovolnou barvu a přidat ji do palety",
     "Remove all colors from the palette": "Odebrat z palety všechny barvy",
-    "Picking one color (a swatch without Shift) switches the color mix off – the bucket paints with that color. The Mix colors switch shows in Simple mode too, and so do ＋ Add a color and Clear palette.": "Výběr jedné barvy (vzorník bez Shiftu) vypne míchání barev – kyblík maluje touto barvou. Přepínač Míchat barvy je i v jednoduchém režimu, stejně jako ＋ Přidat barvu a Vymazat paletu.",
+    "Picking one color (a swatch without Shift) switches the color mix off – the bucket paints with that color. The Mix colors switch shows in Simple mode too, and so do ＋ Add a color and Clear palette.": "Výběr jedné barvy (vzorník bez Shiftu) vypne míchání barev – kbelík maluje touto barvou. Přepínač Míchat barvy je i v jednoduchém režimu, stejně jako ＋ Přidat barvu a Vymazat paletu.",
     "Set up the palette": "Nastavit paletu",
     "Copy colors on any website – a palette site, color codes, a list – and paste them here (Ctrl+V). Every color found shows below; click one to leave it out.": "Zkopíruj barvy na jakékoli webové stránce – na webu s paletami, kódy barev, seznam – a vlož je sem (Ctrl+V). Každá nalezená barva se ukáže níže; kliknutím ji vynecháš.",
     "Paste from clipboard": "Vložit ze schránky",
@@ -1238,12 +1238,12 @@
     "Next: {title}": "Další: {title}",
     "Look around": "Rozhlédni se",
     "A ladybird is hiding in the meadow. Zoom in and find it!": "Na louce se schovává beruška. Přibliž si obrázek a najdi ji!",
-    "Zoom in to see details, move around with the hand (or two fingers), and Fit shows the whole picture.": "Přiblížením uvidíš detaily, ručičkou (nebo dvěma prsty) se posouváš a Přizpůsobit ukáže celý obrázek.",
+    "Zoom in to see details, move around with the four arrows (or two fingers), and Fit shows the whole picture.": "Přiblížením uvidíš detaily, čtyřmi šipkami (nebo dvěma prsty) se posouváš a Celý obrázek ukáže zase všechno.",
     "Tap Zoom in to look closer.": "Klepni na Přiblížit a podívej se blíž.",
     "Spread two fingers on the picture to zoom in.": "Roztáhni dva prsty na obrázku a přiblížíš ho.",
-    "Tap the hand – it moves the picture.": "Klepni na ručičku – posouvá obrázek.",
+    "Tap the four arrows – they move the picture.": "Klepni na čtyři šipky – posouvají obrázek.",
     "Drag the picture until you find the ladybird.": "Táhni obrázek, dokud nenajdeš berušku.",
-    "You found it! Now tap Fit to see the whole picture again.": "Máš ji! Teď klepni na Přizpůsobit a uvidíš zase celý obrázek.",
+    "You found it! Now tap Fit to see the whole picture again.": "Máš ji! Teď klepni na Celý obrázek a uvidíš ho zase celý.",
     "Night sky": "Noční obloha",
     "The night sky needs glowing stars. Paint them with a soft brush.": "Noční obloha potřebuje zářící hvězdy. Namaluj je měkkým štětcem.",
     "The Brush paints soft lines. Size makes it bigger, and the Soft tip makes it glow at the edges.": "Štětec maluje měkké čáry. Velikost ho zvětší a měkký hrot ho na okrajích rozzáří.",
@@ -1274,8 +1274,8 @@
     "Paint the white feather purple.": "Namaluj bílé pero fialově.",
     "Color the comic": "Vybarvi komiks",
     "Fill the shapes with color – one tap each.": "Vyplň tvary barvou – každý jedním klepnutím.",
-    "The Paint bucket fills a whole area at once. Tolerance decides how different the colors in it may be.": "Kyblík vyplní celou plochu najednou. Tolerance určuje, jak moc se v ní můžou barvy lišit.",
-    "Tap the Paint bucket.": "Klepni na Kyblík.",
+    "The Paint bucket fills a whole area at once. Tolerance decides how different the colors in it may be.": "Kbelík vyplní celou plochu najednou. Tolerance určuje, jak moc se v ní můžou barvy lišit.",
+    "Tap the Paint bucket.": "Klepni na Kbelík.",
     "Tap the orange color.": "Klepni na oranžovou barvu.",
     "Tap inside the circle, the square and the triangle.": "Klepni dovnitř kruhu, čtverce a trojúhelníku.",
     "This box is shaded. Slide Tolerance up to 60 or more.": "Tenhle obdélník je stínovaný. Posuň Toleranci na 60 nebo víc.",
@@ -1292,14 +1292,14 @@
     "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Mnohoúhelník kreslí tvary s tolika stranami, kolik zvolíš – vyplněné, obtažené nebo obojí.",
     "Tap the Polygon tool.": "Klepni na nástroj Mnohoúhelník.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Klepni na 6 – buňka plástve má 6 stran.",
-    "Turn on Fill – the cells will be full of color.": "Zapni Výplň – buňky budou plné barvy.",
+    "Turn on Fill – the cells will be full of color.": "Zapni Vyplnit barvou malování – buňky budou plné barvy.",
     "Drag from the middle of each cell outwards.": "Táhni od středu každé buňky ven.",
     "Bubbles": "Bubliny",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Vyfoukni 3 kulaté mýdlové bubliny – jen obrys, je skrz ně vidět.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa kreslí kruhy a ovály. Od středu začíná uprostřed; Výplň a Obrys určují, jak vypadá.",
+    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa kreslí kruhy a ovály. Ze středu začíná uprostřed; výplň a obrys určují, jak vypadá.",
     "Tap the Ellipse tool.": "Klepni na nástroj Elipsa.",
-    "Choose From center.": "Vyber Od středu.",
-    "Turn Fill off – a bubble is see-through.": "Vypni Výplň – bublina je průhledná.",
+    "Choose From center.": "Vyber Ze středu.",
+    "Turn Fill off – a bubble is see-through.": "Vypni Vyplnit barvou malování – bublina je průhledná.",
     "Turn Outline on.": "Zapni Obrys.",
     "Drag from the middle of each bubble to its edge.": "Táhni od středu každé bubliny k jejímu okraji.",
     "Snake": "Had",
@@ -1335,7 +1335,7 @@
     "Choose the Wand – it picks one color.": "Vyber Hůlku – vybere jednu barvu.",
     "Tap the blue sky.": "Klepni na modrou oblohu.",
     "Tap Clear – the sky disappears.": "Klepni na Vymazat – obloha zmizí.",
-    "Now take the Paint bucket.": "Teď vezmi Kyblík.",
+    "Now take the Paint bucket.": "Teď vezmi Kbelík.",
     "Tap the empty sky – a sunset!": "Klepni na prázdnou oblohu – západ slunce!",
     "Name poster": "Plakát se jménem",
     "Write your name on the green banner.": "Napiš své jméno na zelený pruh.",
@@ -1397,7 +1397,16 @@
     "Start this task again": "Začít tento úkol znovu",
     "Mosaic Paint Raster": "Mosaic Paint Raster",
     "Lessons: learn every tool step by step →": "Lekce: nauč se každý nástroj krok za krokem →",
-    "Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.": "Lekce (learn.html, odkaz je v průvodci ? v rastrové aplikaci): 20 malých úkolů, které naučí každý rastrový nástroj, jeden po druhém. Zářící rámeček ukazuje, na co klepnout – nástroj, jeho nastavení, část obrázku – a další krok přijde sám. Nástroj Křivka teď ukazuje posuvník Velikost."
+    "Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.": "Lekce (learn.html, odkaz je v průvodci ? v rastrové aplikaci): 20 malých úkolů, které naučí každý rastrový nástroj, jeden po druhém. Zářící rámeček ukazuje, na co klepnout – nástroj, jeho nastavení, část obrázku – a další krok přijde sám. Nástroj Křivka teď ukazuje posuvník Velikost.",
+    "File": "Soubor",
+    "JPEG / WebP…": "JPEG / WebP…",
+    "Brightness": "Jas",
+    "Saturation": "Sytost",
+    "Sharpen": "Doostřit",
+    "Smooth noise": "Vyhladit šum",
+    "W": "Š",
+    "H": "V",
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady."
   };
 
   // src/shared/i18n-de.ts
@@ -2633,12 +2642,12 @@
     "Next: {title}": "Weiter: {title}",
     "Look around": "Schau dich um",
     "A ladybird is hiding in the meadow. Zoom in and find it!": "Auf der Wiese versteckt sich ein Marienkäfer. Zoome hinein und finde ihn!",
-    "Zoom in to see details, move around with the hand (or two fingers), and Fit shows the whole picture.": "Mit Zoomen siehst du Details, mit der Hand (oder zwei Fingern) bewegst du dich, und Einpassen zeigt das ganze Bild.",
+    "Zoom in to see details, move around with the four arrows (or two fingers), and Fit shows the whole picture.": "Mit Zoomen siehst du Details, mit den vier Pfeilen (oder zwei Fingern) bewegst du dich, und Ganzes Bild zeigt wieder alles.",
     "Tap Zoom in to look closer.": "Tippe auf Vergrößern, um genauer hinzusehen.",
     "Spread two fingers on the picture to zoom in.": "Zieh zwei Finger auf dem Bild auseinander, um hineinzuzoomen.",
-    "Tap the hand – it moves the picture.": "Tippe auf die Hand – sie verschiebt das Bild.",
+    "Tap the four arrows – they move the picture.": "Tippe auf die vier Pfeile – sie verschieben das Bild.",
     "Drag the picture until you find the ladybird.": "Zieh das Bild, bis du den Marienkäfer findest.",
-    "You found it! Now tap Fit to see the whole picture again.": "Gefunden! Tippe jetzt auf Einpassen, um wieder das ganze Bild zu sehen.",
+    "You found it! Now tap Fit to see the whole picture again.": "Gefunden! Tippe jetzt auf Ganzes Bild, dann siehst du wieder alles.",
     "Night sky": "Nachthimmel",
     "The night sky needs glowing stars. Paint them with a soft brush.": "Der Nachthimmel braucht leuchtende Sterne. Mal sie mit einem weichen Pinsel.",
     "The Brush paints soft lines. Size makes it bigger, and the Soft tip makes it glow at the edges.": "Der Pinsel malt weiche Linien. Die Größe macht ihn größer, und die weiche Spitze lässt ihn an den Rändern leuchten.",
@@ -2687,15 +2696,15 @@
     "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Das Vieleck zeichnet Formen mit so vielen Seiten, wie du wählst – gefüllt, umrandet oder beides.",
     "Tap the Polygon tool.": "Tippe auf das Vieleck-Werkzeug.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Tippe auf 6 – eine Wabenzelle hat 6 Seiten.",
-    "Turn on Fill – the cells will be full of color.": "Schalte Füllen ein – die Zellen werden voller Farbe.",
+    "Turn on Fill – the cells will be full of color.": "Schalte Mit der Malfarbe füllen ein – die Zellen werden voller Farbe.",
     "Drag from the middle of each cell outwards.": "Zieh von der Mitte jeder Zelle nach außen.",
     "Bubbles": "Seifenblasen",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Puste 3 runde Seifenblasen – nur der Rand, man kann durch sie hindurchsehen.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Die Ellipse zeichnet Kreise und Ovale. Von der Mitte beginnt in der Mitte; Füllen und Umriss bestimmen, wie sie aussieht.",
+    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Die Ellipse zeichnet Kreise und Ovale. Vom Mittelpunkt beginnt in der Mitte; Füllung und Kontur bestimmen, wie sie aussieht.",
     "Tap the Ellipse tool.": "Tippe auf das Ellipsen-Werkzeug.",
-    "Choose From center.": "Wähl Von der Mitte.",
-    "Turn Fill off – a bubble is see-through.": "Schalte Füllen aus – eine Seifenblase ist durchsichtig.",
-    "Turn Outline on.": "Schalte den Umriss ein.",
+    "Choose From center.": "Wähl Vom Mittelpunkt.",
+    "Turn Fill off – a bubble is see-through.": "Schalte Mit der Malfarbe füllen aus – eine Seifenblase ist durchsichtig.",
+    "Turn Outline on.": "Schalte die Kontur ein.",
     "Drag from the middle of each bubble to its edge.": "Zieh von der Mitte jeder Seifenblase bis zu ihrem Rand.",
     "Snake": "Schlange",
     "Draw a wiggly snake through the dots.": "Zeichne eine schlängelnde Schlange durch die Punkte.",
@@ -2739,7 +2748,7 @@
     "Tap in the middle of the green banner.": "Tippe in die Mitte des grünen Bandes.",
     "Type your name.": "Schreib deinen Namen.",
     "Make the letters big: Size 60.": "Mach die Buchstaben groß: Größe 60.",
-    "Turn on Outline.": "Schalte den Umriss ein.",
+    "Turn on Outline.": "Schalte die Kontur ein.",
     "Tap Done.": "Tippe auf Fertig.",
     "Drag your name into the banner.": "Zieh deinen Namen in das Band.",
     "Twin flowers": "Zwillingsblumen",
@@ -2792,7 +2801,16 @@
     "Start this task again": "Diese Aufgabe neu beginnen",
     "Mosaic Paint Raster": "Mosaic Paint Raster",
     "Lessons: learn every tool step by step →": "Lektionen: Lerne jedes Werkzeug Schritt für Schritt →",
-    "Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.": "Lektionen (learn.html, verlinkt im ?-Leitfaden der Raster-App): 20 kleine Aufgaben, die jedes Raster-Werkzeug beibringen, eins nach dem anderen. Ein leuchtender Rahmen zeigt, was du als Nächstes antippst – das Werkzeug, seine Einstellung, den Teil des Bildes – und der nächste Schritt kommt von selbst. Das Kurven-Werkzeug zeigt jetzt den Größe-Regler."
+    "Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.": "Lektionen (learn.html, verlinkt im ?-Leitfaden der Raster-App): 20 kleine Aufgaben, die jedes Raster-Werkzeug beibringen, eins nach dem anderen. Ein leuchtender Rahmen zeigt, was du als Nächstes antippst – das Werkzeug, seine Einstellung, den Teil des Bildes – und der nächste Schritt kommt von selbst. Das Kurven-Werkzeug zeigt jetzt den Größe-Regler.",
+    "File": "Datei",
+    "JPEG / WebP…": "JPEG / WebP…",
+    "Brightness": "Helligkeit",
+    "Saturation": "Sättigung",
+    "Sharpen": "Schärfen",
+    "Smooth noise": "Rauschen glätten",
+    "W": "B",
+    "H": "H",
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt."
   };
 
   // src/shared/i18n-sk.ts
@@ -3671,9 +3689,9 @@
     "Use this color": "Použiť túto farbu",
     "Choose…": "Vybrať…",
     "Choose any color: a color area, a hue slider and a color code": "Vyberte ľubovoľnú farbu: farebná plocha, posúvač odtieňa a kód farby",
-    "Fill color – used by the paint bucket. Click to choose any color": "Farba výplne – používa ju vedierko. Kliknutím vyberiete ľubovoľnú farbu",
+    "Fill color – used by the paint bucket. Click to choose any color": "Farba výplne – používa ju vedro. Kliknutím vyberiete ľubovoľnú farbu",
     "Stroke color – used for new lines and polygons. Click to choose any color": "Farba čiary – pre nové čiary a mnohouholníky. Kliknutím vyberiete ľubovoľnú farbu",
-    "Paint color – brush, pencil, lines, polygons and the bucket. Click to choose any color": "Farba maľby – štetec, ceruzka, čiary, mnohouholníky a vedierko. Kliknutím vyberiete ľubovoľnú farbu",
+    "Paint color – brush, pencil, lines, polygons and the bucket. Click to choose any color": "Farba maľby – štetec, ceruzka, čiary, mnohouholníky a vedro. Kliknutím vyberiete ľubovoľnú farbu",
     "Outline color – the outline of polygons. Click to choose any color": "Farba obrysu – obrys mnohouholníkov. Kliknutím vyberiete ľubovoľnú farbu",
     "Choose any color: a color area, a hue slider and a color code (Choose… under the palette, or click the current colors).": "Vyberte ľubovoľnú farbu: farebná plocha, posúvač odtieňa a kód farby (Vybrať… pod paletou, alebo kliknite na aktuálne farby).",
     "Inside Discord: New, Save as, renaming and the other questions work (they are asked in the page now), and switching between the apps keeps the Post button.": "V Discorde: Nový, Uložiť ako, premenovanie a ďalšie otázky fungujú (pýtajú sa teraz priamo na stránke) a prepínanie medzi aplikáciami zachová tlačidlo na odoslanie.",
@@ -3708,7 +3726,7 @@
     "Colors adjusted.": "Farby upravené.",
     "Heal": "Retuš",
     "Adjust colors…": "Upraviť farby…",
-    "Select, Brush, Pencil, Eraser, Clone, Heal, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výber, Štetec, Ceruzka, Guma, Klonovanie, Retuš, Čiara, Mnohouholník, Elipsa, Krivka, Vedierko, Kvapkadlo, Posun",
+    "Select, Brush, Pencil, Eraser, Clone, Heal, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výber, Štetec, Ceruzka, Guma, Klonovanie, Retuš, Čiara, Mnohouholník, Elipsa, Krivka, Vedro, Kvapkadlo, Posun",
     "Heal – like Clone, but the copy takes the color and light of the place you paint: for blemishes, spots and scratches (J)": "Retuš – ako Klonovanie, ale kópia prevezme farbu a svetlo miesta, kam maľujete: na škvrny, bodky a škrabance (J)",
     "Brightness, contrast, saturation, levels, sharpening and noise smoothing – for the selection or the whole image": "Jas, kontrast, sýtosť, úrovne, doostrenie a vyhladenie šumu – pre výber alebo celý obrázok",
     "Photo fixes in the raster app: Adjust colors… – brightness, contrast, saturation, levels with Auto, sharpening and noise smoothing, previewed live (hold Before to compare).": "Úpravy fotiek v rastrovej aplikácii: Upraviť farby… – jas, kontrast, sýtosť, úrovne s tlačidlom Automaticky, doostrenie a vyhladenie šumu, so živým náhľadom (podržaním Predtým porovnáte).",
@@ -3730,7 +3748,7 @@
     "Surroundings (built in)": "Okolie (vstavané)",
     "AI (add-on)": "AI (doplnok)",
     "Fill from surroundings": "Vyplniť z okolia",
-    "Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výber, Štetec, Ceruzka, Guma, Klonovanie, Retuš, Odstrániť, Čiara, Mnohouholník, Elipsa, Krivka, Vedierko, Kvapkadlo, Posun",
+    "Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výber, Štetec, Ceruzka, Guma, Klonovanie, Retuš, Odstrániť, Čiara, Mnohouholník, Elipsa, Krivka, Vedro, Kvapkadlo, Posun",
     "Shift / Alt + select": "Shift / Alt + výber",
     "Add to / take away from the selection": "Pridať k výberu / ubrať z výberu",
     "Remove – paint over something to make it disappear: it is filled from the picture around it (R)": "Odstrániť – premaľujte niečo, aby to zmizlo: vyplní sa to z okolitého obrázka (R)",
@@ -3767,7 +3785,7 @@
     "Tap where to copy from (or Alt+click), then paint over the spot – it blends in when you lift": "Ťuknite, odkiaľ kopírovať (alebo Alt+klik), potom premaľujte miesto – po zdvihnutí splynie",
     "Paint over what should disappear – it is filled from the surroundings when you lift": "Premaľujte, čo má zmiznúť – po zdvihnutí sa vyplní z okolia",
     "Tap to add text · drag it into place · tap it to edit · Enter places it": "Ťuknutím pridáte text · presuňte ho na miesto · ťuknutím ho upravíte · Enter ho umiestni",
-    "Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Blur, Noise, Twist, Text, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výber, Štetec, Ceruzka, Guma, Klonovanie, Retuš, Odstrániť, Rozmazanie, Šum, Skrútenie, Text, Čiara, Mnohouholník, Elipsa, Krivka, Vedierko, Kvapkadlo, Posun",
+    "Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Blur, Noise, Twist, Text, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan": "Výber, Štetec, Ceruzka, Guma, Klonovanie, Retuš, Odstrániť, Rozmazanie, Šum, Skrútenie, Text, Čiara, Mnohouholník, Elipsa, Krivka, Vedro, Kvapkadlo, Posun",
     "Text – tap to type; fonts, outline, shadow and curved text (T)": "Text – ťuknite a píšte; písma, obrys, tieň a zakrivený text (T)",
     "Text tool in the raster app (T): any font (also the installed ones, where the browser lists them), size, bold, italic, alignment, outline, shadow and curved text. It floats until placed – drag it, tap it to edit.": "Nástroj Text v rastrovej aplikácii (T): ľubovoľné písmo (aj nainštalované, kde ich prehliadač vie zobraziť), veľkosť, tučné, kurzíva, zarovnanie, obrys, tieň a zakrivený text. Do umiestnenia pláva nad obrázkom – presuňte ho, ťuknutím upravíte.",
     "The AI could not start in this browser.": "AI sa v tomto prehliadači nepodarilo spustiť.",
@@ -3972,8 +3990,8 @@
     "Click inside an area to fill it with tiles": "Klikni dovnútra plochy a vyplň ju dlaždicami",
     "Pick a color, then click a tile to paint it – or drag across many tiles": "Vyber farbu a klikni na dlaždicu, aby sa vyfarbila – alebo ťahaj cez viac dlaždíc",
     "Make a mosaic: draw the lines between the tiles, or fill an area with tiles, then paint each tile.": "Urob si mozaiku: nakresli čiary medzi dlaždicami alebo vyplň plochu dlaždicami, potom každú dlaždicu vyfarbi.",
-    "Pick a tool on the left: Line, Shapes and Circles draw, Tiles fills an area with tiles, Paint colors a tile when you click it.": "Vľavo vyber nástroj: Čiara, Tvary a Kruhy kreslia, Dlaždice vyplnia plochu dlaždicami, Farba vyfarbí dlaždicu, na ktorú klikneš.",
-    "Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.": "Klikni na farbu a potom na dlaždice s nástrojom Farba. Pomýlil si sa? Šípka hore to vráti.",
+    "Pick a tool on the left: Line, Shapes and Circles draw, Tiles fills an area with tiles, Paint colors a tile when you click it.": "Vľavo vyber nástroj: Čiara, Tvary a Kruhy kreslia, Dlaždice vyplnia plochu dlaždicami, Maľovanie vyfarbí dlaždicu, na ktorú klikneš.",
+    "Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.": "Klikni na farbu a potom na dlaždice s nástrojom Maľovanie. Chybička? Šípka hore to vráti.",
     "Shapes": "Tvary",
     "Circles": "Kruhy",
     "Small tiles": "Malé dlaždice",
@@ -4001,7 +4019,7 @@
     "Clear palette": "Vymazať paletu",
     "Choose any color and add it to the palette": "Vybrať ľubovoľnú farbu a pridať ju do palety",
     "Remove all colors from the palette": "Odobrať z palety všetky farby",
-    "Picking one color (a swatch without Shift) switches the color mix off – the bucket paints with that color. The Mix colors switch shows in Simple mode too, and so do ＋ Add a color and Clear palette.": "Výber jednej farby (vzorkovník bez Shiftu) vypne miešanie farieb – vedierko maľuje touto farbou. Prepínač Miešať farby je aj v jednoduchom režime, rovnako ako ＋ Pridať farbu a Vymazať paletu.",
+    "Picking one color (a swatch without Shift) switches the color mix off – the bucket paints with that color. The Mix colors switch shows in Simple mode too, and so do ＋ Add a color and Clear palette.": "Výber jednej farby (vzorkovník bez Shiftu) vypne miešanie farieb – vedro maľuje touto farbou. Prepínač Miešať farby je aj v jednoduchom režime, rovnako ako ＋ Pridať farbu a Vymazať paletu.",
     "Set up the palette": "Nastaviť paletu",
     "Copy colors on any website – a palette site, color codes, a list – and paste them here (Ctrl+V). Every color found shows below; click one to leave it out.": "Skopíruj farby na akejkoľvek webovej stránke – na webe s paletami, kódy farieb, zoznam – a vlož ich sem (Ctrl+V). Každá nájdená farba sa ukáže nižšie; kliknutím ju vynecháš.",
     "Paste from clipboard": "Vložiť zo schránky",
@@ -4028,12 +4046,12 @@
     "Next: {title}": "Ďalej: {title}",
     "Look around": "Rozhliadni sa",
     "A ladybird is hiding in the meadow. Zoom in and find it!": "Na lúke sa skrýva lienka. Priblíž si obrázok a nájdi ju!",
-    "Zoom in to see details, move around with the hand (or two fingers), and Fit shows the whole picture.": "Priblížením uvidíš detaily, rúčkou (alebo dvoma prstami) sa posúvaš a Prispôsobiť ukáže celý obrázok.",
+    "Zoom in to see details, move around with the four arrows (or two fingers), and Fit shows the whole picture.": "Priblížením uvidíš detaily, štyrmi šípkami (alebo dvoma prstami) sa posúvaš a Celý obrázok ukáže znova všetko.",
     "Tap Zoom in to look closer.": "Ťukni na Priblížiť a pozri sa bližšie.",
     "Spread two fingers on the picture to zoom in.": "Roztiahni dva prsty na obrázku a priblížiš ho.",
-    "Tap the hand – it moves the picture.": "Ťukni na rúčku – posúva obrázok.",
+    "Tap the four arrows – they move the picture.": "Ťukni na štyri šípky – posúvajú obrázok.",
     "Drag the picture until you find the ladybird.": "Ťahaj obrázok, kým nenájdeš lienku.",
-    "You found it! Now tap Fit to see the whole picture again.": "Máš ju! Teraz ťukni na Prispôsobiť a uvidíš znova celý obrázok.",
+    "You found it! Now tap Fit to see the whole picture again.": "Máš ju! Teraz ťukni na Celý obrázok a uvidíš ho znova celý.",
     "Night sky": "Nočná obloha",
     "The night sky needs glowing stars. Paint them with a soft brush.": "Nočná obloha potrebuje žiariace hviezdy. Namaľuj ich mäkkým štetcom.",
     "The Brush paints soft lines. Size makes it bigger, and the Soft tip makes it glow at the edges.": "Štetec maľuje mäkké čiary. Veľkosť ho zväčší a mäkký hrot ho na okrajoch rozžiari.",
@@ -4064,8 +4082,8 @@
     "Paint the white feather purple.": "Namaľuj biele pero nafialovo.",
     "Color the comic": "Vyfarbi komiks",
     "Fill the shapes with color – one tap each.": "Vyplň tvary farbou – každý jedným ťuknutím.",
-    "The Paint bucket fills a whole area at once. Tolerance decides how different the colors in it may be.": "Vedierko vyplní celú plochu naraz. Tolerancia určuje, ako veľmi sa v nej môžu farby líšiť.",
-    "Tap the Paint bucket.": "Ťukni na Vedierko.",
+    "The Paint bucket fills a whole area at once. Tolerance decides how different the colors in it may be.": "Vedro vyplní celú plochu naraz. Tolerancia určuje, ako veľmi sa v nej môžu farby líšiť.",
+    "Tap the Paint bucket.": "Ťukni na Vedro.",
     "Tap the orange color.": "Ťukni na oranžovú farbu.",
     "Tap inside the circle, the square and the triangle.": "Ťukni dovnútra kruhu, štvorca a trojuholníka.",
     "This box is shaded. Slide Tolerance up to 60 or more.": "Tento obdĺžnik je tieňovaný. Posuň Toleranciu na 60 alebo viac.",
@@ -4082,14 +4100,14 @@
     "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Mnohouholník kreslí tvary s toľkými stranami, koľko zvolíš – vyplnené, obtiahnuté alebo oboje.",
     "Tap the Polygon tool.": "Ťukni na nástroj Mnohouholník.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Ťukni na 6 – bunka plástu má 6 strán.",
-    "Turn on Fill – the cells will be full of color.": "Zapni Výplň – bunky budú plné farby.",
+    "Turn on Fill – the cells will be full of color.": "Zapni Vyplniť farbou maľovania – bunky budú plné farby.",
     "Drag from the middle of each cell outwards.": "Ťahaj od stredu každej bunky von.",
     "Bubbles": "Bubliny",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Vyfúkni 3 okrúhle mydlové bubliny – len obrys, je cez ne vidieť.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa kreslí kruhy a ovály. Od stredu začína v strede; Výplň a Obrys určujú, ako vyzerá.",
+    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa kreslí kruhy a ovály. Zo stredu začína v strede; výplň a obrys určujú, ako vyzerá.",
     "Tap the Ellipse tool.": "Ťukni na nástroj Elipsa.",
-    "Choose From center.": "Vyber Od stredu.",
-    "Turn Fill off – a bubble is see-through.": "Vypni Výplň – bublina je priehľadná.",
+    "Choose From center.": "Vyber Zo stredu.",
+    "Turn Fill off – a bubble is see-through.": "Vypni Vyplniť farbou maľovania – bublina je priehľadná.",
     "Turn Outline on.": "Zapni Obrys.",
     "Drag from the middle of each bubble to its edge.": "Ťahaj od stredu každej bubliny k jej okraju.",
     "Snake": "Had",
@@ -4121,11 +4139,11 @@
     "Tap Duplicate.": "Ťukni na Duplikovať.",
     "Drag the new balloon over to the empty sky.": "Potiahni nový balón na prázdnu oblohu.",
     "Change the blue sky into an orange sunset.": "Zmeň modrú oblohu na oranžový západ slnka.",
-    "The Wand selects everything of one color with a single tap. Clear empties the selection.": "Prútik jedným ťuknutím vyberie všetko jednej farby. Vymazať výber vyprázdni.",
-    "Choose the Wand – it picks one color.": "Vyber Prútik – vyberie jednu farbu.",
+    "The Wand selects everything of one color with a single tap. Clear empties the selection.": "Palička jedným ťuknutím vyberie všetko jednej farby. Vymazať výber vyprázdni.",
+    "Choose the Wand – it picks one color.": "Vyber Paličku – vyberie jednu farbu.",
     "Tap the blue sky.": "Ťukni na modrú oblohu.",
     "Tap Clear – the sky disappears.": "Ťukni na Vymazať – obloha zmizne.",
-    "Now take the Paint bucket.": "Teraz vezmi Vedierko.",
+    "Now take the Paint bucket.": "Teraz vezmi Vedro.",
     "Tap the empty sky – a sunset!": "Ťukni na prázdnu oblohu – západ slnka!",
     "Name poster": "Plagát s menom",
     "Write your name on the green banner.": "Napíš svoje meno na zelený pruh.",
@@ -4187,7 +4205,16 @@
     "Start this task again": "Začať túto úlohu znova",
     "Mosaic Paint Raster": "Mosaic Paint Raster",
     "Lessons: learn every tool step by step →": "Lekcie: nauč sa každý nástroj krok za krokom →",
-    "Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.": "Lekcie (learn.html, odkaz je v sprievodcovi ? v rastrovej aplikácii): 20 malých úloh, ktoré naučia každý rastrový nástroj, jeden po druhom. Žiariaci rámček ukazuje, na čo ťuknúť – nástroj, jeho nastavenie, časť obrázka – a ďalší krok príde sám. Nástroj Krivka teraz ukazuje posuvník Veľkosť."
+    "Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.": "Lekcie (learn.html, odkaz je v sprievodcovi ? v rastrovej aplikácii): 20 malých úloh, ktoré naučia každý rastrový nástroj, jeden po druhom. Žiariaci rámček ukazuje, na čo ťuknúť – nástroj, jeho nastavenie, časť obrázka – a ďalší krok príde sám. Nástroj Krivka teraz ukazuje posuvník Veľkosť.",
+    "File": "Súbor",
+    "JPEG / WebP…": "JPEG / WebP…",
+    "Brightness": "Jas",
+    "Saturation": "Sýtosť",
+    "Sharpen": "Doostriť",
+    "Smooth noise": "Vyhladiť šum",
+    "W": "Š",
+    "H": "V",
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady."
   };
 
   // src/shared/i18n-pl.ts
@@ -5367,8 +5394,8 @@
     "Click inside an area to fill it with tiles": "Kliknij wewnątrz obszaru, by wypełnić go płytkami",
     "Pick a color, then click a tile to paint it – or drag across many tiles": "Wybierz kolor, potem kliknij płytkę, by ją pomalować – albo przeciągnij przez wiele płytek",
     "Make a mosaic: draw the lines between the tiles, or fill an area with tiles, then paint each tile.": "Zrób mozaikę: narysuj linie między płytkami albo wypełnij obszar płytkami, potem pomaluj każdą płytkę.",
-    "Pick a tool on the left: Line, Shapes and Circles draw, Tiles fills an area with tiles, Paint colors a tile when you click it.": "Wybierz narzędzie po lewej: Linia, Kształty i Koła rysują, Płytki wypełniają obszar płytkami, Maluj koloruje płytkę, którą klikniesz.",
-    "Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.": "Kliknij kolor, potem płytki narzędziem Maluj. Pomyłka? Strzałka u góry to cofnie.",
+    "Pick a tool on the left: Line, Shapes and Circles draw, Tiles fills an area with tiles, Paint colors a tile when you click it.": "Wybierz narzędzie po lewej: Linia, Kształty i Koła rysują, Płytki wypełniają obszar płytkami, Malowanie koloruje płytkę, którą klikniesz.",
+    "Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.": "Kliknij kolor, potem płytki narzędziem Malowanie. Pomyłka? Strzałka u góry to cofnie.",
     "Shapes": "Kształty",
     "Circles": "Koła",
     "Small tiles": "Małe płytki",
@@ -5423,12 +5450,12 @@
     "Next: {title}": "Dalej: {title}",
     "Look around": "Rozejrzyj się",
     "A ladybird is hiding in the meadow. Zoom in and find it!": "Na łące chowa się biedronka. Przybliż obrazek i znajdź ją!",
-    "Zoom in to see details, move around with the hand (or two fingers), and Fit shows the whole picture.": "Przybliżenie pokazuje szczegóły, rączką (albo dwoma palcami) się przesuwasz, a Dopasuj pokazuje cały obraz.",
-    "Tap Zoom in to look closer.": "Stuknij Przybliż, żeby przyjrzeć się z bliska.",
+    "Zoom in to see details, move around with the four arrows (or two fingers), and Fit shows the whole picture.": "Powiększenie pokazuje szczegóły, czterema strzałkami (albo dwoma palcami) się przesuwasz, a Cały obraz pokazuje znów wszystko.",
+    "Tap Zoom in to look closer.": "Stuknij Powiększ, żeby przyjrzeć się z bliska.",
     "Spread two fingers on the picture to zoom in.": "Rozsuń dwa palce na obrazku, żeby go przybliżyć.",
-    "Tap the hand – it moves the picture.": "Stuknij rączkę – przesuwa obrazek.",
+    "Tap the four arrows – they move the picture.": "Stuknij cztery strzałki – przesuwają obrazek.",
     "Drag the picture until you find the ladybird.": "Przeciągaj obrazek, aż znajdziesz biedronkę.",
-    "You found it! Now tap Fit to see the whole picture again.": "Jest! Teraz stuknij Dopasuj, żeby znów zobaczyć cały obraz.",
+    "You found it! Now tap Fit to see the whole picture again.": "Jest! Teraz stuknij Cały obraz, żeby znów zobaczyć wszystko.",
     "Night sky": "Nocne niebo",
     "The night sky needs glowing stars. Paint them with a soft brush.": "Nocne niebo potrzebuje świecących gwiazd. Namaluj je miękkim pędzlem.",
     "The Brush paints soft lines. Size makes it bigger, and the Soft tip makes it glow at the edges.": "Pędzel maluje miękkie linie. Rozmiar go powiększa, a miękka końcówka sprawia, że świeci na brzegach.",
@@ -5460,7 +5487,7 @@
     "Color the comic": "Pokoloruj komiks",
     "Fill the shapes with color – one tap each.": "Wypełnij kształty kolorem – każdy jednym stuknięciem.",
     "The Paint bucket fills a whole area at once. Tolerance decides how different the colors in it may be.": "Wiadro wypełnia cały obszar naraz. Tolerancja decyduje, jak bardzo mogą się w nim różnić kolory.",
-    "Tap the Paint bucket.": "Stuknij Wiadro.",
+    "Tap the Paint bucket.": "Stuknij Wiadro z farbą.",
     "Tap the orange color.": "Stuknij pomarańczowy kolor.",
     "Tap inside the circle, the square and the triangle.": "Stuknij w środek koła, kwadratu i trójkąta.",
     "This box is shaded. Slide Tolerance up to 60 or more.": "Ten prostokąt jest cieniowany. Przesuń Tolerancję na 60 lub więcej.",
@@ -5477,14 +5504,14 @@
     "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Wielokąt rysuje kształty o tylu bokach, ile wybierzesz – wypełnione, obrysowane albo jedno i drugie.",
     "Tap the Polygon tool.": "Stuknij narzędzie Wielokąt.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Stuknij 6 – komórka plastra ma 6 boków.",
-    "Turn on Fill – the cells will be full of color.": "Włącz Wypełnienie – komórki będą pełne koloru.",
+    "Turn on Fill – the cells will be full of color.": "Włącz Wypełnij kolorem malowania – komórki będą pełne koloru.",
     "Drag from the middle of each cell outwards.": "Przeciągnij od środka każdej komórki na zewnątrz.",
     "Bubbles": "Bańki",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Wydmuchaj 3 okrągłe bańki mydlane – tylko obrys, widać przez nie.",
     "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa rysuje koła i owale. Od środka zaczyna w środku; Wypełnienie i Obrys decydują, jak wygląda.",
     "Tap the Ellipse tool.": "Stuknij narzędzie Elipsa.",
     "Choose From center.": "Wybierz Od środka.",
-    "Turn Fill off – a bubble is see-through.": "Wyłącz Wypełnienie – bańka jest przezroczysta.",
+    "Turn Fill off – a bubble is see-through.": "Wyłącz Wypełnij kolorem malowania – bańka jest przezroczysta.",
     "Turn Outline on.": "Włącz Obrys.",
     "Drag from the middle of each bubble to its edge.": "Przeciągnij od środka każdej bańki do jej brzegu.",
     "Snake": "Wąż",
@@ -5520,7 +5547,7 @@
     "Choose the Wand – it picks one color.": "Wybierz Różdżkę – zaznacza jeden kolor.",
     "Tap the blue sky.": "Stuknij niebieskie niebo.",
     "Tap Clear – the sky disappears.": "Stuknij Wyczyść – niebo znika.",
-    "Now take the Paint bucket.": "Teraz weź Wiadro.",
+    "Now take the Paint bucket.": "Teraz weź Wiadro z farbą.",
     "Tap the empty sky – a sunset!": "Stuknij puste niebo – zachód słońca!",
     "Name poster": "Plakat z imieniem",
     "Write your name on the green banner.": "Napisz swoje imię na zielonym pasie.",
@@ -5582,7 +5609,16 @@
     "Start this task again": "Zacznij to zadanie od nowa",
     "Mosaic Paint Raster": "Mosaic Paint Raster",
     "Lessons: learn every tool step by step →": "Lekcje: poznaj każde narzędzie krok po kroku →",
-    "Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.": "Lekcje (learn.html, link w przewodniku ? aplikacji rastrowej): 20 małych zadań, które uczą każdego narzędzia rastrowego, jednego po drugim. Świecąca ramka pokazuje, co stuknąć – narzędzie, jego ustawienie, część obrazka – a następny krok przychodzi sam. Narzędzie Krzywa pokazuje teraz suwak Rozmiar."
+    "Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.": "Lekcje (learn.html, link w przewodniku ? aplikacji rastrowej): 20 małych zadań, które uczą każdego narzędzia rastrowego, jednego po drugim. Świecąca ramka pokazuje, co stuknąć – narzędzie, jego ustawienie, część obrazka – a następny krok przychodzi sam. Narzędzie Krzywa pokazuje teraz suwak Rozmiar.",
+    "File": "Plik",
+    "JPEG / WebP…": "JPEG / WebP…",
+    "Brightness": "Jasność",
+    "Saturation": "Nasycenie",
+    "Sharpen": "Wyostrz",
+    "Smooth noise": "Wygładź szum",
+    "W": "S",
+    "H": "W",
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia."
   };
 
   // src/shared/i18n.ts
@@ -11603,6 +11639,42 @@ ${sections.join("\n")}
     }
     ls.value = lang;
     ls.onchange = () => setLang(ls.value);
+    const menus = [...document.querySelectorAll(".menu")];
+    const openMenu = (m) => {
+      for (const x of menus) {
+        x.classList.toggle("open", x === m);
+        x.querySelector(".menu-btn").setAttribute("aria-expanded", String(x === m));
+      }
+      if (!m) return;
+      const r = m.querySelector(".menu-btn").getBoundingClientRect(), pop = m.querySelector(".menu-pop");
+      pop.style.top = r.bottom + 4 + "px";
+      pop.style.left = Math.max(8, Math.min(r.left, innerWidth - pop.offsetWidth - 8)) + "px";
+    };
+    for (const m of menus) {
+      const b = m.querySelector(".menu-btn"), items = () => [...m.querySelectorAll(".menu-pop button")].filter((x) => x.getClientRects().length);
+      b.onclick = () => {
+        openMenu(m.classList.contains("open") ? null : m);
+        b.focus();
+      };
+      m.querySelector(".menu-pop").addEventListener("click", () => openMenu(null));
+      m.addEventListener("keydown", (e) => {
+        if (!m.classList.contains("open") && e.key !== "ArrowDown") return;
+        if (e.key === "Escape") {
+          openMenu(null);
+          b.focus();
+        } else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          if (!m.classList.contains("open")) openMenu(m);
+          const l = items(), i = l.indexOf(document.activeElement);
+          l[(i + (e.key === "ArrowDown" ? 1 : i < 0 ? 0 : -1) + l.length) % l.length]?.focus();
+        } else return;
+        e.preventDefault();
+        e.stopPropagation();
+      });
+    }
+    document.addEventListener("pointerdown", (e) => {
+      if (!e.target.closest?.(".menu")) openMenu(null);
+    }, true);
+    addEventListener("resize", () => openMenu(null));
     $("#btn-panel").onclick = () => document.body.classList.toggle("panel-open");
     new ResizeObserver(([e]) => document.documentElement.style.setProperty("--topbar-h", e.target.offsetHeight + "px")).observe($("#topbar"));
     stage2.addEventListener("pointerdown", () => document.body.classList.remove("panel-open"));
@@ -15167,8 +15239,8 @@ ${tiles.map(([x, y, s, c]) => `<rect x="${n3(x)}" y="${n3(y)}" width="${n3(s)}" 
     { title: t("Welcome to Mosaic Paint"), text: t("Design a mosaic: draw lines or lay a tile pattern, then paint the tiles. Everything is measured in real millimetres.") },
     { title: t("Draw"), text: t("The tools are on the left: lines and shapes, the tile pattern, and the paint bucket that fills a tile with one click."), target: "#tools" },
     { title: t("Colors"), text: t("Pick a color in the palette, then click tiles with the bucket. Palettes are shared with the raster app."), target: "#palette" },
-    { title: t("When it is done"), text: t("Report gives a shopping list, 3D… a model to print, Share a link. Expert mode adds printing at real size and laying plans."), target: "#btn-report" },
-    { title: t("Start from an example"), text: t("Not sure where to begin? Open an example. The ? button shows this guide again."), target: "#btn-examples" }
+    { title: t("When it is done"), text: t("Report gives a shopping list, 3D… a model to print, Share a link. Expert mode adds printing at real size and laying plans."), target: "#menu-export .menu-btn" },
+    { title: t("Start from an example"), text: t("Not sure where to begin? Open an example. The ? button shows this guide again."), target: "#menu-file .menu-btn" }
   ], "mz-guide-vector");
 
   // src/lib/gif.ts
@@ -15583,8 +15655,15 @@ ${tiles.map(([x, y, s, c]) => `<rect x="${n3(x)}" y="${n3(y)}" width="${n3(s)}" 
   render3();
 
   // src/shared/whats-new.ts
-  var VERSION = true ? "3.3.0" : "dev";
+  var VERSION = true ? "3.3.1" : "dev";
   var RELEASES = [
+    {
+      version: "3.3.1",
+      date: "2026-12-30",
+      items: [
+        "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added."
+      ]
+    },
     {
       version: "3.3.0",
       date: "2026-10-22",

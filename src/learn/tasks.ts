@@ -50,7 +50,7 @@ const unit1: Task[] = [
   {
     id: 'look', unit: 1, tool: 'pan',
     title: t('Look around'), story: t('A ladybird is hiding in the meadow. Zoom in and find it!'),
-    learned: t('Zoom in to see details, move around with the hand (or two fingers), and Fit shows the whole picture.'),
+    learned: t('Zoom in to see details, move around with the four arrows (or two fingers), and Fit shows the whole picture.'),
     setup: (c) => {
       const r = seeded(4);
       picture(c, 600, 400, (x) => {
@@ -66,7 +66,7 @@ const unit1: Task[] = [
     },
     steps: [
       { say: t('Tap Zoom in to look closer.'), at: '#btn-zoomin', enter: (c) => { c.mem.s0 = S(c).view.s; }, done: (c) => S(c).view.s > c.mem.s0 * 1.4, alt: { say: t('Spread two fingers on the picture to zoom in.'), at: '#stage' } },
-      pickTool('pan', t('Tap the hand – it moves the picture.')),
+      pickTool('pan', t('Tap the four arrows – they move the picture.')),
       {
         say: t('Drag the picture until you find the ladybird.'), at: '#stage',
         enter: (c) => { c.mem.v0 = { ...S(c).view }; },

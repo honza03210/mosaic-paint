@@ -49,11 +49,20 @@ kbd { font: 11px ui-monospace, monospace; padding: 0 4px; border: 1px solid var(
 #topbar {
   display: flex; align-items: center; gap: 6px;
   padding: 6px 10px; background: var(--panel); border-bottom: 1px solid var(--border);
-  /* too many buttons for the window: the bar scrolls, not the page */
-  overflow-x: auto; scrollbar-width: thin;
 }
+/* a narrow window: the first part scrolls (not the page); undo, zoom and the panel button stay in reach */
+.tb-main { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.tb-keep { flex: none; display: flex; align-items: center; gap: 6px; }
+.tb-main > *, .tb-keep > * { flex: none; }
+.tb-main > .grow { flex: 1 0 0; }
+/* the File and Export menus */
+.menu-btn::after { content: ''; display: inline-block; width: 5px; height: 5px; margin: 0 0 3px 7px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); opacity: .7; }
+.menu-pop { display: none; position: fixed; z-index: 40; min-width: 190px; max-height: 80vh; overflow: auto; padding: 5px; background: var(--panel2); border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 10px 28px rgba(0,0,0,.45); }
+.menu.open .menu-pop { display: grid; }
+.menu-pop button { text-align: left; border-color: transparent; background: none; padding: 8px 12px; }
+.menu-pop button:hover, .menu-pop button:focus-visible { background: var(--accent-fill); color: #fff; }
+.menu.open .menu-btn { border-color: var(--accent); }
 #topbar .brand { font-weight: 600; margin-right: 10px; letter-spacing: .02em; }
-#topbar > * { flex: none; }
 #topbar .sep { width: 1px; height: 20px; background: var(--border); margin: 0 4px; }
 #zoom-label { min-width: 48px; text-align: center; color: var(--muted); font-variant-numeric: tabular-nums; }
 
@@ -79,6 +88,10 @@ body:not([data-mode=simple]) .simple-only { display: none !important; }
 body.in-discord .app-switch.expert { display: inline-flex !important; }
 #tools .tl { display: none; }
 body.app-vector[data-mode=simple] #tools { width: 74px; }
+/* its few commands need no menus */
+body.app-vector[data-mode=simple] .menu, body.app-vector[data-mode=simple] .menu-pop { display: contents; }
+body.app-vector[data-mode=simple] .menu-btn { display: none; }
+body.app-vector[data-mode=simple] .menu-pop button { text-align: center; border-color: var(--border); background: var(--panel2); padding: 4px 10px; }
 body.app-vector[data-mode=simple] #tools button { width: 60px; height: 54px; grid-template-rows: auto auto; gap: 2px; align-content: center; }
 body.app-vector[data-mode=simple] #tools svg { width: 24px; height: 24px; }
 body.app-vector[data-mode=simple] #tools .tl { display: block; font-size: 11px; line-height: 1; }
@@ -283,10 +296,13 @@ dialog h2 { margin: 0; font-size: 16px; }
 /* ---- phones & tablets ---- */
 #btn-panel { display: none; }
 @media (max-width: 900px) {
-  #topbar { overflow-x: auto; scrollbar-width: none; }
+  /* the menus come first; the switches can be scrolled to */
+  .tb-main .menu, .tb-main .menu-pop > button { order: -1; }
+  #btn-post-discord { order: -2; }
+  .tb-keep .sep { display: none; }
   #topbar .brand, #zoom-label, #btn-zoomin, #btn-zoomout { display: none; }
   #topbar button { flex: none; }
-  #btn-panel { display: inline-block; margin-left: auto; }
+  #btn-panel { display: inline-block; }
   #panel {
     position: fixed; z-index: 20; top: calc(var(--topbar-h, 42px) + var(--sait)); right: var(--sair); bottom: var(--saib); width: min(340px, 88vw);
     transform: translateX(100%); transition: transform .2s ease; box-shadow: -8px 0 24px rgba(0,0,0,.45);
@@ -362,7 +378,8 @@ body.viewer #viewer-bar {
   padding: 8px 12px; border-radius: 10px; background: rgba(39,40,44,.95); border: 1px solid var(--border); box-shadow: 0 4px 16px rgba(0,0,0,.4);
 }
 body.viewer #tools, body.viewer #panel, body.viewer #page-add, body.viewer .page-more,
-body.viewer #topbar > button:not(#btn-fit):not(#btn-zoomin):not(#btn-zoomout):not(#btn-report),
+body.viewer #menu-file, body.viewer .tb-main > button, body.viewer #btn-undo, body.viewer #btn-redo, body.viewer #btn-actual,
+body.viewer #menu-export .menu-pop button:not(#btn-report),
 body.viewer #mode-switch, body.viewer #btn-panel { display: none !important; }
 
 /* 3D print dialog (both apps) */

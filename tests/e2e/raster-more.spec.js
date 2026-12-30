@@ -24,28 +24,28 @@ const color = (page, x, y) => page.evaluate(([x, y]) => RZ.colorAt(x, y), [x, y]
 test('history: versions of the image can be restored, and stay apart from the vector app’s', async ({ page }) => {
   await h.expert(page);
   const { errors } = await open(page);
-  await page.click('#btn-history');
+  await h.menu(page, '#btn-history');
   await page.click('#hist-save');
   await expect(page.locator('#st-msg')).toContainText('Version saved');
   await expect(page.locator('#hist-list .hist-row')).toHaveCount(1);
   await page.keyboard.press('Escape');
   await page.evaluate(() => { const x = RZ.doc.getContext('2d'); x.fillStyle = '#000000'; x.fillRect(0, 0, 60, 40); RZ.commit(); });
   expect(await color(page, 10, 10)).toBe('#000000');
-  await page.click('#btn-history');
+  await h.menu(page, '#btn-history');
   await page.locator('#hist-list .hist-row').first().locator('button', { hasText: 'Restore' }).click();
   await expect.poll(() => color(page, 10, 10)).toBe('#e76f51');
   await expect(page.locator('#st-msg')).toContainText('Restored the version');
   // the vector app lists only its own versions
   await page.goto('/');
   await page.waitForFunction(() => window.MZ && window.MZ.ready);
-  await page.click('#btn-history');
+  await h.menu(page, '#btn-history');
   await expect(page.locator('#hist-list')).toContainText('No versions yet');
   expect(errors).toEqual([]);
 });
 
 test('report: colors with their pieces, pixels and real area; replacing a color', async ({ page, browserName }) => {
   await open(page);
-  await page.click('#btn-report');
+  await h.menu(page, '#btn-report');
   await expect(page.locator('#rep-summary')).toContainText('4 pieces in 3 colors · 60 × 40 px');
   await expect(page.locator('#rep-size')).toContainText('300 × 200 mm · 5.00 mm per pixel');
   const rows = page.locator('#rep-table tr');
@@ -65,7 +65,7 @@ test('report: colors with their pieces, pixels and real area; replacing a color'
 test('print: real size on sheets, color numbers on the pieces, outlines to paint by number', async ({ page }) => {
   await open(page);
   await page.evaluate(() => RZ.setMode('expert'));
-  await page.click('#btn-print');
+  await h.menu(page, '#btn-print');
   await expect(page.locator('#print-info')).toContainText('sheets');
   const both = await page.evaluate(() => RZ.printPage('both'));
   expect(both).toContain('<image href="data:image/png');
@@ -82,7 +82,7 @@ test('print: real size on sheets, color numbers on the pieces, outlines to paint
 
 test('share: the image travels in the link; it opens read-only and can become your own copy', async ({ page }) => {
   await open(page);
-  await page.click('#btn-share');
+  await h.menu(page, '#btn-share');
   await expect(page.locator('#share-size')).toContainText('KB');
   const link = await page.inputValue('#share-link');
   expect(link).toMatch(/raster\.html#view=p[A-Za-z0-9_-]+$/);

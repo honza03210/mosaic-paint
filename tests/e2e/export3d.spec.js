@@ -56,7 +56,7 @@ test('vector: the page at real size, one height per color, grout lines lowest', 
     + '<rect x="0" y="0" width="50" height="100" fill="#f4a261" stroke="none"/><rect x="50" y="0" width="50" height="100" fill="#264653" stroke="none"/>'
     + '<line x1="50" y1="0" x2="50" y2="100" stroke="#222222" stroke-width="4"/></g></svg>';
   const { errors } = await h.open(page, { doc });
-  await page.click('#btn-3d');
+  await h.menu(page, '#btn-3d');
   await expect(page.locator('#m3-order .m3-row')).toHaveCount(3);
   expect(await page.inputValue('#m3-w')).toBe('100');
   await expect(page.locator('#m3-summary')).toContainText('height 2.4 mm (12 layers) · 2 filament changes');
@@ -101,7 +101,7 @@ test('raster: transparent pixels stay at the base; the print order can be change
     x.fillStyle = '#0000ff'; x.fillRect(60, 10, 20, 20);
     RZ.commit();
   });
-  await page.click('#btn-3d');
+  await h.menu(page, '#btn-3d');
   await expect(page.locator('#m3-order .m3-row')).toHaveCount(2);
   await page.fill('#m3-w', '50');
   await page.dispatchEvent('#m3-w', 'change');
@@ -135,7 +135,7 @@ test('raster: the mosaic grout stays lowest, and specks that would print as thin
     RZ.commit();
     RZ.state.mosaic.groutColor = '#b8b2a7';
   });
-  await page.click('#btn-3d');
+  await h.menu(page, '#btn-3d');
   await page.fill('#m3-w', '50');
   await page.dispatchEvent('#m3-w', 'change');
   await page.fill('#m3-detail', '1');
@@ -162,7 +162,7 @@ test('the 3D view shows the model and turns when dragged', async ({ page, browse
     RZ.blank(40, 30, '#b8b2a7');
     const x = RZ.doc.getContext('2d'); x.fillStyle = '#e76f51'; x.fillRect(5, 5, 30, 20); RZ.commit();
   });
-  await page.click('#btn-3d');
+  await h.menu(page, '#btn-3d');
   await expect(page.locator('#m3-order .m3-row')).toHaveCount(2);
   const webgl = await page.evaluate(() => !!document.createElement('canvas').getContext('webgl'));
   test.skip(!webgl, `no WebGL in ${browserName} here`);
@@ -198,7 +198,7 @@ test('several filaments: a flat model, one part per color with its filament, for
     const x = RZ.doc.getContext('2d'); x.fillStyle = '#e76f51'; x.fillRect(5, 5, 30, 20); RZ.commit();
     RZ.state.mosaic.groutColor = '#b8b2a7';
   });
-  await page.click('#btn-3d');
+  await h.menu(page, '#btn-3d');
   await page.fill('#m3-w', '40');
   await page.dispatchEvent('#m3-w', 'change');
   await page.click('#m3-mode-flat');
@@ -241,7 +241,7 @@ test('finishing: a raised frame, rounded corners, a hanging hole and magnet pock
     const x = RZ.doc.getContext('2d'); x.fillStyle = '#e76f51'; x.fillRect(5, 5, 30, 20); RZ.commit();
     RZ.state.mosaic.groutColor = '#b8b2a7';
   });
-  await page.click('#btn-3d');
+  await h.menu(page, '#btn-3d');
   await page.fill('#m3-w', '40');
   await page.dispatchEvent('#m3-w', 'change');
   await expect(page.locator('#m3-order .m3-row')).toHaveCount(2);
@@ -276,7 +276,7 @@ test('Check G-code: the sliced file is compared with the plan', async ({ page })
     + '<rect x="0" y="0" width="50" height="100" fill="#f4a261" stroke="none"/><rect x="50" y="0" width="50" height="100" fill="#264653" stroke="none"/>'
     + '<line x1="50" y1="0" x2="50" y2="100" stroke="#222222" stroke-width="4"/></g></svg>';
   await h.open(page, { doc });
-  await page.click('#btn-3d');
+  await h.menu(page, '#btn-3d');
   await expect(page.locator('#m3-summary')).toContainText('2 filament changes');
   // layers of 0.2 mm up to 2.4; filament changes before the given heights
   const gcode = (changes) => {

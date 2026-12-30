@@ -1749,11 +1749,11 @@ export const CS: Record<string, string> = {
   'Choose any color: a color area, a hue slider and a color code':
     'Vyberte libovolnou barvu: barevná plocha, posuvník odstínu a kód barvy',
   'Fill color – used by the paint bucket. Click to choose any color':
-    'Barva výplně – používá ji kyblík. Kliknutím vyberete libovolnou barvu',
+    'Barva výplně – používá ji kbelík. Kliknutím vyberete libovolnou barvu',
   'Stroke color – used for new lines and polygons. Click to choose any color':
     'Barva čáry – pro nové čáry a mnohoúhelníky. Kliknutím vyberete libovolnou barvu',
   'Paint color – brush, pencil, lines, polygons and the bucket. Click to choose any color':
-    'Barva malby – štětec, tužka, čáry, mnohoúhelníky a kyblík. Kliknutím vyberete libovolnou barvu',
+    'Barva malby – štětec, tužka, čáry, mnohoúhelníky a kbelík. Kliknutím vyberete libovolnou barvu',
   'Outline color – the outline of polygons. Click to choose any color':
     'Barva obrysu – obrys mnohoúhelníků. Kliknutím vyberete libovolnou barvu',
   'Choose any color: a color area, a hue slider and a color code (Choose… under the palette, or click the current colors).':
@@ -1823,7 +1823,7 @@ export const CS: Record<string, string> = {
   'Adjust colors…':
     'Upravit barvy…',
   'Select, Brush, Pencil, Eraser, Clone, Heal, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan':
-    'Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Čára, Mnohoúhelník, Elipsa, Křivka, Kyblík, Kapátko, Posun',
+    'Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Čára, Mnohoúhelník, Elipsa, Křivka, Kbelík, Kapátko, Posun',
   'Heal – like Clone, but the copy takes the color and light of the place you paint: for blemishes, spots and scratches (J)':
     'Retuš – jako Klonování, ale kopie převezme barvu a světlo místa, kam malujete: na skvrny, tečky a škrábance (J)',
   'Brightness, contrast, saturation, levels, sharpening and noise smoothing – for the selection or the whole image':
@@ -1867,7 +1867,7 @@ export const CS: Record<string, string> = {
   'Fill from surroundings':
     'Vyplnit z okolí',
   'Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan':
-    'Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Odstranit, Čára, Mnohoúhelník, Elipsa, Křivka, Kyblík, Kapátko, Posun',
+    'Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Odstranit, Čára, Mnohoúhelník, Elipsa, Křivka, Kbelík, Kapátko, Posun',
   'Shift / Alt + select':
     'Shift / Alt + výběr',
   'Add to / take away from the selection':
@@ -1941,7 +1941,7 @@ export const CS: Record<string, string> = {
   'Tap to add text · drag it into place · tap it to edit · Enter places it':
     'Klepnutím přidáte text · přetáhněte ho na místo · klepnutím ho upravíte · Enter ho umístí',
   'Select, Brush, Pencil, Eraser, Clone, Heal, Remove, Blur, Noise, Twist, Text, Line, Polygon, Ellipse, Curve, Bucket, Pick color, Pan':
-    'Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Odstranit, Rozmazání, Šum, Zkroucení, Text, Čára, Mnohoúhelník, Elipsa, Křivka, Kyblík, Kapátko, Posun',
+    'Výběr, Štětec, Tužka, Guma, Klonování, Retuš, Odstranit, Rozmazání, Šum, Zkroucení, Text, Čára, Mnohoúhelník, Elipsa, Křivka, Kbelík, Kapátko, Posun',
   'Text – tap to type; fonts, outline, shadow and curved text (T)':
     'Text – klepněte a pište; písma, obrys, stín a zakřivený text (T)',
   'Text tool in the raster app (T): any font (also the installed ones, where the browser lists them), size, bold, italic, alignment, outline, shadow and curved text. It floats until placed – drag it, tap it to edit.':
@@ -2351,9 +2351,9 @@ export const CS: Record<string, string> = {
   'Make a mosaic: draw the lines between the tiles, or fill an area with tiles, then paint each tile.':
     'Udělej si mozaiku: nakresli čáry mezi dlaždicemi nebo vyplň plochu dlaždicemi, pak každou dlaždici vybarvi.',
   'Pick a tool on the left: Line, Shapes and Circles draw, Tiles fills an area with tiles, Paint colors a tile when you click it.':
-    'Vlevo vyber nástroj: Čára, Tvary a Kruhy kreslí, Dlaždice vyplní plochu dlaždicemi, Barva vybarví dlaždici, na kterou klikneš.',
+    'Vlevo vyber nástroj: Čára, Tvary a Kruhy kreslí, Dlaždice vyplní plochu dlaždicemi, Malování vybarví dlaždici, na kterou klikneš.',
   'Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.':
-    'Klikni na barvu a pak na dlaždice s nástrojem Barva. Spletl ses? Šipka nahoře to vrátí.',
+    'Klikni na barvu a pak na dlaždice s nástrojem Malování. Chybička? Šipka nahoře to vrátí.',
   'Shapes':
     'Tvary',
   'Circles':
@@ -2409,7 +2409,7 @@ export const CS: Record<string, string> = {
   'Remove all colors from the palette':
     'Odebrat z palety všechny barvy',
   'Picking one color (a swatch without Shift) switches the color mix off – the bucket paints with that color. The Mix colors switch shows in Simple mode too, and so do ＋ Add a color and Clear palette.':
-    'Výběr jedné barvy (vzorník bez Shiftu) vypne míchání barev – kyblík maluje touto barvou. Přepínač Míchat barvy je i v jednoduchém režimu, stejně jako ＋ Přidat barvu a Vymazat paletu.',
+    'Výběr jedné barvy (vzorník bez Shiftu) vypne míchání barev – kbelík maluje touto barvou. Přepínač Míchat barvy je i v jednoduchém režimu, stejně jako ＋ Přidat barvu a Vymazat paletu.',
   'Set up the palette':
     'Nastavit paletu',
   'Copy colors on any website – a palette site, color codes, a list – and paste them here (Ctrl+V). Every color found shows below; click one to leave it out.':
@@ -2462,18 +2462,18 @@ export const CS: Record<string, string> = {
     'Rozhlédni se',
   'A ladybird is hiding in the meadow. Zoom in and find it!':
     'Na louce se schovává beruška. Přibliž si obrázek a najdi ji!',
-  'Zoom in to see details, move around with the hand (or two fingers), and Fit shows the whole picture.':
-    'Přiblížením uvidíš detaily, ručičkou (nebo dvěma prsty) se posouváš a Přizpůsobit ukáže celý obrázek.',
+  'Zoom in to see details, move around with the four arrows (or two fingers), and Fit shows the whole picture.':
+    'Přiblížením uvidíš detaily, čtyřmi šipkami (nebo dvěma prsty) se posouváš a Celý obrázek ukáže zase všechno.',
   'Tap Zoom in to look closer.':
     'Klepni na Přiblížit a podívej se blíž.',
   'Spread two fingers on the picture to zoom in.':
     'Roztáhni dva prsty na obrázku a přiblížíš ho.',
-  'Tap the hand – it moves the picture.':
-    'Klepni na ručičku – posouvá obrázek.',
+  'Tap the four arrows – they move the picture.':
+    'Klepni na čtyři šipky – posouvají obrázek.',
   'Drag the picture until you find the ladybird.':
     'Táhni obrázek, dokud nenajdeš berušku.',
   'You found it! Now tap Fit to see the whole picture again.':
-    'Máš ji! Teď klepni na Přizpůsobit a uvidíš zase celý obrázek.',
+    'Máš ji! Teď klepni na Celý obrázek a uvidíš ho zase celý.',
   'Night sky':
     'Noční obloha',
   'The night sky needs glowing stars. Paint them with a soft brush.':
@@ -2535,9 +2535,9 @@ export const CS: Record<string, string> = {
   'Fill the shapes with color – one tap each.':
     'Vyplň tvary barvou – každý jedním klepnutím.',
   'The Paint bucket fills a whole area at once. Tolerance decides how different the colors in it may be.':
-    'Kyblík vyplní celou plochu najednou. Tolerance určuje, jak moc se v ní můžou barvy lišit.',
+    'Kbelík vyplní celou plochu najednou. Tolerance určuje, jak moc se v ní můžou barvy lišit.',
   'Tap the Paint bucket.':
-    'Klepni na Kyblík.',
+    'Klepni na Kbelík.',
   'Tap the orange color.':
     'Klepni na oranžovou barvu.',
   'Tap inside the circle, the square and the triangle.':
@@ -2571,7 +2571,7 @@ export const CS: Record<string, string> = {
   'Tap 6 – a honeycomb cell has 6 sides.':
     'Klepni na 6 – buňka plástve má 6 stran.',
   'Turn on Fill – the cells will be full of color.':
-    'Zapni Výplň – buňky budou plné barvy.',
+    'Zapni Vyplnit barvou malování – buňky budou plné barvy.',
   'Drag from the middle of each cell outwards.':
     'Táhni od středu každé buňky ven.',
   'Bubbles':
@@ -2579,13 +2579,13 @@ export const CS: Record<string, string> = {
   'Blow 3 round soap bubbles – just the outline, you can see through them.':
     'Vyfoukni 3 kulaté mýdlové bubliny – jen obrys, je skrz ně vidět.',
   'The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.':
-    'Elipsa kreslí kruhy a ovály. Od středu začíná uprostřed; Výplň a Obrys určují, jak vypadá.',
+    'Elipsa kreslí kruhy a ovály. Ze středu začíná uprostřed; výplň a obrys určují, jak vypadá.',
   'Tap the Ellipse tool.':
     'Klepni na nástroj Elipsa.',
   'Choose From center.':
-    'Vyber Od středu.',
+    'Vyber Ze středu.',
   'Turn Fill off – a bubble is see-through.':
-    'Vypni Výplň – bublina je průhledná.',
+    'Vypni Vyplnit barvou malování – bublina je průhledná.',
   'Turn Outline on.':
     'Zapni Obrys.',
   'Drag from the middle of each bubble to its edge.':
@@ -2657,7 +2657,7 @@ export const CS: Record<string, string> = {
   'Tap Clear – the sky disappears.':
     'Klepni na Vymazat – obloha zmizí.',
   'Now take the Paint bucket.':
-    'Teď vezmi Kyblík.',
+    'Teď vezmi Kbelík.',
   'Tap the empty sky – a sunset!':
     'Klepni na prázdnou oblohu – západ slunce!',
   'Name poster':
@@ -2782,4 +2782,22 @@ export const CS: Record<string, string> = {
     'Lekce: nauč se každý nástroj krok za krokem →',
   'Lessons (learn.html, linked from the raster app’s ? guide): 20 small tasks that teach every raster tool, one at a time. A glowing frame shows what to tap next – the tool, its setting, the part of the picture – and the next step comes by itself. The Curve tool now shows the Size slider.':
     'Lekce (learn.html, odkaz je v průvodci ? v rastrové aplikaci): 20 malých úkolů, které naučí každý rastrový nástroj, jeden po druhém. Zářící rámeček ukazuje, na co klepnout – nástroj, jeho nastavení, část obrázku – a další krok přijde sám. Nástroj Křivka teď ukazuje posuvník Velikost.',
+  'File':
+    'Soubor',
+  'JPEG / WebP…':
+    'JPEG / WebP…',
+  'Brightness':
+    'Jas',
+  'Saturation':
+    'Sytost',
+  'Sharpen':
+    'Doostřit',
+  'Smooth noise':
+    'Vyhladit šum',
+  'W':
+    'Š',
+  'H':
+    'V',
+  'Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.':
+    'Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady.',
 };

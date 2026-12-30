@@ -13,42 +13,57 @@
 </head>
 <body data-mode="simple" class="raster">
 <header id="topbar">
-  <span class="brand">Mosaic Paint</span>
-  <nav class="app-switch seg-btns" aria-label="Switch app" title="Vector: tiles as shapes. Raster: paint with pixels. Palettes are shared; copy and paste images between them.">
-    <a href="index.html" data-app="vector">Vector</a><a href="raster.html" data-app="raster" aria-current="page">Raster</a>
-  </nav>
-  <div id="mode-switch" class="seg-btns" title="Simple shows the essentials; Expert adds opacity, tolerance, resizing and more">
-    <button data-mode="simple">Simple</button><button data-mode="expert">Expert</button>
+  <!-- what may scroll in a narrow window … -->
+  <div class="tb-main">
+    <span class="brand">Mosaic Paint</span>
+    <nav class="app-switch seg-btns" aria-label="Switch app" title="Vector: tiles as shapes. Raster: paint with pixels. Palettes are shared; copy and paste images between them.">
+      <a href="index.html" data-app="vector">Vector</a><a href="raster.html" data-app="raster" aria-current="page">Raster</a>
+    </nav>
+    <div id="mode-switch" class="seg-btns" title="Simple shows the essentials; Expert adds opacity, tolerance, resizing and more">
+      <button data-mode="simple">Simple</button><button data-mode="expert">Expert</button>
+    </div>
+    <span class="sep"></span>
+    <div class="menu" id="menu-file">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu-file-list">File</button>
+      <div class="menu-pop" id="menu-file-list">
+        <button id="btn-new" title="New image">New</button>
+        <button id="btn-open" title="Open an image (Ctrl+O) – you can also drop one on the canvas">Open…</button>
+        <button id="btn-import" title="Put a picture from a file into this image – drag it into place, then press Enter (or tap outside it)">Import…</button>
+        <button id="btn-examples" title="Example projects to open">Examples…</button>
+        <button id="btn-save" title="Save as PNG (Ctrl+S)">Save</button>
+        <button id="btn-history" title="Earlier versions of your image">History</button>
+        <button id="btn-install" hidden title="Install as an app that also works offline">Install app</button>
+      </div>
+    </div>
+    <div class="menu" id="menu-export">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu-export-list">Export</button>
+      <div class="menu-pop" id="menu-export-list">
+        <button id="btn-export" class="expert" title="Export as JPEG or WebP">JPEG / WebP…</button>
+        <button id="btn-3d" title="Export a 3D model for printing with filament changes – each color at its own height">3D…</button>
+        <button id="btn-print" class="expert" title="Print a real-size template with color numbers">Print…</button>
+        <button id="btn-report" title="Colors used, pieces and a shopping list">Report</button>
+        <button id="btn-share" title="Share the image as a link">Share</button>
+      </div>
+    </div>
+    <button id="btn-adjust-top" class="icon-text" title="Brightness, contrast, warmth and the other photo sliders – for the selection or the whole image"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4v12M10 4v12M16 4v12"/><circle cx="4" cy="12" r="1.8" class="knob"/><circle cx="10" cy="7" r="1.8" class="knob"/><circle cx="16" cy="13" r="1.8" class="knob"/></svg><span>Adjust</span></button>
+    <button id="btn-copy" title="Copy the selection (or the whole image) to the clipboard (Ctrl+C)">Copy</button>
+    <button id="btn-paste" title="Paste an image from the clipboard (Ctrl+V)">Paste</button>
+    <span class="grow"></span>
+    <button id="btn-guide" class="icon" title="A short guide to the app" aria-label="Guide"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M7.7 7.8a2.4 2.4 0 1 1 3.3 2.2c-.6.3-1 .8-1 1.5v.5"/><circle cx="10" cy="14.4" r=".5" class="dot"/></svg></button>
+    <select id="lang-select" title="Language" aria-label="Language"></select>
   </div>
-  <span class="sep"></span>
-  <button id="btn-new" title="New image">New</button>
-  <button id="btn-open" title="Open an image (Ctrl+O) – you can also drop one on the canvas">Open…</button>
-  <button id="btn-import" title="Put a picture from a file into this image – drag it into place, then press Enter (or tap outside it)">Import…</button>
-  <button id="btn-examples" title="Example projects to open">Examples…</button>
-  <button id="btn-save" title="Save as PNG (Ctrl+S)">Save</button>
-  <button id="btn-export" class="expert" title="Export as JPEG or WebP">Export…</button>
-  <button id="btn-3d" title="Export a 3D model for printing with filament changes – each color at its own height">3D…</button>
-  <button id="btn-print" class="expert" title="Print a real-size template with color numbers">Print…</button>
-  <button id="btn-report" title="Colors used, pieces and a shopping list">Report</button>
-  <button id="btn-history" title="Earlier versions of your image">History</button>
-  <button id="btn-share" title="Share the image as a link">Share</button>
-  <button id="btn-adjust-top" class="icon-text" title="Brightness, contrast, warmth and the other photo sliders – for the selection or the whole image"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4v12M10 4v12M16 4v12"/><circle cx="4" cy="12" r="1.8" class="knob"/><circle cx="10" cy="7" r="1.8" class="knob"/><circle cx="16" cy="13" r="1.8" class="knob"/></svg><span>Adjust</span></button>
-  <button id="btn-copy" title="Copy the selection (or the whole image) to the clipboard (Ctrl+C)">Copy</button>
-  <button id="btn-paste" title="Paste an image from the clipboard (Ctrl+V)">Paste</button>
-  <span class="sep"></span>
-  <button id="btn-undo" class="icon" title="Undo (Ctrl+Z)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5l-4 4 4 4"/><path d="M3.5 8.5h8.25a4.25 4.25 0 0 1 0 8.5H9"/></svg></button>
-  <button id="btn-redo" class="icon" title="Redo (Ctrl+Y)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5l4 4-4 4"/><path d="M16.5 8.5H8.25a4.25 4.25 0 0 0 0 8.5H11"/></svg></button>
-  <span class="sep"></span>
-  <button id="btn-zoomout" class="icon" title="Zoom out (-)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6l4.4 4.4M6 8.5h5"/></svg></button>
-  <span id="zoom-label">100%</span>
-  <button id="btn-zoomin" class="icon" title="Zoom in (+)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6l4.4 4.4M6 8.5h5M8.5 6v5"/></svg></button>
-  <button id="btn-fit" class="icon" title="Fit image (0)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5"/></svg></button>
-  <button id="btn-actual" class="expert" title="Actual pixels (1)">1:1</button>
-  <span class="sep"></span>
-  <button id="btn-guide" class="icon" title="A short guide to the app" aria-label="Guide"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M7.7 7.8a2.4 2.4 0 1 1 3.3 2.2c-.6.3-1 .8-1 1.5v.5"/><circle cx="10" cy="14.4" r=".5" class="dot"/></svg></button>
-  <select id="lang-select" title="Language" aria-label="Language"></select>
-  <button id="btn-install" hidden title="Install as an app that also works offline">Install app</button>
-  <button id="btn-panel" class="icon" title="Show the side panel"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg></button>
+  <!-- … and what is always in reach -->
+  <div class="tb-keep">
+    <button id="btn-undo" class="icon" title="Undo (Ctrl+Z)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5l-4 4 4 4"/><path d="M3.5 8.5h8.25a4.25 4.25 0 0 1 0 8.5H9"/></svg></button>
+    <button id="btn-redo" class="icon" title="Redo (Ctrl+Y)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5l4 4-4 4"/><path d="M16.5 8.5H8.25a4.25 4.25 0 0 0 0 8.5H11"/></svg></button>
+    <span class="sep"></span>
+    <button id="btn-zoomout" class="icon" title="Zoom out (-)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6l4.4 4.4M6 8.5h5"/></svg></button>
+    <span id="zoom-label">100%</span>
+    <button id="btn-zoomin" class="icon" title="Zoom in (+)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6l4.4 4.4M6 8.5h5M8.5 6v5"/></svg></button>
+    <button id="btn-fit" class="icon" title="Fit image (0)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5"/></svg></button>
+    <button id="btn-actual" class="expert" title="Actual pixels (1)">1:1</button>
+    <button id="btn-panel" class="icon" title="Show the side panel"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg></button>
+  </div>
   <input type="file" id="file-input" accept="image/*,video/*,.ora" hidden>
   <input type="file" id="import-input" accept="image/*,video/*" hidden>
 </header>

@@ -5,14 +5,14 @@ const { expect } = h;
 
 test('vector: the examples open as drawings with their palettes', async ({ page }) => {
   const { errors } = await h.open(page);
-  await page.click('#btn-examples');
+  await h.menu(page, '#btn-examples');
   await expect(page.locator('#dlg-examples .ex-card')).toHaveCount(3);
   await expect(page.locator('[data-example=coaster] img')).toHaveAttribute('src', /^data:image\/svg\+xml/);
   await page.click('[data-example=coaster]');
   await expect(page.locator('#dlg-examples')).toBeHidden();
   await expect.poll(() => page.evaluate(() => MZ.allShapes().length)).toBe(100);
   await expect(page.locator('#pal-select')).toHaveValue('Coaster');
-  await page.click('#btn-examples');
+  await h.menu(page, '#btn-examples');
   await page.click('[data-example=sign]');
   await expect.poll(() => page.evaluate(() => MZ.allShapes().length)).toBe(27 * 11);
   expect(errors).toEqual([]);
@@ -21,11 +21,11 @@ test('vector: the examples open as drawings with their palettes', async ({ page 
 test('raster: the pixel heart and the sunset mosaic', async ({ page }) => {
   await page.goto('raster.html');
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
-  await page.click('#btn-examples');
+  await h.menu(page, '#btn-examples');
   await page.click('[data-example=heart]');
   await expect.poll(() => page.evaluate(() => [RZ.doc.width, RZ.doc.height])).toEqual([16, 16]);
   expect(await page.evaluate(() => [RZ.colorAt(0, 0), RZ.colorAt(7, 7), RZ.colorAt(3, 4)])).toEqual([null, '#e63946', '#ffd6dc']);
-  await page.click('#btn-examples');
+  await h.menu(page, '#btn-examples');
   await page.click('[data-example=sunset]');
   await expect.poll(() => page.evaluate(() => RZ.doc.width)).toBe(240);
   // tiles with grout between them, in the sunset's colors
@@ -83,7 +83,7 @@ test('Esc stops a line after its first point – also while the guide is open or
 
 test('vector: "Your photo" asks for a photo, then opens Mosaic from photo', async ({ page }) => {
   await h.open(page);
-  await page.click('#btn-examples');
+  await h.menu(page, '#btn-examples');
   const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.click('[data-example=photo]')]);
   await chooser.setFiles({ name: 'photo.png', mimeType: 'image/png', buffer: h.png(60, 40, (x) => (x < 30 ? [232, 116, 63] : [74, 122, 160])) });
   await expect(page.locator('#dlg-automosaic')).toBeVisible();

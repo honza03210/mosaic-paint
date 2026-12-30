@@ -245,7 +245,7 @@ test('open an image, resize it, and get it back after a reload', async ({ page, 
 
   test.skip(browserName === 'webkit' && process.platform === 'win32', 'downloads are cancelled by WebKit on Windows');
   await page.evaluate(() => { window.showSaveFilePicker = undefined; });
-  const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#btn-save')]);
+  const [dl] = await Promise.all([page.waitForEvent('download'), h.menu(page, '#btn-save')]);
   expect(dl.suggestedFilename()).toBe('tiles.png');
 });
 

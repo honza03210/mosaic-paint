@@ -7,7 +7,7 @@ test.beforeEach(async ({ context, browserName }) => {
 });
 
 async function shareLink(page) {
-  await page.click('#btn-share');
+  await h.menu(page, '#btn-share');
   await expect(page.locator('#share-link')).toHaveValue(/#view=z/);
   const link = await page.inputValue('#share-link');
   await page.keyboard.press('Escape');

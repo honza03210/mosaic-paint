@@ -89,3 +89,20 @@ test('each language picks its own word form', () => {
   assert.deepEqual([1, 3, 5].map(n => wordForm('sk', n, ['dlaždica', 'dlaždice', 'dlaždíc'])), ['dlaždica', 'dlaždice', 'dlaždíc']);
   assert.deepEqual([1, 2, 0].map(n => wordForm('de', n, de)), ['Fliese', 'Fliesen', 'Fliesen']);
 });
+
+// a lesson has to call a button what the button says (it didn't: "Kyblík" for a button named Kbelík)
+test('lesson instructions name the buttons as the editor does', () => {
+  const pairs = [['Tap the Paint bucket.', 'Paint bucket'], ['Tap Place.', 'Place'], ['Tap Clear – the sky disappears.', 'Clear'], ['Tap Done.', 'Done'],
+    ['Choose Lasso – it goes around any shape.', 'Lasso'], ['Choose the Wand – it picks one color.', 'Wand'], ['Choose From center.', 'From center'], ['Turn on Outline.', 'Outline'],
+    ['Turn on Fill – the cells will be full of color.', 'Fill with the paint color'], ['This box is shaded. Slide Tolerance up to 60 or more.', 'Tolerance'],
+    ['Tap Zoom in to look closer.', 'Zoom in (+)'], ['You found it! Now tap Fit to see the whole picture again.', 'Fit image (0)'],
+    ['Click a color, then click the tiles with Paint. Made a mistake? The arrow at the top takes it back.', 'Paint']];
+  for (const [lang, dict] of Object.entries(DICTS)) {
+    if (lang === 'en') continue;
+    for (const [says, button] of pairs) {
+      const name = dict[button].replace(/ \(.*/, '').toLowerCase();
+      // all its words, but for their endings (Hůlka – Vyber Hůlku)
+      for (const word of name.split(' ')) assert.ok(dict[says].toLowerCase().includes(word.length > 4 ? word.slice(0, -1) : word), `${lang}: "${dict[says]}" should name the button "${dict[button]}"`);
+    }
+  }
+});

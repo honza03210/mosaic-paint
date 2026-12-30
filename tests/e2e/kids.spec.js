@@ -21,6 +21,7 @@ test('Simple shows only the basic tools (with words), the colors and the essenti
   // Expert: all of it again
   await page.click('#mode-switch [data-mode=expert]');
   expect((await visibleTools()).length).toBeGreaterThan(8);
+  await page.click('#menu-export .menu-btn');
   await expect(page.locator('#btn-report')).toBeVisible();
   await expect(page.locator('#pal-select')).toBeVisible();
   await expect(page.locator('[data-tool=line] .tl')).toBeHidden();

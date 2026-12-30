@@ -77,7 +77,7 @@ test('New starts over with a single page', async ({ page }) => {
   await page.click('#page-add');
   await page.click('#page-add');
   expect((await tabs(page)).length).toBe(3);
-  await page.click('#btn-new');
+  await h.menu(page, '#btn-new');
   await h.answer(page);
   expect(await tabs(page)).toEqual(['Page 1']);
 });

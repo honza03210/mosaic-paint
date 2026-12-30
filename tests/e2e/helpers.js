@@ -116,4 +116,11 @@ async function expert(page) {
   });
 }
 
-module.exports = { expect, blank, open, expert, scr, drag, click, key, fills, expectFills, near, colorAt, count, setState, png, answer };
+/** Clicks a command of the top bar – inside its menu (File, Export), opened first. */
+async function menu(page, sel) {
+  const b = page.locator(sel);
+  if (!await b.isVisible()) await page.locator('.menu', { has: b }).locator('.menu-btn').click();
+  await b.click();
+}
+
+module.exports = { menu, expect, blank, open, expert, scr, drag, click, key, fills, expectFills, near, colorAt, count, setState, png, answer };
