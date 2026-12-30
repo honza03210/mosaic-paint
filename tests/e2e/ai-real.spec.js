@@ -36,7 +36,7 @@ for (const engine of ['webgpu', 'cpu', 'phone']) test(`the add-ons, downloaded a
   page.on('requestfailed', r => console.log('failed:', r.url().slice(0, 120), r.failure()?.errorText));
   // every status message, as it comes
   await page.addInitScript(() => addEventListener('DOMContentLoaded', () => new MutationObserver(() => console.log('status:', document.querySelector('#st-msg')?.textContent)).observe(document.querySelector('#st-msg'), { childList: true, characterData: true, subtree: true })));
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(ball);
   await page.click('#btn-fit');

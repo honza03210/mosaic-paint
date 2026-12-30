@@ -43,10 +43,10 @@ test('the tools keep only their simplest choices: corners for Shapes, kind and s
   const { size, side } = await page.evaluate(() => ({ size: MZ.state.pattern.size, side: Math.min(MZ.state.doc.w, MZ.state.doc.h) }));
   expect(Math.abs(size - side / 6)).toBeLessThan(side / 600); // (rounded to 3 figures)
   await expect(page.locator('#pat-sizes [data-tiles="6"]')).toHaveClass(/active/);
-  // the bucket: only the color mix switch (its long note is Expert's)
+  // the bucket has none: mixing is in the color row
   await page.click('[data-tool=bucket]');
-  await expect(page.locator('#mix-on')).toBeVisible();
-  await expect(page.locator('section.tool-opts[data-for=bucket] > p.note')).toBeHidden();
+  await expect(page.locator('section.tool-opts[data-for=bucket]')).toBeHidden();
+  await expect(page.locator('#btn-kid-mix')).toBeVisible();
 });
 
 test('a whole mosaic the simple way: big tiles over the page, then paint one', async ({ page }) => {
@@ -79,32 +79,38 @@ test('the guide in Simple mode talks only about what children see', async ({ pag
   await expect(card.locator('.guide-count')).toHaveText('1 of 5');
 });
 
-test('Simple mode: the color mix can be switched off – and picking one color switches it off by itself', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('mz-mix', JSON.stringify({ on: true, colors: ['#e76f51', '#2a9d8f'], avoid: true })));
+test('Simple mode: Mix, then tap the colors – every tile gets one of them; Mix again: one color', async ({ page }) => {
   await h.open(page, { mode: 'simple' });
+  const mix = page.locator('#btn-kid-mix'), kc = page.locator('#kid-colors .kc'), pal = await page.evaluate(() => MZ.state.palette);
+  await kc.nth(2).click();
+  await expect(mix).toHaveAttribute('aria-pressed', 'false');
+  await mix.click();
+  await expect(mix).toHaveAttribute('aria-pressed', 'true');
+  expect(await page.evaluate(() => MZ.state.tool)).toBe('bucket');
+  // the color it was painting with is the first; two more join, one leaves again
+  await expect(kc.nth(2)).toHaveClass(/in-mix/);
+  for (const i of [4, 7, 9]) await kc.nth(i).click();
+  await kc.nth(9).click();
+  await expect(page.locator('#kid-colors .kc.in-mix')).toHaveCount(3);
+  // a page of tiles, painted across: only those three, more than one of them
+  await page.click('[data-tool=pattern]');
+  await page.click('#pat-sizes [data-tiles="6"]');
+  await page.click('#btn-pat-page');
   await page.click('[data-tool=bucket]');
-  await expect(page.locator('#mix-on')).toBeVisible();
-  await expect(page.locator('#mix-on')).toBeChecked();
-  // one swatch, without Shift: that color, no mix
-  const want = await page.evaluate(() => MZ.state.palette[3]);
-  await page.locator('#kid-colors .kc').nth(4).click();
-  await expect(page.locator('#mix-on')).not.toBeChecked();
-  await expect(page.locator('#st-msg')).toContainText('Mixing off');
-  await expect(page.locator('#mix-hint')).toContainText('Off:');
-  expect(await page.evaluate(() => MZ.state.fill)).toBe(want);
-  // painting now uses that one color
+  for (let i = 0; i < 6; i++) await h.drag(page, { x: 60, y: 83 + 166 * i }, { x: 940, y: 83 + 166 * i }, { steps: 20 });
+  const used = await page.evaluate(() => [...new Set([...document.querySelectorAll('.mz-fill')].map(e => e.getAttribute('fill')))]);
+  expect(used.length).toBeGreaterThan(1);
+  for (const c of used) expect([pal[1], pal[3], pal[6]]).toContain(c);
+  // one color again
+  await mix.click();
+  await kc.nth(5).click();
   const s = await h.scr(page, { x: 500, y: 500 });
   await page.mouse.click(s.x, s.y);
-  expect(await page.evaluate(() => [...document.querySelectorAll('.mz-fill')].map(e => e.getAttribute('fill')))).toEqual([want]);
-  // Shift+click puts colors into the mix from the row, too
-  await page.locator('#kid-colors .kc').nth(6).click({ modifiers: ['Shift'] });
-  await expect(page.locator('#mix-on')).toBeChecked();
-  await expect(page.locator('#kid-colors .kc').nth(6)).toHaveClass(/in-mix/);
-  await page.locator('#kid-colors .kc').nth(6).click({ modifiers: ['Shift'] });
-  await page.uncheck('#mix-on');
-  // and it can be switched on again
-  await page.check('#mix-on');
-  await expect(page.locator('#mix-hint')).toContainText('at random');
+  expect(await h.colorAt(page, { x: 500, y: 500 })).toBe(pal[4]);
+  // the ∅ tile ends the mixing, too (it erases)
+  await mix.click();
+  await kc.nth(0).click();
+  await expect(mix).toHaveAttribute('aria-pressed', 'false');
 });
 
 test('Simple mode: add a color and clear the palette', async ({ page }) => {

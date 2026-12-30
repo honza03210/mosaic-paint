@@ -19,7 +19,7 @@ test('vector: the examples open as drawings with their palettes', async ({ page 
 });
 
 test('raster: the pixel heart and the sunset mosaic', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await h.menu(page, '#btn-examples');
   await page.click('[data-example=heart]');
@@ -57,7 +57,7 @@ test('the guide opens the first time, points at the parts it explains, and the ?
   await page.click('#guide .guide-close');
   await expect(page.locator('#guide')).toBeHidden();
   // the raster app has its own
-  await page.goto('raster.html');
+  await h.raster(page);
   await expect(page.locator('#guide h2')).toHaveText('Welcome to Mosaic Paint Raster');
 });
 

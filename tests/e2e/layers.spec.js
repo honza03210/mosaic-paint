@@ -5,7 +5,7 @@ const h = require('./helpers');
 const { expect } = h;
 
 async function open(page) {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   // the bottom layer: blue
   await page.evaluate(() => { RZ.blank(40, 20, '#0000ff'); });

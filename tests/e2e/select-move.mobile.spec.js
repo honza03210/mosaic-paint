@@ -16,7 +16,7 @@ async function finger(page, pts) {
 }
 
 test('wand: a finger drag inside the selection moves it; a tap selects anew', async ({ page }) => {
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(120, 60);

@@ -39,7 +39,7 @@ async function api(page, pending) {
 }
 
 test('the compressor: reads the video, makes it again to fit, and the result is a video of the same length', async ({ page }) => {
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   await page.waitForFunction(() => window.RZ && RZ.ready);
   await page.addScriptTag({ path: path.join(__dirname, '..', '..', 'dist', 'compress.js') });
   const r = await page.evaluate(async (bytes) => {
@@ -63,7 +63,7 @@ test('"Compress video" on a chat video: read in pieces, compressed, posted – t
   await page.addInitScript(fakeSdk);
   // (it says it is 30 MB, so it gets compressed, not posted as it is)
   const { posted, ranges } = await api(page, { mode: 'compress', filename: 'clip.webm', size: 30 * MB, media: '/api/media?u=x&exp=1&sig=s' });
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   const d = page.locator('#dlg-compress');
   await expect(d).toBeVisible();
   await expect(d.locator('.cz-src')).toContainText('clip.webm · 30 MB · 0:01 · 64 × 48', { timeout: 15000 });
@@ -86,7 +86,7 @@ test('"Compress video" on a chat video: read in pieces, compressed, posted – t
 test('a video from the device that is small enough already goes as it is; the button opens the dialog any time', async ({ page }) => {
   await page.addInitScript(fakeSdk);
   const { posted } = await api(page, { mode: 'compress', filename: 'video.mp4', size: null, media: null });
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   const d = page.locator('#dlg-compress');
   await expect(d).toBeVisible();
   await expect(d.locator('.cz-src')).toContainText('Choose a video from your device.');

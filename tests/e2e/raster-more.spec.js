@@ -7,7 +7,7 @@ const { expect } = h;
 async function open(page) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(60, 40);
@@ -160,7 +160,7 @@ test('mosaic tile shapes: hexagons and irregular tiles in palette colors with gr
 });
 
 test('opening a very big image offers to scale it down; a photo-like one gets a hint to reduce its colors', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   const big = h.png(2400, 600, (x) => (x < 1200 ? [200, 30, 30] : [30, 30, 200]));
   // declined: kept as it is
@@ -179,7 +179,7 @@ test('opening a very big image offers to scale it down; a photo-like one gets a 
 });
 
 test('image editing: rotate, flip, rotate by an angle, trim, crop and keep proportions', async ({ page }) => {
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(40, 20);
@@ -226,7 +226,7 @@ test('image editing: rotate, flip, rotate by an angle, trim, crop and keep propo
 });
 
 test('pen pressure: a light pen paints thinner, a firm one at full size', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => { RZ.blank(100, 60); RZ.setTool('brush'); Object.assign(RZ.state, { size: 20, opacity: 1, fill: '#000000', pressure: true }); });
   /** A pen stroke across the image at y 30 (as a tablet sends it), and how thick it came out at x 50. */
@@ -251,7 +251,7 @@ test('pen pressure: a light pen paints thinner, a firm one at full size', async 
 });
 
 test('brush tips: soft edges, spray dots, calligraphy thick and thin, chalk grain', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await expect(page.locator('#opt-tip')).toBeVisible();
   /** A black stroke from a to b with a tip; returns, across the stroke's middle, how many pixels are
@@ -300,7 +300,7 @@ test('brush tips: soft edges, spray dots, calligraphy thick and thin, chalk grai
 });
 
 test('brush tips: the spray builds up while held still; the nib angle; Shift+B switches tips', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   const ev = (kind, x, y) => page.evaluate(([kind, x, y]) => {
     const p = RZ.screen(x, y);
@@ -361,7 +361,7 @@ test('brush tips: the spray builds up while held still; the nib angle; Shift+B s
 });
 
 test('ellipse and curve tools paint pixels: filled and outlined shapes, open curves as lines', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));

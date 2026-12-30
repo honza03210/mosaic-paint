@@ -92,7 +92,9 @@ test('each language picks its own word form', () => {
 
 // a lesson has to call a button what the button says (it didn't: "Kyblík" for a button named Kbelík)
 test('lesson instructions name the buttons as the editor does', () => {
-  const pairs = [['Tap the Paint bucket.', 'Paint bucket'], ['Tap Place.', 'Place'], ['Tap Clear – the sky disappears.', 'Clear'], ['Tap Done.', 'Done'],
+  const pairs = [['Tap the Paint bucket.', 'Bucket'], ['Tap the Brush.', 'Brush'], ['Tap the Pencil.', 'Pencil'], ['Tap the Eraser.', 'Eraser'], ['Tap the color picker – the dropper.', 'Picker'],
+    ['Tap Shapes.', 'Shapes'], ['Tap Circles.', 'Circles'], ['Tap the Select tool.', 'Select'], ['Tap the Text tool.', 'Text'], ['Tap the Curve tool.', 'Curve'], ['Tap the Remove tool.', 'Remove'],
+    ['Tap the Clone tool – the stamp.', 'Clone'], ['Tap the Heal tool – the plaster.', 'Heal'], ['Tap the Blur tool – the drop.', 'Blur'], ['Now tap the Noise tool – the dots.', 'Noise'], ['Tap the Twist tool – the spiral.', 'Twist'], ['Tap Place.', 'Place'], ['Tap Clear – the sky disappears.', 'Clear'], ['Tap Done.', 'Done'],
     ['Choose Lasso – it goes around any shape.', 'Lasso'], ['Choose the Wand – it picks one color.', 'Wand'], ['Choose From center.', 'From center'], ['Turn on Outline.', 'Outline'],
     ['Turn on Fill – the cells will be full of color.', 'Fill with the paint color'], ['This box is shaded. Slide Tolerance up to 60 or more.', 'Tolerance'],
     ['Tap Zoom in to look closer.', 'Zoom in (+)'], ['You found it! Now tap Fit to see the whole picture again.', 'Fit image (0)'],
@@ -102,7 +104,7 @@ test('lesson instructions name the buttons as the editor does', () => {
     for (const [says, button] of pairs) {
       const name = dict[button].replace(/ \(.*/, '').toLowerCase();
       // all its words, but for their endings (Hůlka – Vyber Hůlku)
-      for (const word of name.split(' ')) assert.ok(dict[says].toLowerCase().includes(word.length > 4 ? word.slice(0, -1) : word), `${lang}: "${dict[says]}" should name the button "${dict[button]}"`);
+      for (const word of name.split(' ')) assert.ok(dict[says].toLowerCase().includes(word.length > 3 ? word.slice(0, -1) : word), `${lang}: "${dict[says]}" should name the button "${dict[button]}"`);
     }
   }
 });

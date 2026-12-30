@@ -101,6 +101,8 @@ export function renderLayers(): void {
 function draw(): void {
   const list = $('#layer-list');
   if (!list) return;
+  // Simple mode has no layers – but a picture that has several keeps the list (one can't tell what is painted on)
+  $('#layers-section').classList.toggle('expert', layers.length < 2);
   // top layer first, as they lie
   list.innerHTML = layers.map((L, i) => `<li class="layer${i === active ? ' active' : ''}" data-i="${i}" aria-current="${i === active}">
 <button class="layer-eye" aria-pressed="${L.visible}" title="${esc(L.visible ? t('Hide this layer') : t('Show this layer'))}" aria-label="${esc(t('Show {name}', { name: L.name }))}">${L.visible ? '◉' : '○'}</button>

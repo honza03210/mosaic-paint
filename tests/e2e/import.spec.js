@@ -4,7 +4,7 @@ const h = require('./helpers');
 const { expect } = h;
 
 test('Import: a bigger picture comes in scaled to fit, floating; Enter places it; the rest of the image stays', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => { RZ.blank(120, 80, '#0000ff'); RZ.setTool('brush'); });
   // a 300 × 200 picture: red
@@ -23,7 +23,7 @@ test('Import: a bigger picture comes in scaled to fit, floating; Enter places it
 });
 
 test('Import: a smaller picture keeps its size', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => RZ.blank(200, 100));
   await page.setInputFiles('#import-input', { name: 'g.png', mimeType: 'image/png', buffer: h.png(40, 30, () => [0, 200, 0]) });

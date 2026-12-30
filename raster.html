@@ -19,7 +19,7 @@
     <nav class="app-switch seg-btns" aria-label="Switch app" title="Vector: tiles as shapes. Raster: paint with pixels. Palettes are shared; copy and paste images between them.">
       <a href="index.html" data-app="vector">Vector</a><a href="raster.html" data-app="raster" aria-current="page">Raster</a>
     </nav>
-    <div id="mode-switch" class="seg-btns" title="Simple shows the essentials; Expert adds opacity, tolerance, resizing and more">
+    <div id="mode-switch" class="seg-btns" title="Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export">
       <button data-mode="simple">Simple</button><button data-mode="expert">Expert</button>
     </div>
     <span class="sep"></span>
@@ -28,26 +28,27 @@
       <div class="menu-pop" id="menu-file-list">
         <button id="btn-new" title="New image">New</button>
         <button id="btn-open" title="Open an image (Ctrl+O) – you can also drop one on the canvas">Open…</button>
-        <button id="btn-import" title="Put a picture from a file into this image – drag it into place, then press Enter (or tap outside it)">Import…</button>
-        <button id="btn-examples" title="Example projects to open">Examples…</button>
+        <button id="btn-import" class="expert" title="Put a picture from a file into this image – drag it into place, then press Enter (or tap outside it)">Import…</button>
+        <button id="btn-examples" class="expert" title="Example projects to open">Examples…</button>
         <button id="btn-save" title="Save as PNG (Ctrl+S)">Save</button>
-        <button id="btn-history" title="Earlier versions of your image">History</button>
-        <button id="btn-install" hidden title="Install as an app that also works offline">Install app</button>
+        <button id="btn-history" class="expert" title="Earlier versions of your image">History</button>
+        <button id="btn-install" class="expert" hidden title="Install as an app that also works offline">Install app</button>
       </div>
     </div>
-    <div class="menu" id="menu-export">
+    <div class="menu expert" id="menu-export">
       <button class="menu-btn" aria-expanded="false" aria-controls="menu-export-list">Export</button>
       <div class="menu-pop" id="menu-export-list">
         <button id="btn-export" class="expert" title="Export as JPEG or WebP">JPEG / WebP…</button>
-        <button id="btn-3d" title="Export a 3D model for printing with filament changes – each color at its own height">3D…</button>
+        <button id="btn-3d" class="expert" title="Export a 3D model for printing with filament changes – each color at its own height">3D…</button>
         <button id="btn-print" class="expert" title="Print a real-size template with color numbers">Print…</button>
-        <button id="btn-report" title="Colors used, pieces and a shopping list">Report</button>
-        <button id="btn-share" title="Share the image as a link">Share</button>
+        <button id="btn-report" class="expert" title="Colors used, pieces and a shopping list">Report</button>
+        <button id="btn-share" class="expert" title="Share the image as a link">Share</button>
       </div>
     </div>
-    <button id="btn-adjust-top" class="icon-text" title="Brightness, contrast, warmth and the other photo sliders – for the selection or the whole image"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4v12M10 4v12M16 4v12"/><circle cx="4" cy="12" r="1.8" class="knob"/><circle cx="10" cy="7" r="1.8" class="knob"/><circle cx="16" cy="13" r="1.8" class="knob"/></svg><span>Adjust</span></button>
-    <button id="btn-copy" title="Copy the selection (or the whole image) to the clipboard (Ctrl+C)">Copy</button>
-    <button id="btn-paste" title="Paste an image from the clipboard (Ctrl+V)">Paste</button>
+    <button id="btn-mosaic-top" class="primary simple-only" title="Turn the picture into tiles – with an empty page, first choose a photo"><span class="long">Make a mosaic</span><span class="short">Mosaic</span></button>
+    <button id="btn-adjust-top" class="icon-text expert" title="Brightness, contrast, warmth and the other photo sliders – for the selection or the whole image"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4v12M10 4v12M16 4v12"/><circle cx="4" cy="12" r="1.8" class="knob"/><circle cx="10" cy="7" r="1.8" class="knob"/><circle cx="16" cy="13" r="1.8" class="knob"/></svg><span>Adjust</span></button>
+    <button id="btn-copy" class="expert" title="Copy the selection (or the whole image) to the clipboard (Ctrl+C)">Copy</button>
+    <button id="btn-paste" class="expert" title="Paste an image from the clipboard (Ctrl+V)">Paste</button>
     <span class="grow"></span>
     <button id="btn-guide" class="icon" title="A short guide to the app" aria-label="Guide"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M7.7 7.8a2.4 2.4 0 1 1 3.3 2.2c-.6.3-1 .8-1 1.5v.5"/><circle cx="10" cy="14.4" r=".5" class="dot"/></svg></button>
     <select id="lang-select" title="Language" aria-label="Language"></select>
@@ -71,58 +72,58 @@
 <div id="main">
   <nav id="tools">
     <button data-tool="select" title="Select – drag a rectangle, then drag it to move (V)">
-      <svg viewBox="0 0 20 20"><path d="M3 3h14v14H3z" class="st" stroke-dasharray="3 2"/></svg>
+      <svg viewBox="0 0 20 20"><path d="M3 3h14v14H3z" class="st" stroke-dasharray="3 2"/></svg><span class="tl">Select</span>
     </button>
     <button data-tool="brush" title="Brush – soft edges (B)">
-      <svg viewBox="0 0 20 20"><path d="M17 2l1 1-8 9-2-2z"/><path d="M7.5 11.5l1.5 1.5c0 2.5-2 4.5-6 4.5 1.2-1 1-2.5 1.5-4 .5-1.2 1.6-2 3-2z"/></svg>
+      <svg viewBox="0 0 20 20"><path d="M17 2l1 1-8 9-2-2z"/><path d="M7.5 11.5l1.5 1.5c0 2.5-2 4.5-6 4.5 1.2-1 1-2.5 1.5-4 .5-1.2 1.6-2 3-2z"/></svg><span class="tl">Brush</span>
     </button>
     <button data-tool="pencil" title="Pencil – hard pixels in exact colors (P)">
-      <svg viewBox="0 0 20 20"><path d="M3 17l1-4L14 3l3 3L7 16z" class="st"/><path d="M12 5l3 3" class="st"/></svg>
+      <svg viewBox="0 0 20 20"><path d="M3 17l1-4L14 3l3 3L7 16z" class="st"/><path d="M12 5l3 3" class="st"/></svg><span class="tl">Pencil</span>
     </button>
     <button data-tool="eraser" title="Eraser (E)">
-      <svg viewBox="0 0 20 20"><path d="M8 17L2 11l8-8 8 8-6 6z" class="st"/><path d="M5 8l7 7" class="st"/><path d="M8 17h9" class="st"/></svg>
+      <svg viewBox="0 0 20 20"><path d="M8 17L2 11l8-8 8 8-6 6z" class="st"/><path d="M5 8l7 7" class="st"/><path d="M8 17h9" class="st"/></svg><span class="tl">Eraser</span>
     </button>
-    <button data-tool="clone" title="Clone – paint with a copy of another part of the image · Alt+click or the first tap sets where to copy from (S)">
-      <svg viewBox="0 0 20 20"><path d="M7.5 2.5h5v3.5l-1.2 3.5H8.7L7.5 6z" class="st"/><path d="M3 10.5h14v3.5H3z" class="st"/><path d="M5 17h10" class="st"/></svg>
+    <button data-tool="clone" class="expert" title="Clone – paint with a copy of another part of the image · Alt+click or the first tap sets where to copy from (S)">
+      <svg viewBox="0 0 20 20"><path d="M7.5 2.5h5v3.5l-1.2 3.5H8.7L7.5 6z" class="st"/><path d="M3 10.5h14v3.5H3z" class="st"/><path d="M5 17h10" class="st"/></svg><span class="tl">Clone</span>
     </button>
-    <button data-tool="heal" title="Heal – like Clone, but the copy takes the color and light of the place you paint: for blemishes, spots and scratches (J)">
-      <svg viewBox="0 0 20 20"><rect x="2.5" y="7" width="15" height="6" rx="3" class="st" transform="rotate(-40 10 10)"/><path d="M9 9.2h2v2H9z"/><path d="M7.3 10.3h1.4v1.4H7.3zM11.3 8.3h1.4v1.4h-1.4z"/></svg>
+    <button data-tool="heal" class="expert" title="Heal – like Clone, but the copy takes the color and light of the place you paint: for blemishes, spots and scratches (J)">
+      <svg viewBox="0 0 20 20"><rect x="2.5" y="7" width="15" height="6" rx="3" class="st" transform="rotate(-40 10 10)"/><path d="M9 9.2h2v2H9z"/><path d="M7.3 10.3h1.4v1.4H7.3zM11.3 8.3h1.4v1.4h-1.4z"/></svg><span class="tl">Heal</span>
     </button>
-    <button data-tool="remove" title="Remove – paint over something to make it disappear: it is filled from the picture around it (R)">
-      <svg viewBox="0 0 20 20"><path d="M3 15.5L12.5 6l3 3L6 18.5H3z" class="st"/><path d="M14 4.5l1.5-1.5 3 3L17 7.5" class="st"/><path d="M11 17.5h7" class="st" stroke-dasharray="1.5 1.5"/></svg>
+    <button data-tool="remove" class="expert" title="Remove – paint over something to make it disappear: it is filled from the picture around it (R)">
+      <svg viewBox="0 0 20 20"><path d="M3 15.5L12.5 6l3 3L6 18.5H3z" class="st"/><path d="M14 4.5l1.5-1.5 3 3L17 7.5" class="st"/><path d="M11 17.5h7" class="st" stroke-dasharray="1.5 1.5"/></svg><span class="tl">Remove</span>
     </button>
-    <button data-tool="blur" title="Blur – paint to soften: blends the edges of a pasted photo into the picture (U)">
-      <svg viewBox="0 0 20 20"><path d="M10 2.5c3.2 4.2 5.2 6.8 5.2 9.3a5.2 5.2 0 0 1-10.4 0c0-2.5 2-5.1 5.2-9.3z" class="st"/><path d="M7.6 12.2a2.6 2.6 0 0 0 2.4 2.4" class="st"/></svg>
+    <button data-tool="blur" class="expert" title="Blur – paint to soften: blends the edges of a pasted photo into the picture (U)">
+      <svg viewBox="0 0 20 20"><path d="M10 2.5c3.2 4.2 5.2 6.8 5.2 9.3a5.2 5.2 0 0 1-10.4 0c0-2.5 2-5.1 5.2-9.3z" class="st"/><path d="M7.6 12.2a2.6 2.6 0 0 0 2.4 2.4" class="st"/></svg><span class="tl">Blur</span>
     </button>
-    <button data-tool="noise" title="Noise – paint to add grain: makes a smooth or pasted part match a photo's texture (N)">
-      <svg viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" rx="2" class="st"/><path d="M6 6h1.6v1.6H6zM10.2 6.8h1.6v1.6h-1.6zM13 5.6h1.6v1.6H13zM7.6 10h1.6v1.6H7.6zM12 10.8h1.6v1.6H12zM5.6 13h1.6v1.6H5.6zM9.6 13.4h1.6V15H9.6z"/></svg>
+    <button data-tool="noise" class="expert" title="Noise – paint to add grain: makes a smooth or pasted part match a photo's texture (N)">
+      <svg viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" rx="2" class="st"/><path d="M6 6h1.6v1.6H6zM10.2 6.8h1.6v1.6h-1.6zM13 5.6h1.6v1.6H13zM7.6 10h1.6v1.6H7.6zM12 10.8h1.6v1.6H12zM5.6 13h1.6v1.6H5.6zM9.6 13.4h1.6V15H9.6z"/></svg><span class="tl">Noise</span>
     </button>
-    <button data-tool="twist" title="Twist – press, drag out for the size, go round to swirl the picture (W)">
-      <svg viewBox="0 0 20 20"><path d="M10 10.5a1.2 1.2 0 1 1 1.2-1.4 2.6 2.6 0 0 1-2.9 3.2 4 4 0 0 1-3.3-4.6 5.4 5.4 0 0 1 6.3-4.3 6.8 6.8 0 0 1 5.3 7.8 7.6 7.6 0 0 1-4 5.4" class="st"/></svg>
+    <button data-tool="twist" class="expert" title="Twist – press, drag out for the size, go round to swirl the picture (W)">
+      <svg viewBox="0 0 20 20"><path d="M10 10.5a1.2 1.2 0 1 1 1.2-1.4 2.6 2.6 0 0 1-2.9 3.2 4 4 0 0 1-3.3-4.6 5.4 5.4 0 0 1 6.3-4.3 6.8 6.8 0 0 1 5.3 7.8 7.6 7.6 0 0 1-4 5.4" class="st"/></svg><span class="tl">Twist</span>
     </button>
-    <button data-tool="text" title="Text – tap to type; fonts, outline, shadow and curved text (T)">
-      <svg viewBox="0 0 20 20"><path d="M4 4.5V3h12v1.5M10 3v14M7.5 17h5" class="st"/></svg>
+    <button data-tool="text" class="expert" title="Text – tap to type; fonts, outline, shadow and curved text (T)">
+      <svg viewBox="0 0 20 20"><path d="M4 4.5V3h12v1.5M10 3v14M7.5 17h5" class="st"/></svg><span class="tl">Text</span>
     </button>
     <button data-tool="line" title="Line (L)">
-      <svg viewBox="0 0 20 20"><path d="M3 17L17 3" class="st"/><rect x="1.5" y="15.5" width="3" height="3"/><rect x="15.5" y="1.5" width="3" height="3"/></svg>
+      <svg viewBox="0 0 20 20"><path d="M3 17L17 3" class="st"/><rect x="1.5" y="15.5" width="3" height="3"/><rect x="15.5" y="1.5" width="3" height="3"/></svg><span class="tl">Line</span>
     </button>
     <button data-tool="ngon" title="Regular polygon (G)">
-      <svg viewBox="0 0 20 20"><path d="M10 2l7 4v8l-7 4-7-4V6z" class="st"/></svg>
+      <svg viewBox="0 0 20 20"><path d="M10 2l7 4v8l-7 4-7-4V6z" class="st"/></svg><span class="tl">Shapes</span>
     </button>
     <button data-tool="ellipse" title="Ellipse – Shift: circle (O)">
-      <svg viewBox="0 0 20 20"><ellipse cx="10" cy="10" rx="8" ry="5.5" class="st"/></svg>
+      <svg viewBox="0 0 20 20"><ellipse cx="10" cy="10" rx="8" ry="5.5" class="st"/></svg><span class="tl">Circles</span>
     </button>
-    <button data-tool="curve" title="Curve – click its points (C)">
-      <svg viewBox="0 0 20 20"><path d="M2 16C5 2 10 2 11 9s6 7 7-5" class="st"/><rect x="0.5" y="14.5" width="3" height="3"/><rect x="16.5" y="2.5" width="3" height="3"/></svg>
+    <button data-tool="curve" class="expert" title="Curve – click its points (C)">
+      <svg viewBox="0 0 20 20"><path d="M2 16C5 2 10 2 11 9s6 7 7-5" class="st"/><rect x="0.5" y="14.5" width="3" height="3"/><rect x="16.5" y="2.5" width="3" height="3"/></svg><span class="tl">Curve</span>
     </button>
     <button data-tool="bucket" title="Paint bucket – fill an area (F)">
-      <svg viewBox="0 0 20 20"><path d="M3 9l6-6 7 7-6 6z" class="st"/><path d="M16.5 12.5c1.2 1.8 1.8 2.9 1.8 3.6a1.8 1.8 0 01-3.6 0c0-.7.6-1.8 1.8-3.6z"/></svg>
+      <svg viewBox="0 0 20 20"><path d="M3 9l6-6 7 7-6 6z" class="st"/><path d="M16.5 12.5c1.2 1.8 1.8 2.9 1.8 3.6a1.8 1.8 0 01-3.6 0c0-.7.6-1.8 1.8-3.6z"/></svg><span class="tl">Bucket</span>
     </button>
-    <button data-tool="picker" title="Pick a color (I, or Alt+click with any paint tool)">
-      <svg viewBox="0 0 20 20"><path d="M3 17l1-3 8-8 2 2-8 8z" class="st"/><path d="M12 4l2-2 4 4-2 2z"/></svg>
+    <button data-tool="picker" class="expert" title="Pick a color (I, or Alt+click with any paint tool)">
+      <svg viewBox="0 0 20 20"><path d="M3 17l1-3 8-8 2 2-8 8z" class="st"/><path d="M12 4l2-2 4 4-2 2z"/></svg><span class="tl">Picker</span>
     </button>
-    <button data-tool="pan" title="Pan (H, or hold Space / middle mouse / two fingers)">
-      <svg viewBox="0 0 20 20"><path d="M10 1l3 3h-2v5h5V7l3 3-3 3v-2h-5v5h2l-3 3-3-3h2v-5H4v2l-3-3 3-3v2h5V4H7z"/></svg>
+    <button data-tool="pan" class="expert" title="Pan (H, or hold Space / middle mouse / two fingers)">
+      <svg viewBox="0 0 20 20"><path d="M10 1l3 3h-2v5h5V7l3 3-3 3v-2h-5v5h2l-3 3-3-3h2v-5H4v2l-3-3 3-3v2h5V4H7z"/></svg><span class="tl">Move</span>
     </button>
   </nav>
 
@@ -148,7 +149,7 @@
   <aside id="panel">
     <section>
       <h3>Colors</h3>
-      <div class="row pal-row">
+      <div class="row pal-row expert">
         <select id="pal-select" title="Your saved palettes (shared with the vector app)"></select>
         <button id="btn-pal-new" class="icon" title="New palette"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button>
         <button id="btn-pal-rename" class="icon" title="Rename this palette"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16l.8-3.6L13.500 3.700l2.800 2.800-8.700 8.700zM11.500 5.700l2.800 2.800"/></svg></button>
@@ -156,18 +157,19 @@
       </div>
       <div class="active-colors">
         <div class="ac" title="Paint color – brush, pencil, lines, polygons and the bucket. Click to choose any color"><span>Paint</span><div id="ac-fill" class="acbox"></div></div>
-        <div class="ac" title="Outline color – the outline of polygons. Click to choose any color"><span>Outline</span><div id="ac-stroke" class="acbox"></div></div>
-        <button id="btn-swap" class="icon" title="Swap paint and outline colors (X)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.500 3.500L3 7l3.500 3.500M3 7h13M13.500 9.500L17 13l-3.500 3.500M17 13H4"/></svg></button>
-        <label class="sw-w" title="Brush, pencil, eraser and line size in pixels ( [ and ] )">Size <input id="opt-size" type="number" min="1" max="500" step="1"></label>
+        <div class="ac expert" title="Outline color – the outline of polygons. Click to choose any color"><span>Outline</span><div id="ac-stroke" class="acbox"></div></div>
+        <button id="btn-swap" class="icon expert" title="Swap paint and outline colors (X)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.500 3.500L3 7l3.500 3.500M3 7h13M13.500 9.500L17 13l-3.500 3.500M17 13H4"/></svg></button>
+        <label class="sw-w expert" title="Brush, pencil, eraser and line size in pixels ( [ and ] )">Size <input id="opt-size" type="number" min="1" max="500" step="1"></label>
       </div>
       <div id="palette"></div>
-      <div class="row add-row">
+      <div class="row simple-only"><button id="btn-kid-add" title="Choose any color and add it to the palette">＋ Add a color</button><button data-pal-setup title="Paste colors copied on another website">Paste colors…</button><button id="btn-kid-clear" title="Remove all colors from the palette">Clear palette</button></div>
+      <div class="row add-row expert">
         <span id="color-preview" class="mini"></span>
         <input id="color-input" type="text" placeholder="Paste #hex, rgb(), name…" spellcheck="false" autocomplete="off">
         <button id="btn-add-color" class="primary">Add color</button>
         <button id="btn-choose-color" title="Choose any color: a color area, a hue slider and a color code">Choose…</button>
       </div>
-      <div class="row small">
+      <div class="row small expert">
         <button data-pal-setup title="Paste colors copied on another website">Paste colors…</button>
         <button id="btn-pal-import" title="Load colors from a .txt / .gpl / .css file">Import…</button>
         <button id="btn-pal-doc" title="Add the colors used in the image (or suggest some for a photo)">From image</button>
@@ -175,25 +177,25 @@
         <button id="btn-pal-clear">Clear</button>
         <input type="file" id="pal-file" accept=".txt,.gpl,.hex,.css,.json,text/plain" hidden>
       </div>
-      <p class="note">Click a swatch = paint color · right-click = outline color · double-click = edit (also recolors the image). The ∅ swatch paints transparent. Palettes are shared with the vector app.</p>
+      <p class="note expert">Click a swatch = paint color · right-click = outline color · double-click = edit (also recolors the image). The ∅ swatch paints transparent. Palettes are shared with the vector app.</p>
     </section>
 
     <section class="tool-opts" data-for="select">
       <h3>Select</h3>
       <div class="row"><div class="seg-btns" id="sel-shape" role="radiogroup" aria-label="Shape">
-        <button data-shape="rect" title="A rectangle: drag across">Rectangle</button><button data-shape="lasso" title="Freehand: draw around it">Lasso</button><button data-shape="magnetic" title="Draw roughly along an edge – the line snaps to it">Magnetic</button><button data-shape="wand" title="Tap a color: everything similar next to it (or anywhere)">Wand</button><button data-shape="object" title="Tap an object: the AI selects it (an add-on – asks before downloading)">Object (AI)</button>
+        <button data-shape="rect" title="A rectangle: drag across">Rectangle</button><button data-shape="lasso" title="Freehand: draw around it">Lasso</button><button data-shape="magnetic" class="expert" title="Draw roughly along an edge – the line snaps to it">Magnetic</button><button data-shape="wand" class="expert" title="Tap a color: everything similar next to it (or anywhere)">Wand</button><button data-shape="object" class="expert" title="Tap an object: the AI selects it (an add-on – asks before downloading)">Object (AI)</button>
       </div></div>
-      <div class="row"><div class="seg-btns" id="sel-op" role="radiogroup" aria-label="New selection">
+      <div class="row expert"><div class="seg-btns" id="sel-op" role="radiogroup" aria-label="New selection">
         <button data-op="new" title="Replace the selection">New</button><button data-op="add" title="Add to the selection (or hold Shift)">Add</button><button data-op="subtract" title="Take away from the selection (or hold Alt)">Subtract</button>
       </div></div>
-      <div class="row"><button id="btn-sel-invert-tool" title="Select what isn't selected (Ctrl+I)">Invert selection</button></div>
-      <div class="row" id="sel-wand-row"><label class="grow">Tolerance <input id="opt-sel-tolerance" type="range" min="0" max="128"></label></div>
-      <p class="note">Drag inside the selection to move it. Copy, Clear, Fill from surroundings and Adjust colors follow its shape.</p>
+      <div class="row expert"><button id="btn-sel-invert-tool" title="Select what isn't selected (Ctrl+I)">Invert selection</button></div>
+      <div class="row expert" id="sel-wand-row"><label class="grow">Tolerance <input id="opt-sel-tolerance" type="range" min="0" max="128"></label></div>
+      <p class="note expert">Drag inside the selection to move it. Copy, Clear, Fill from surroundings and Adjust colors follow its shape.</p>
     </section>
 
     <section class="tool-opts" data-for="remove">
       <h3>Remove</h3>
-      <p class="note">Paint over what should disappear; when you lift, it is filled from the picture around it. Works best on backgrounds – grass, sky, walls, skin.</p>
+      <p class="note expert">Paint over what should disappear; when you lift, it is filled from the picture around it. Works best on backgrounds – grass, sky, walls, skin.</p>
       <label id="remove-method-row" hidden>Fill with <select id="opt-remove-method"><option value="builtin">Surroundings (built in)</option><option value="ai">AI (add-on)</option></select></label>
     </section>
 
@@ -201,12 +203,12 @@
       <h3><span class="tool-opts" data-for="clone">Clone</span><span class="tool-opts" data-for="heal">Heal</span></h3>
       <div class="row"><button id="btn-clone-source" title="The next tap or click sets where to copy from (or Alt+click)">Set source</button><span id="clone-status" class="note"></span></div>
       <label class="chk" title="On: the source moves along with the brush from stroke to stroke. Off: every stroke starts copying from the source"><input type="checkbox" id="opt-clone-aligned"> Aligned – the source follows the brush</label>
-      <p class="note">Set where to copy from, then paint where the copy should go. Drag the source disc to move it. Size, tip and opacity are the brush's.</p>
+      <p class="note expert">Set where to copy from, then paint where the copy should go. Drag the source disc to move it. Size, tip and opacity are the brush's.</p>
     </section>
 
     <section class="tool-opts" data-for="twist">
       <h3>Twist</h3>
-      <p class="note">Press where the swirl's centre should be and drag out: the circle shows how far it reaches. Then go round the centre – the further round, the stronger the twist (back the other way to undo it). Lift to finish; with a selection, only the selected pixels twist.</p>
+      <p class="note expert">Press where the swirl's centre should be and drag out: the circle shows how far it reaches. Then go round the centre – the further round, the stronger the twist (back the other way to undo it). Lift to finish; with a selection, only the selected pixels twist.</p>
     </section>
 
     <section class="tool-opts" data-for="blur noise">
@@ -214,7 +216,7 @@
       <div class="tool-opts row" data-for="blur"><label class="grow" title="How soft: about this many pixels">Strength <input id="opt-blur" type="range" min="1" max="40"></label><span id="opt-blur-val" class="note"></span></div>
       <div class="tool-opts row" data-for="noise"><label class="grow" title="How much grain">Amount <input id="opt-noise" type="range" min="1" max="100"></label><span id="opt-noise-val" class="note"></span></div>
       <label class="tool-opts chk" data-for="noise" title="Off: the same grain in red, green and blue (like film). On: each its own"><input type="checkbox" id="opt-noise-color"> Colored grain</label>
-      <p class="note">To blend a photo in: blur along its edge, then add a little grain so it matches the picture around it. Each stroke adds more; the tip and opacity are the brush's.</p>
+      <p class="note expert">To blend a photo in: blur along its edge, then add a little grain so it matches the picture around it. Each stroke adds more; the tip and opacity are the brush's.</p>
     </section>
 
     <section class="tool-opts" data-for="brush pencil eraser clone heal remove line curve blur noise">
@@ -233,29 +235,29 @@
         <label id="nib-angle-row" title="The angle of the calligraphy nib – 45° for right-handed writing, about 135° for left-handed">Angle <input id="opt-nib-angle" type="number" min="0" max="179" step="5"> °</label>
       </div>
       <div class="row expert"><label class="grow">Opacity <input id="opt-opacity" type="range" min="5" max="100"></label></div>
-      <label class="chk"><input type="checkbox" id="opt-smooth"> Smooth edges for lines and polygons</label>
-      <label class="chk" title="With a graphics tablet or stylus, the brush, pencil and eraser paint thinner the lighter you press"><input type="checkbox" id="opt-pressure"> Pen pressure changes the size</label>
-      <p class="note">The pencil always paints hard pixels in exact palette colors – best for pixel mosaics. Shift: straight lines in 15° steps.</p>
+      <label class="chk expert"><input type="checkbox" id="opt-smooth"> Smooth edges for lines and polygons</label>
+      <label class="chk expert" title="With a graphics tablet or stylus, the brush, pencil and eraser paint thinner the lighter you press"><input type="checkbox" id="opt-pressure"> Pen pressure changes the size</label>
+      <p class="note expert">The pencil always paints hard pixels in exact palette colors – best for pixel mosaics. Shift: straight lines in 15° steps.</p>
     </section>
 
     <section class="tool-opts" data-for="ngon">
-      <h3>Regular polygon</h3>
+      <h3><span class="expert">Regular polygon</span><span class="simple-only">Shapes</span></h3>
       <div class="row">
-        <label>Sides <input id="opt-sides" type="number" min="3" max="64" step="1"></label>
+        <label class="expert">Sides <input id="opt-sides" type="number" min="3" max="64" step="1"></label>
         <span class="quick" id="quick-sides">
           <button data-sides="3">3</button><button data-sides="4">4</button><button data-sides="5">5</button><button data-sides="6">6</button><button data-sides="8">8</button><button data-sides="12">12</button>
         </span>
       </div>
-      <p class="note">Drag from the center. Shift: 15° rotation steps.</p>
+      <p class="note expert">Drag from the center. Shift: 15° rotation steps.</p>
     </section>
 
-    <section class="tool-opts" data-for="ellipse">
+    <section class="tool-opts expert" data-for="ellipse">
       <h3>Ellipse</h3>
       <div class="row seg">
         <label><input type="radio" name="elmode" value="corner"> From corner</label>
         <label><input type="radio" name="elmode" value="center"> From center</label>
       </div>
-      <p class="note">Shift: a circle.</p>
+      <p class="note expert">Shift: a circle.</p>
     </section>
 
     <section class="tool-opts" data-for="curve">
@@ -266,8 +268,8 @@
         <option value="bezier3">Bézier, cubic</option>
         <option value="bezier2">Bézier, quadratic</option>
       </select></label>
-      <p class="note" id="curve-note"></p>
-      <p class="note">An open curve is a line in the paint color, as thick as the size; a closed one is filled and outlined like the shapes.</p>
+      <p class="note expert" id="curve-note"></p>
+      <p class="note expert">An open curve is a line in the paint color, as thick as the size; a closed one is filled and outlined like the shapes.</p>
     </section>
 
     <section class="tool-opts" data-for="ngon ellipse curve">
@@ -276,13 +278,13 @@
     </section>
 
     <section class="tool-opts" data-for="bucket">
-      <h3>Paint bucket</h3>
+      <h3><span class="expert">Paint bucket</span><span class="simple-only">Bucket</span></h3>
       <div class="row"><label class="grow">Tolerance <input id="opt-tolerance" type="range" min="0" max="128"></label><span id="tol-label" class="note"></span></div>
       <label class="chk expert"><input type="checkbox" id="opt-contiguous"> Only connected pixels</label>
-      <p class="note">Fills the area of similar color under the click. Alt+click picks a color.</p>
+      <p class="note expert">Fills the area of similar color under the click. Alt+click picks a color.</p>
     </section>
 
-    <section id="sel-section" hidden>
+    <section id="sel-section" class="expert" hidden>
       <h3>Selection <span id="sel-info"></span></h3>
       <div class="row btns">
         <button id="btn-sel-copy" title="Ctrl+C">Copy</button>
@@ -292,10 +294,10 @@
         <button id="btn-sel-invert" title="Select what isn't selected (Ctrl+I)">Invert</button>
       </div>
       <div class="row btns"><button id="btn-sel-fill" title="The selected part disappears: filled from the picture around it">Fill from surroundings</button></div>
-      <p class="note">Drag inside the selection to move it (Alt+drag moves a copy), a corner to scale it, the knob above it to turn it; two fingers on it scale and turn it. The bar below it turns, flips, duplicates and deletes. Enter places it, Esc cancels.</p>
+      <p class="note expert">Drag inside the selection to move it (Alt+drag moves a copy), a corner to scale it, the knob above it to turn it; two fingers on it scale and turn it. The bar below it turns, flips, duplicates and deletes. Enter places it, Esc cancels.</p>
     </section>
 
-    <section id="layers-section">
+    <section id="layers-section" class="expert">
       <h3>Layers</h3>
       <ol id="layer-list" aria-label="Layers – the top one first"></ol>
       <div class="row"><label class="grow">Opacity <input id="layer-opacity" type="range" min="0" max="100"></label><span id="layer-opacity-label" class="note"></span></div>
@@ -311,18 +313,18 @@
         <button id="btn-layer-flatten" title="All the layers as one">Flatten</button>
         <button id="btn-layer-ora" title="Save every layer in one file (OpenRaster – GIMP, Krita and others open it); Open… opens it again">Save layers (.ora)</button>
       </div>
-      <p class="note">Painting and the other tools work on the active layer. Tap a layer to make it active, double-click to rename. Save keeps the picture as it looks; Save layers keeps the layers.</p>
+      <p class="note expert">Painting and the other tools work on the active layer. Tap a layer to make it active, double-click to rename. Save keeps the picture as it looks; Save layers keeps the layers.</p>
     </section>
 
-    <section>
+    <section class="expert">
       <h3>Mosaic</h3>
       <div class="row"><button id="btn-mosaic" class="primary" title="Turn the image (or the selection) into tiles with grout">Make a mosaic…</button></div>
       <div class="row"><button id="btn-reduce" title="Give every pixel the closest palette color">Reduce to palette</button></div>
       <div class="row"><button id="btn-vectorize" title="Every tile becomes a shape in the vector app – for its templates, laying plan and editing">Open as vector tiles…</button></div>
-      <p class="note">Works on the selection, or on the whole image when nothing is selected.</p>
+      <p class="note expert">Works on the selection, or on the whole image when nothing is selected.</p>
     </section>
 
-    <section>
+    <section class="expert">
       <h3>Image</h3>
       <div class="row">
         <label>W <input id="img-w" type="number" min="1" max="8000" step="1"></label>
@@ -359,15 +361,15 @@
       <label class="chk expert"><input type="checkbox" id="opt-grid"> Pixel grid when zoomed in</label>
     </section>
 
-    <section>
+    <section class="expert">
       <details>
         <summary>Add-ons</summary>
-        <p class="note">Features that need a one-time download. Nothing is downloaded until you agree; everything runs on this device.</p>
+        <p class="note expert">Features that need a one-time download. Nothing is downloaded until you agree; everything runs on this device.</p>
         <div id="addons"></div>
       </details>
     </section>
 
-    <section>
+    <section class="expert">
       <details>
         <summary>Keyboard &amp; mouse</summary>
         <table class="keys">
@@ -455,11 +457,12 @@
       <option value="hex">Hexagons</option>
       <option value="irregular">Irregular (crazy paving)</option>
     </select></label>
-    <label>Size <input id="mo-tile" type="number" min="2" max="400" step="1"> px</label>
-    <label>Grout <input id="mo-grout" type="number" min="0" max="50" step="1"> px</label>
+    <span class="seg-btns simple-only" id="mo-sizes" role="group" aria-label="Tile size"><button data-across="60">Small tiles</button><button data-across="36">Medium</button><button data-across="20">Big</button></span>
+    <label class="expert">Size <input id="mo-tile" type="number" min="2" max="400" step="1"> px</label>
+    <label class="expert">Grout <input id="mo-grout" type="number" min="0" max="50" step="1"> px</label>
     <input type="color" id="mo-grout-color" title="Grout color">
   </div>
-  <div class="row" id="mo-detail-row"><label class="grow">Smaller tiles where the picture has detail <input id="mo-detail" type="range" min="0" max="100"></label></div>
+  <div class="row expert" id="mo-detail-row"><label class="grow">Smaller tiles where the picture has detail <input id="mo-detail" type="range" min="0" max="100"></label></div>
   <hr>
   <label class="chk"><input type="radio" name="mo-colors" value="palette"> Use the current palette</label>
   <label class="chk"><input type="radio" name="mo-colors" value="suggest"> Suggest <input id="mo-count" type="number" min="2" max="64" step="1"> colors from the picture (new palette)</label>

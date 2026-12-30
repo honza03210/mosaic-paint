@@ -20,7 +20,7 @@ test('both apps speak Czech when chosen, and switch back to English', async ({ p
   await expect(page.locator('#st-msg')).toHaveText('Přichytávání vypnuto');
 
   // the raster app, with a message using Czech word forms
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await expect(page.locator('#btn-mosaic')).toHaveText('Vytvořit mozaiku…');
   await page.evaluate(() => {
@@ -50,7 +50,7 @@ test('German, Slovak and Polish: the menu, texts and word forms', async ({ page 
     ['pl', 'Nowy', 'Udostępnij', 'Około 8 płytek.', 'Utworzono 8 płytek w 2 kolorach.'],
   ];
   for (const [code, newLabel, shareLabel, estimate, made] of cases) {
-    await page.goto('raster.html');
+    await h.raster(page);
     await page.evaluate((c) => localStorage.setItem('mz-lang', c), code);
     await page.reload();
     await page.waitForFunction(() => window.RZ && window.RZ.ready);

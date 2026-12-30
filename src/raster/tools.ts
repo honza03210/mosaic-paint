@@ -6,6 +6,7 @@ import { paintTools, cancelCurve, type Tool } from './paint.ts';
 import { selectTool, place } from './select.ts';
 import { textTool } from './text.ts';
 import { twistTool } from './twist-tool.ts';
+import { LESSON } from '../shared/lesson-mode.ts';
 import { t } from '../shared/i18n.ts';
 
 export const tools: Record<string, Tool> = {
@@ -31,8 +32,13 @@ const HINTS: Record<string, string> = {
   picker: t('Click to take a color from the image'),
   pan: t('Drag to pan · mouse wheel zooms'),
 };
+/** A tool that Simple mode doesn't have (its key does nothing there; a lesson shows the ones it teaches). */
+const hidden = (tool: string) => state.mode === 'simple' && !LESSON && !!$(`#tools [data-tool="${tool}"]`)?.classList.contains('expert');
+/** The hint in the status bar; Simple mode: only what the tool does, not its keys. */
+function showHint(): void { $('#st-hint').textContent = state.mode === 'simple' ? HINTS[state.tool].split(' · ')[0] : HINTS[state.tool]; }
 export function setTool(tool: string): void {
-  if (!tools[tool]) tool = 'brush';
+  if (!tools[tool] || (hidden(tool) && hidden(state.tool))) tool = 'brush';
+  if (hidden(tool)) return;
   // moving on from the selection tool places what was being moved or pasted
   if (tool !== 'select' && tool !== 'text' && state.floating) place();
   state.action = null;
@@ -42,7 +48,7 @@ export function setTool(tool: string): void {
   stage.dataset.tool = tool;
   for (const b of $$('#tools button')) b.classList.toggle('active', b.dataset.tool === tool);
   for (const s of $$('.tool-opts')) s.hidden = !s.dataset.for.split(' ').includes(tool);
-  $('#st-hint').textContent = HINTS[tool];
+  showHint();
   savePrefs();
   requestRender();
 }
@@ -50,8 +56,13 @@ export function setMode(m: string): void {
   state.mode = m === 'expert' ? 'expert' : 'simple';
   document.body.dataset.mode = state.mode;
   for (const b of $$('#mode-switch button')) b.classList.toggle('active', b.dataset.mode === state.mode);
-  // Simple mode has full opacity
-  if (state.mode === 'simple') state.opacity = 1;
+  // what Simple mode doesn't show is as it is by default (full opacity, a plain new selection …)
+  if (state.mode === 'simple' && !LESSON) {
+    Object.assign(state, { opacity: 1, selOp: 'new', contiguous: true, smooth: true });
+    if (!['rect', 'lasso'].includes(state.selShape)) state.selShape = 'rect';
+    if (hidden(state.tool)) setTool('brush');
+  }
+  if (tools[state.tool]) showHint();
   savePrefs();
   emit('mode');
 }

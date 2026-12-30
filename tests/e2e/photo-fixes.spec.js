@@ -4,7 +4,7 @@ const h = require('./helpers');
 const { expect } = h;
 
 async function open(page, w = 120, hgt = 80, color = '#646464') {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(([w, h, c]) => RZ.blank(w, h, c), [w, hgt, color]);
   await page.click('#btn-fit');

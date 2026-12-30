@@ -15,7 +15,7 @@ test('Select object on a phone: a lean start, one feature’s models; the CPU en
       return op === 'has' ? false : true;
     };
   });
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => { RZ.blank(200, 100, '#808080'); RZ.state.selShape = 'object'; RZ.setTool('select'); });
   await page.click('#btn-fit');

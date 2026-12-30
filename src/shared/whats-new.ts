@@ -11,6 +11,12 @@ export const VERSION = typeof __VERSION__ === 'string' ? __VERSION__ : 'dev';
 /** The releases, newest first: version, date, and what changed (English, translated when shown). */
 export const RELEASES: { version: string; date: string; items: string[] }[] = [
   {
+    version: '3.5.0', date: '2026-12-30', items: [
+      'The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.',
+      'Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.',
+    ],
+  },
+  {
     version: '3.4.0', date: '2026-12-30', items: [
       'A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.',
       'Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.',

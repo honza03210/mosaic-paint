@@ -2564,10 +2564,10 @@ export const CS: Record<string, string> = {
     'Úl',
   'Bees build cells with 6 sides. Draw 3 honeycomb cells.':
     'Včely stavějí buňky se 6 stranami. Nakresli 3 plástve.',
-  'The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.':
-    'Mnohoúhelník kreslí tvary s tolika stranami, kolik zvolíš – vyplněné, obtažené nebo obojí.',
-  'Tap the Polygon tool.':
-    'Klepni na nástroj Mnohoúhelník.',
+  'The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.':
+    'Nástroj Tvary kreslí útvary s tolika stranami, kolik zvolíš – vyplněné, obtažené nebo obojí.',
+  'Tap Shapes.':
+    'Klepni na Tvary.',
   'Tap 6 – a honeycomb cell has 6 sides.':
     'Klepni na 6 – buňka plástve má 6 stran.',
   'Turn on Fill – the cells will be full of color.':
@@ -2578,10 +2578,10 @@ export const CS: Record<string, string> = {
     'Bubliny',
   'Blow 3 round soap bubbles – just the outline, you can see through them.':
     'Vyfoukni 3 kulaté mýdlové bubliny – jen obrys, je skrz ně vidět.',
-  'The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.':
-    'Elipsa kreslí kruhy a ovály. Ze středu začíná uprostřed; výplň a obrys určují, jak vypadá.',
-  'Tap the Ellipse tool.':
-    'Klepni na nástroj Elipsa.',
+  'The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.':
+    'Nástroj Kruhy kreslí kruhy a ovály. Ze středu začíná uprostřed; výplň a obrys určují, jak vypadá.',
+  'Tap Circles.':
+    'Klepni na Kruhy.',
   'Choose From center.':
     'Vyber Ze středu.',
   'Turn Fill off – a bubble is see-through.':
@@ -2806,4 +2806,38 @@ export const CS: Record<string, string> = {
     'Jednoduchý režim vektorové aplikace: větší nástroje, barvy v řadě pod kresbou na každé obrazovce a vedle ní jen nastavení vybraného nástroje.',
   'A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.':
     'Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou.',
+  'Pencil':
+    'Tužka',
+  'Eraser':
+    'Guma',
+  'Bucket':
+    'Kbelík',
+  'Picker':
+    'Kapátko',
+  'Move':
+    'Posun',
+  'Mix':
+    'Míchat',
+  'Mix colors: tap the colors you want, and every tile gets one of them at random':
+    'Míchání barev: klepni na barvy, které chceš, a každá dlaždice dostane náhodně jednu z nich',
+  'Tap the colors to mix. Tap Mix again to stop.':
+    'Klepni na barvy, které chceš míchat. Dalším klepnutím na Míchat skončíš.',
+  'Mixing off – painting with one color.':
+    'Míchání vypnuto – maluješ jednou barvou.',
+  'No color – paints transparent':
+    'Žádná barva – maluje průhledně',
+  'Turn the picture into tiles – with an empty page, first choose a photo':
+    'Promění obrázek v dlaždice – na prázdné stránce si nejdřív vybereš fotku',
+  'Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export':
+    'Jednoduchý: základní nástroje a barvy. Expert: všechny nástroje, vrstvy, úpravy fotek a export',
+  'Paint a picture, or turn a photo into a mosaic.':
+    'Namaluj obrázek, nebo proměň fotku v mozaiku.',
+  'Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.':
+    'Vlevo si vyber nástroj a pod obrázkem barvu. Chybička? Šipka nahoře ji vrátí zpět.',
+  'This button turns your picture into tiles. With an empty page, it asks for a photo first.':
+    'Tohle tlačítko promění obrázek v dlaždice. Na prázdné stránce si nejdřív řekne o fotku.',
+  'The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.':
+    'Jednoduchý režim rastrové aplikace je teď opravdu jednoduchý: osm nástrojů s popiskem, barvy pod obrázkem a nahoře Vytvořit mozaiku (na prázdné stránce si řekne o fotku). Všechno ostatní je v režimu Expert – a v lekcích, které ukážou nástroj, který učí.',
+  'Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.':
+    'Míchání barev v jednoduchém režimu funguje i prstem: klepněte na Míchat v řadě barev a pak na barvy, které chcete.',
 };

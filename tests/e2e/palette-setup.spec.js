@@ -39,9 +39,9 @@ test('Paste colors…: everything found shows; one left out; added to the palett
 });
 
 test('the raster app has it too (the palettes are shared)', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && RZ.ready);
-  await page.click('[data-pal-setup]');
+  await page.locator('[data-pal-setup]:visible').click();
   await page.locator('#dlg-palsetup .ps-text').fill('#010203, #a0b0c0');
   await page.locator('#dlg-palsetup .ps-ok').click();
   await expect.poll(() => page.evaluate(() => RZ.state.palette.slice(-2))).toEqual(['#010203', '#a0b0c0']);

@@ -14,10 +14,10 @@ test('Night sky with fingers: the panel opens for the color and size, and closes
   await at(page, 0);
   await ed(page).locator('#tools [data-tool="brush"]').tap();
   await at(page, 1);
-  // the color is in the side panel: it slid in by itself
-  await expect.poll(() => frame(page).evaluate(() => document.body.classList.contains('panel-open'))).toBe(true);
-  await ed(page).locator('#palette .swatch[aria-label*="#fac52b"]').tap();
+  await ed(page).locator('#kid-colors .kc[data-color="#fac52b"]').tap();
   await at(page, 2);
+  // the tip is in the side panel: it slides in by itself
+  await expect.poll(() => frame(page).evaluate(() => document.body.classList.contains('panel-open'))).toBe(true);
   await ed(page).locator('#opt-tip').selectOption('soft');
   await at(page, 3);
   await ed(page).locator('#opt-size-range').fill('40');

@@ -24,6 +24,12 @@ for (const [name, url, open] of [
   });
 }
 
+test('no accessibility problems: raster, Simple mode', async ({ page }) => {
+  await page.goto('raster.html');
+  await ready(page);
+  expect(await problems(page)).toEqual([]);
+});
+
 test('no accessibility problems in Czech', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('mz-lang', 'cs'));
   await page.goto('index.html');
@@ -42,6 +48,7 @@ test('buttons that show only a symbol are named by their tooltip', async ({ page
 });
 
 test('the palette works from the keyboard', async ({ page }) => {
+  await h.expert(page);
   await page.goto('raster.html');
   await ready(page);
   const swatch = page.locator('#palette .swatch').nth(2);

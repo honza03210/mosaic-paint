@@ -9,7 +9,7 @@ const { expect } = h;
 const gif = (name) => fs.readFileSync(path.join(__dirname, '..', 'fixtures', 'gif', name));
 
 test('a GIF: choose its third frame (the red square has moved)', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.setInputFiles('#file-input', { name: 'moving.gif', mimeType: 'image/gif', buffer: gif('moving.gif') });
   const d = page.locator('#dlg-frame');
@@ -27,7 +27,7 @@ test('a GIF: choose its third frame (the red square has moved)', async ({ page }
 });
 
 test('a GIF with one frame opens at once; Cancel opens nothing', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.setInputFiles('#file-input', { name: 'interlaced.gif', mimeType: 'image/gif', buffer: gif('interlaced.gif') });
   await page.locator('#dlg-frame .fr-cancel').click();
@@ -37,7 +37,7 @@ test('a GIF with one frame opens at once; Cancel opens nothing', async ({ page }
 
 test('a video: the slider picks the time; the frame there opens', async ({ page, browserName }) => {
   test.skip(browserName !== 'chromium', 'the test video is WebM (VP8), which WebKit does not play');
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   // a 1.2 s video: red, then blue from 0.6 s (recorded once in Chrome – recording it during the tests was unreliable
   // when they run side by side: a background page draws too seldom)
@@ -70,7 +70,7 @@ async function discord(page) {
 
 test('Discord: a GIF from the chat – choose a frame, it opens to edit', async ({ page }) => {
   await discord(page);
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && RZ.ready);
   const d = page.locator('#dlg-frame');
   await expect(d).toBeVisible();

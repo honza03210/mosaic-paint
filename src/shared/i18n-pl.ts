@@ -2564,10 +2564,10 @@ export const PL: Record<string, string> = {
     'Ul',
   'Bees build cells with 6 sides. Draw 3 honeycomb cells.':
     'Pszczoły budują komórki o 6 bokach. Narysuj 3 komórki plastra.',
-  'The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.':
-    'Wielokąt rysuje kształty o tylu bokach, ile wybierzesz – wypełnione, obrysowane albo jedno i drugie.',
-  'Tap the Polygon tool.':
-    'Stuknij narzędzie Wielokąt.',
+  'The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.':
+    'Narzędzie Kształty rysuje figury o tylu bokach, ile wybierzesz – wypełnione, obrysowane albo jedno i drugie.',
+  'Tap Shapes.':
+    'Stuknij Kształty.',
   'Tap 6 – a honeycomb cell has 6 sides.':
     'Stuknij 6 – komórka plastra ma 6 boków.',
   'Turn on Fill – the cells will be full of color.':
@@ -2578,10 +2578,10 @@ export const PL: Record<string, string> = {
     'Bańki',
   'Blow 3 round soap bubbles – just the outline, you can see through them.':
     'Wydmuchaj 3 okrągłe bańki mydlane – tylko obrys, widać przez nie.',
-  'The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.':
-    'Elipsa rysuje koła i owale. Od środka zaczyna w środku; Wypełnienie i Obrys decydują, jak wygląda.',
-  'Tap the Ellipse tool.':
-    'Stuknij narzędzie Elipsa.',
+  'The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.':
+    'Narzędzie Koła rysuje koła i owale. Od środka zaczyna w środku; Wypełnienie i Obrys decydują, jak wygląda.',
+  'Tap Circles.':
+    'Stuknij Koła.',
   'Choose From center.':
     'Wybierz Od środka.',
   'Turn Fill off – a bubble is see-through.':
@@ -2611,7 +2611,7 @@ export const PL: Record<string, string> = {
   'Select a part of the picture with a box, drag it somewhere else, then Place it.':
     'Zaznacz część obrazka prostokątem, przeciągnij ją gdzie indziej, a potem Umieść.',
   'Tap the Select tool.':
-    'Stuknij narzędzie Zaznaczenie.',
+    'Stuknij narzędzie Zaznaczanie.',
   'Drag a box around the whole cat.':
     'Przeciągnij prostokąt wokół całego kota.',
   'Now drag the cat onto the cushion.':
@@ -2806,4 +2806,38 @@ export const PL: Record<string, string> = {
     'Tryb prosty aplikacji wektorowej: większe narzędzia, kolory w rzędzie pod rysunkiem na każdym ekranie, a obok tylko ustawienia wybranego narzędzia.',
   'A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.':
     'Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian.',
+  'Pencil':
+    'Ołówek',
+  'Eraser':
+    'Gumka',
+  'Bucket':
+    'Wiadro',
+  'Picker':
+    'Pipeta',
+  'Move':
+    'Przesuń',
+  'Mix':
+    'Mieszaj',
+  'Mix colors: tap the colors you want, and every tile gets one of them at random':
+    'Mieszanie kolorów: stuknij wybrane kolory, a każda płytka dostanie losowo jeden z nich',
+  'Tap the colors to mix. Tap Mix again to stop.':
+    'Stuknij kolory, które chcesz mieszać. Stuknij Mieszaj jeszcze raz, aby skończyć.',
+  'Mixing off – painting with one color.':
+    'Mieszanie wyłączone – malujesz jednym kolorem.',
+  'No color – paints transparent':
+    'Brak koloru – maluje przezroczyście',
+  'Turn the picture into tiles – with an empty page, first choose a photo':
+    'Zamienia obraz w płytki – przy pustej stronie najpierw wybierasz zdjęcie',
+  'Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export':
+    'Prosty: podstawowe narzędzia i kolory. Ekspert: wszystkie narzędzia, warstwy, edycja zdjęć i eksport',
+  'Paint a picture, or turn a photo into a mosaic.':
+    'Namaluj obraz albo zamień zdjęcie w mozaikę.',
+  'Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.':
+    'Wybierz narzędzie po lewej i kolor pod obrazem. Pomyłka? Strzałka u góry ją cofa.',
+  'This button turns your picture into tiles. With an empty page, it asks for a photo first.':
+    'Ten przycisk zamienia obraz w płytki. Przy pustej stronie najpierw prosi o zdjęcie.',
+  'The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.':
+    'Tryb prosty aplikacji rastrowej jest teraz naprawdę prosty: osiem podpisanych narzędzi, kolory pod obrazem i tworzenie mozaiki u góry (przy pustej stronie prosi o zdjęcie). Cała reszta jest w trybie Ekspert – i w lekcjach, które pokazują omawiane narzędzie.',
+  'Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.':
+    'Mieszanie kolorów w trybie prostym działa palcem: stuknij Mieszaj w rzędzie kolorów, a potem wybrane kolory.',
 };

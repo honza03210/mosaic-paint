@@ -1289,15 +1289,15 @@
     "Draw a line from each bottom dot up to the dot above it.": "Nakresli čáru od každé spodní tečky nahoru k tečce nad ní.",
     "Beehive": "Úl",
     "Bees build cells with 6 sides. Draw 3 honeycomb cells.": "Včely stavějí buňky se 6 stranami. Nakresli 3 plástve.",
-    "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Mnohoúhelník kreslí tvary s tolika stranami, kolik zvolíš – vyplněné, obtažené nebo obojí.",
-    "Tap the Polygon tool.": "Klepni na nástroj Mnohoúhelník.",
+    "The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.": "Nástroj Tvary kreslí útvary s tolika stranami, kolik zvolíš – vyplněné, obtažené nebo obojí.",
+    "Tap Shapes.": "Klepni na Tvary.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Klepni na 6 – buňka plástve má 6 stran.",
     "Turn on Fill – the cells will be full of color.": "Zapni Vyplnit barvou malování – buňky budou plné barvy.",
     "Drag from the middle of each cell outwards.": "Táhni od středu každé buňky ven.",
     "Bubbles": "Bubliny",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Vyfoukni 3 kulaté mýdlové bubliny – jen obrys, je skrz ně vidět.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa kreslí kruhy a ovály. Ze středu začíná uprostřed; výplň a obrys určují, jak vypadá.",
-    "Tap the Ellipse tool.": "Klepni na nástroj Elipsa.",
+    "The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Nástroj Kruhy kreslí kruhy a ovály. Ze středu začíná uprostřed; výplň a obrys určují, jak vypadá.",
+    "Tap Circles.": "Klepni na Kruhy.",
     "Choose From center.": "Vyber Ze středu.",
     "Turn Fill off – a bubble is see-through.": "Vypni Vyplnit barvou malování – bublina je průhledná.",
     "Turn Outline on.": "Zapni Obrys.",
@@ -1409,7 +1409,24 @@
     "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady.",
     "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhled Kachlíky: v jednoduchém režimu a v lekcích jsou nástroje, úkoly i barvy barevné glazované kachlíky; režim Expert je jeho klidnější verze – bílé panely a jedna modrá.",
     "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorové aplikace: větší nástroje, barvy v řadě pod kresbou na každé obrazovce a vedle ní jen nastavení vybraného nástroje.",
-    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou."
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou.",
+    "Pencil": "Tužka",
+    "Eraser": "Guma",
+    "Bucket": "Kbelík",
+    "Picker": "Kapátko",
+    "Move": "Posun",
+    "Mix": "Míchat",
+    "Mix colors: tap the colors you want, and every tile gets one of them at random": "Míchání barev: klepni na barvy, které chceš, a každá dlaždice dostane náhodně jednu z nich",
+    "Tap the colors to mix. Tap Mix again to stop.": "Klepni na barvy, které chceš míchat. Dalším klepnutím na Míchat skončíš.",
+    "Mixing off – painting with one color.": "Míchání vypnuto – maluješ jednou barvou.",
+    "No color – paints transparent": "Žádná barva – maluje průhledně",
+    "Turn the picture into tiles – with an empty page, first choose a photo": "Promění obrázek v dlaždice – na prázdné stránce si nejdřív vybereš fotku",
+    "Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export": "Jednoduchý: základní nástroje a barvy. Expert: všechny nástroje, vrstvy, úpravy fotek a export",
+    "Paint a picture, or turn a photo into a mosaic.": "Namaluj obrázek, nebo proměň fotku v mozaiku.",
+    "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Vlevo si vyber nástroj a pod obrázkem barvu. Chybička? Šipka nahoře ji vrátí zpět.",
+    "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Tohle tlačítko promění obrázek v dlaždice. Na prázdné stránce si nejdřív řekne o fotku.",
+    "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Jednoduchý režim rastrové aplikace je teď opravdu jednoduchý: osm nástrojů s popiskem, barvy pod obrázkem a nahoře Vytvořit mozaiku (na prázdné stránce si řekne o fotku). Všechno ostatní je v režimu Expert – a v lekcích, které ukážou nástroj, který učí.",
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Míchání barev v jednoduchém režimu funguje i prstem: klepněte na Míchat v řadě barev a pak na barvy, které chcete."
   };
 
   // src/shared/i18n-de.ts
@@ -2696,15 +2713,15 @@
     "Draw a line from each bottom dot up to the dot above it.": "Zeichne eine Linie von jedem unteren Punkt hinauf zum Punkt darüber.",
     "Beehive": "Bienenstock",
     "Bees build cells with 6 sides. Draw 3 honeycomb cells.": "Bienen bauen Zellen mit 6 Seiten. Zeichne 3 Wabenzellen.",
-    "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Das Vieleck zeichnet Formen mit so vielen Seiten, wie du wählst – gefüllt, umrandet oder beides.",
-    "Tap the Polygon tool.": "Tippe auf das Vieleck-Werkzeug.",
+    "The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.": "Das Werkzeug Formen zeichnet Figuren mit so vielen Seiten, wie du wählst – gefüllt, umrandet oder beides.",
+    "Tap Shapes.": "Tippe auf Formen.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Tippe auf 6 – eine Wabenzelle hat 6 Seiten.",
     "Turn on Fill – the cells will be full of color.": "Schalte Mit der Malfarbe füllen ein – die Zellen werden voller Farbe.",
     "Drag from the middle of each cell outwards.": "Zieh von der Mitte jeder Zelle nach außen.",
     "Bubbles": "Seifenblasen",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Puste 3 runde Seifenblasen – nur der Rand, man kann durch sie hindurchsehen.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Die Ellipse zeichnet Kreise und Ovale. Vom Mittelpunkt beginnt in der Mitte; Füllung und Kontur bestimmen, wie sie aussieht.",
-    "Tap the Ellipse tool.": "Tippe auf das Ellipsen-Werkzeug.",
+    "The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Das Werkzeug Kreise zeichnet Kreise und Ovale. Vom Mittelpunkt beginnt in der Mitte; Füllung und Kontur bestimmen, wie alles aussieht.",
+    "Tap Circles.": "Tippe auf Kreise.",
     "Choose From center.": "Wähl Vom Mittelpunkt.",
     "Turn Fill off – a bubble is see-through.": "Schalte Mit der Malfarbe füllen aus – eine Seifenblase ist durchsichtig.",
     "Turn Outline on.": "Schalte die Kontur ein.",
@@ -2816,7 +2833,24 @@
     "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt.",
     "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Neues Aussehen „Kachlíky“ (glasierte Kacheln): Im einfachen Modus und in den Lektionen sind Werkzeuge, Aufgaben und Farben bunte Keramikkacheln; der Expertenmodus ist die ruhige Fassung – weiße Flächen und ein Blau.",
     "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Einfacher Modus der Vektor-App: größere Werkzeuge, die Farben auf jedem Bildschirm in einer Reihe unter der Zeichnung und daneben nur die Einstellungen des gewählten Werkzeugs.",
-    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Eine neue Startpalette mit 13 Glasurfarben. Die alte wird ersetzt, falls Sie sie nie geändert haben; Ihre Zeichnungen und eigenen Paletten bleiben, wie sie sind."
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Eine neue Startpalette mit 13 Glasurfarben. Die alte wird ersetzt, falls Sie sie nie geändert haben; Ihre Zeichnungen und eigenen Paletten bleiben, wie sie sind.",
+    "Pencil": "Stift",
+    "Eraser": "Radierer",
+    "Bucket": "Farbeimer",
+    "Picker": "Pipette",
+    "Move": "Bewegen",
+    "Mix": "Mischen",
+    "Mix colors: tap the colors you want, and every tile gets one of them at random": "Farben mischen: Tippe die gewünschten Farben an, und jede Fliese bekommt zufällig eine davon",
+    "Tap the colors to mix. Tap Mix again to stop.": "Tippe die Farben zum Mischen an. Noch einmal auf Mischen tippen beendet es.",
+    "Mixing off – painting with one color.": "Mischen aus – du malst mit einer Farbe.",
+    "No color – paints transparent": "Keine Farbe – malt durchsichtig",
+    "Turn the picture into tiles – with an empty page, first choose a photo": "Macht aus dem Bild Fliesen – bei leerer Seite wählst du zuerst ein Foto",
+    "Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export": "Einfach: die Grundwerkzeuge und die Farben. Experte: alle Werkzeuge, Ebenen, Fotobearbeitung und Export",
+    "Paint a picture, or turn a photo into a mosaic.": "Male ein Bild oder verwandle ein Foto in ein Mosaik.",
+    "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Wähle links ein Werkzeug und unter dem Bild eine Farbe. Vertan? Der Pfeil oben macht es rückgängig.",
+    "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Dieser Knopf macht aus deinem Bild Fliesen. Bei leerer Seite fragt er zuerst nach einem Foto.",
+    "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Der einfache Modus der Raster-App ist jetzt wirklich einfach: acht beschriftete Werkzeuge, die Farben unter dem Bild und oben „Mosaik erstellen“ (bei leerer Seite fragt es nach einem Foto). Alles andere ist im Expertenmodus – und in den Lektionen, die das Werkzeug zeigen, um das es geht.",
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Farben mischen geht im einfachen Modus jetzt mit dem Finger: In der Farbreihe auf Mischen tippen, dann auf die gewünschten Farben."
   };
 
   // src/shared/i18n-sk.ts
@@ -4103,15 +4137,15 @@
     "Draw a line from each bottom dot up to the dot above it.": "Nakresli čiaru od každej spodnej bodky hore k bodke nad ňou.",
     "Beehive": "Úľ",
     "Bees build cells with 6 sides. Draw 3 honeycomb cells.": "Včely stavajú bunky so 6 stranami. Nakresli 3 plásty.",
-    "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Mnohouholník kreslí tvary s toľkými stranami, koľko zvolíš – vyplnené, obtiahnuté alebo oboje.",
-    "Tap the Polygon tool.": "Ťukni na nástroj Mnohouholník.",
+    "The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.": "Nástroj Tvary kreslí útvary s toľkými stranami, koľko zvolíš – vyplnené, obtiahnuté alebo oboje.",
+    "Tap Shapes.": "Ťukni na Tvary.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Ťukni na 6 – bunka plástu má 6 strán.",
     "Turn on Fill – the cells will be full of color.": "Zapni Vyplniť farbou maľovania – bunky budú plné farby.",
     "Drag from the middle of each cell outwards.": "Ťahaj od stredu každej bunky von.",
     "Bubbles": "Bubliny",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Vyfúkni 3 okrúhle mydlové bubliny – len obrys, je cez ne vidieť.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa kreslí kruhy a ovály. Zo stredu začína v strede; výplň a obrys určujú, ako vyzerá.",
-    "Tap the Ellipse tool.": "Ťukni na nástroj Elipsa.",
+    "The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Nástroj Kruhy kreslí kruhy a ovály. Zo stredu začína v strede; výplň a obrys určujú, ako vyzerá.",
+    "Tap Circles.": "Ťukni na Kruhy.",
     "Choose From center.": "Vyber Zo stredu.",
     "Turn Fill off – a bubble is see-through.": "Vypni Vyplniť farbou maľovania – bublina je priehľadná.",
     "Turn Outline on.": "Zapni Obrys.",
@@ -4223,7 +4257,24 @@
     "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady.",
     "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhľad Kachlíky: v jednoduchom režime a v lekciách sú nástroje, úlohy aj farby farebné glazované kachličky; režim Expert je jeho pokojnejšia verzia – biele panely a jedna modrá.",
     "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorovej aplikácie: väčšie nástroje, farby v rade pod kresbou na každej obrazovke a vedľa nej len nastavenia vybraného nástroja.",
-    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová východisková paleta 13 farieb glazúr. Ak ste tú starú nikdy nemenili, nahradí sa; vaše kresby a vlastné palety zostávajú, ako sú."
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová východisková paleta 13 farieb glazúr. Ak ste tú starú nikdy nemenili, nahradí sa; vaše kresby a vlastné palety zostávajú, ako sú.",
+    "Pencil": "Ceruzka",
+    "Eraser": "Guma",
+    "Bucket": "Vedro",
+    "Picker": "Kvapkadlo",
+    "Move": "Posun",
+    "Mix": "Miešať",
+    "Mix colors: tap the colors you want, and every tile gets one of them at random": "Miešanie farieb: ťukni na farby, ktoré chceš, a každá dlaždica dostane náhodne jednu z nich",
+    "Tap the colors to mix. Tap Mix again to stop.": "Ťukni na farby, ktoré chceš miešať. Ďalším ťuknutím na Miešať skončíš.",
+    "Mixing off – painting with one color.": "Miešanie vypnuté – maľuješ jednou farbou.",
+    "No color – paints transparent": "Žiadna farba – maľuje priehľadne",
+    "Turn the picture into tiles – with an empty page, first choose a photo": "Premení obrázok na dlaždice – na prázdnej stránke si najprv vyberieš fotku",
+    "Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export": "Jednoduchý: základné nástroje a farby. Expert: všetky nástroje, vrstvy, úpravy fotiek a export",
+    "Paint a picture, or turn a photo into a mosaic.": "Namaľuj obrázok alebo premeň fotku na mozaiku.",
+    "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Vľavo si vyber nástroj a pod obrázkom farbu. Chybička? Šípka hore ju vráti späť.",
+    "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Toto tlačidlo premení obrázok na dlaždice. Na prázdnej stránke si najprv vypýta fotku.",
+    "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Jednoduchý režim rastrovej aplikácie je teraz naozaj jednoduchý: osem nástrojov s popisom, farby pod obrázkom a hore Vytvoriť mozaiku (na prázdnej stránke si vypýta fotku). Všetko ostatné je v režime Expert – a v lekciách, ktoré ukážu nástroj, ktorý učia.",
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Miešanie farieb v jednoduchom režime funguje aj prstom: ťuknite na Miešať v rade farieb a potom na farby, ktoré chcete."
   };
 
   // src/shared/i18n-pl.ts
@@ -5510,15 +5561,15 @@
     "Draw a line from each bottom dot up to the dot above it.": "Narysuj linię od każdej dolnej kropki w górę do kropki nad nią.",
     "Beehive": "Ul",
     "Bees build cells with 6 sides. Draw 3 honeycomb cells.": "Pszczoły budują komórki o 6 bokach. Narysuj 3 komórki plastra.",
-    "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Wielokąt rysuje kształty o tylu bokach, ile wybierzesz – wypełnione, obrysowane albo jedno i drugie.",
-    "Tap the Polygon tool.": "Stuknij narzędzie Wielokąt.",
+    "The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.": "Narzędzie Kształty rysuje figury o tylu bokach, ile wybierzesz – wypełnione, obrysowane albo jedno i drugie.",
+    "Tap Shapes.": "Stuknij Kształty.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Stuknij 6 – komórka plastra ma 6 boków.",
     "Turn on Fill – the cells will be full of color.": "Włącz Wypełnij kolorem malowania – komórki będą pełne koloru.",
     "Drag from the middle of each cell outwards.": "Przeciągnij od środka każdej komórki na zewnątrz.",
     "Bubbles": "Bańki",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Wydmuchaj 3 okrągłe bańki mydlane – tylko obrys, widać przez nie.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa rysuje koła i owale. Od środka zaczyna w środku; Wypełnienie i Obrys decydują, jak wygląda.",
-    "Tap the Ellipse tool.": "Stuknij narzędzie Elipsa.",
+    "The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Narzędzie Koła rysuje koła i owale. Od środka zaczyna w środku; Wypełnienie i Obrys decydują, jak wygląda.",
+    "Tap Circles.": "Stuknij Koła.",
     "Choose From center.": "Wybierz Od środka.",
     "Turn Fill off – a bubble is see-through.": "Wyłącz Wypełnij kolorem malowania – bańka jest przezroczysta.",
     "Turn Outline on.": "Włącz Obrys.",
@@ -5533,7 +5584,7 @@
     "Move the cat": "Przenieś kota",
     "The cat wants to sleep on the red cushion. Carry it there!": "Kot chce spać na czerwonej poduszce. Przenieś go tam!",
     "Select a part of the picture with a box, drag it somewhere else, then Place it.": "Zaznacz część obrazka prostokątem, przeciągnij ją gdzie indziej, a potem Umieść.",
-    "Tap the Select tool.": "Stuknij narzędzie Zaznaczenie.",
+    "Tap the Select tool.": "Stuknij narzędzie Zaznaczanie.",
     "Drag a box around the whole cat.": "Przeciągnij prostokąt wokół całego kota.",
     "Now drag the cat onto the cushion.": "Teraz przeciągnij kota na poduszkę.",
     "Tap Place – the cat lies down.": "Stuknij Umieść – kot się kładzie.",
@@ -5630,7 +5681,24 @@
     "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia.",
     "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nowy wygląd „Kachlíky” (glazurowane kafelki): w trybie prostym i w lekcjach narzędzia, zadania i kolory to barwne kafelki; tryb Ekspert to jego spokojna wersja – białe panele i jeden niebieski.",
     "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Tryb prosty aplikacji wektorowej: większe narzędzia, kolory w rzędzie pod rysunkiem na każdym ekranie, a obok tylko ustawienia wybranego narzędzia.",
-    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian."
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian.",
+    "Pencil": "Ołówek",
+    "Eraser": "Gumka",
+    "Bucket": "Wiadro",
+    "Picker": "Pipeta",
+    "Move": "Przesuń",
+    "Mix": "Mieszaj",
+    "Mix colors: tap the colors you want, and every tile gets one of them at random": "Mieszanie kolorów: stuknij wybrane kolory, a każda płytka dostanie losowo jeden z nich",
+    "Tap the colors to mix. Tap Mix again to stop.": "Stuknij kolory, które chcesz mieszać. Stuknij Mieszaj jeszcze raz, aby skończyć.",
+    "Mixing off – painting with one color.": "Mieszanie wyłączone – malujesz jednym kolorem.",
+    "No color – paints transparent": "Brak koloru – maluje przezroczyście",
+    "Turn the picture into tiles – with an empty page, first choose a photo": "Zamienia obraz w płytki – przy pustej stronie najpierw wybierasz zdjęcie",
+    "Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export": "Prosty: podstawowe narzędzia i kolory. Ekspert: wszystkie narzędzia, warstwy, edycja zdjęć i eksport",
+    "Paint a picture, or turn a photo into a mosaic.": "Namaluj obraz albo zamień zdjęcie w mozaikę.",
+    "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Wybierz narzędzie po lewej i kolor pod obrazem. Pomyłka? Strzałka u góry ją cofa.",
+    "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Ten przycisk zamienia obraz w płytki. Przy pustej stronie najpierw prosi o zdjęcie.",
+    "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Tryb prosty aplikacji rastrowej jest teraz naprawdę prosty: osiem podpisanych narzędzi, kolory pod obrazem i tworzenie mozaiki u góry (przy pustej stronie prosi o zdjęcie). Cała reszta jest w trybie Ekspert – i w lekcjach, które pokazują omawiane narzędzie.",
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Mieszanie kolorów w trybie prostym działa palcem: stuknij Mieszaj w rzędzie kolorów, a potem wybrane kolory."
   };
 
   // src/shared/i18n.ts
@@ -6220,7 +6288,7 @@
       st.paletteName = name;
       host2.save();
       renderSelect();
-      render4();
+      render3();
     }
     function addPalette2(name, colors) {
       const n4 = uniqueName2(name);
@@ -6235,11 +6303,11 @@
         added++;
       }
       host2.save();
-      render4();
+      render3();
       return added;
     }
     let paletteKey = "";
-    function render4() {
+    function render3() {
       const box4 = $("#palette");
       const counts = host2.counts(), key = st.palette.join();
       if (key === paletteKey && box4.children.length === st.palette.length + 1) {
@@ -6324,17 +6392,17 @@
     function setFill2(c, apply) {
       st.fill = c;
       host2.save();
-      if (!(apply && host2.applyFill && host2.applyFill(c))) render4();
+      if (!(apply && host2.applyFill && host2.applyFill(c))) render3();
     }
     function setStroke2(c, apply) {
       st.stroke = c;
       host2.save();
-      if (!(apply && host2.applyStroke && host2.applyStroke(c))) render4();
+      if (!(apply && host2.applyStroke && host2.applyStroke(c))) render3();
     }
     function removeColor(c) {
       st.palette = st.palette.filter((x) => x !== c);
       host2.save();
-      render4();
+      render3();
     }
     async function editColor(old) {
       const v = await ask(t("Edit color (hex or any CSS color).\nThe drawing is recolored too."), old);
@@ -6353,7 +6421,7 @@
       host2.save();
       const msg = host2.recolor ? host2.recolor(old, c) : null;
       if (msg) toast(msg);
-      render4();
+      render3();
     }
     function addFromInput2() {
       const inp = $("#color-input");
@@ -6401,7 +6469,7 @@
       if (r.replace) {
         st.palette = [...r.colors];
         host2.save();
-        render4();
+        render3();
         toast(t("The palette now has {n} {n|color|colors}.", { n: r.colors.length }));
       } else {
         const n4 = addColors2(r.colors);
@@ -6439,7 +6507,7 @@
         st.fill = st.stroke;
         st.stroke = f3;
         host2.save();
-        render4();
+        render3();
       };
       $("#pal-select").onchange = (e) => switchPalette2(e.target.value);
       $("#btn-pal-new").onclick = async () => {
@@ -6473,7 +6541,7 @@
         if (await askYes(t("Remove all colors from this palette? (The drawing is not changed.)"))) {
           st.palette = [];
           host2.save();
-          render4();
+          render3();
         }
       };
       $("#btn-pal-import").onclick = () => $("#pal-file").click();
@@ -6489,10 +6557,10 @@
         if (e.key !== SHARED_KEY) return;
         loadSharedPalettes(st);
         renderSelect();
-        render4();
+        render3();
       });
     }
-    return { uniqueName: uniqueName2, renderSelect, switchPalette: switchPalette2, addPalette: addPalette2, addColors: addColors2, render: render4, setFill: setFill2, setStroke: setStroke2, addFromInput: addFromInput2, updatePreview, pasteColors: pasteColors2, bind };
+    return { uniqueName: uniqueName2, renderSelect, switchPalette: switchPalette2, addPalette: addPalette2, addColors: addColors2, render: render3, setFill: setFill2, setStroke: setStroke2, addFromInput: addFromInput2, updatePreview, pasteColors: pasteColors2, bind };
   }
 
   // src/core/env.ts
@@ -9737,8 +9805,6 @@
   }
   function bindPanel() {
     for (const b of $$("#tools button[data-tool]")) b.onclick = () => setTool(b.dataset.tool);
-    $("#btn-kid-add").onclick = () => $("#btn-choose-color").click();
-    $("#btn-kid-clear").onclick = () => $("#btn-pal-clear").click();
     const handToggle = () => {
       setHand(state.doc.hand ? null : { seed: newSeed(), amount: state.doc.hand?.amount ?? HAND_AMOUNT });
       commit();
@@ -10983,8 +11049,8 @@
     setEps(j.eps);
     const at = sampler(j.photo), d = j.page;
     const page2 = [{ x: d.x, y: d.y }, { x: d.x + d.w, y: d.y }, { x: d.x + d.w, y: d.y + d.h }, { x: d.x, y: d.y + d.h }];
-    const bar2 = 4 + (1 - j.detail / 100) * 26;
-    const busy = (x, y, w, h) => detailAt(at, x, y, w, h) > bar2;
+    const bar = 4 + (1 - j.detail / 100) * 26;
+    const busy = (x, y, w, h) => detailAt(at, x, y, w, h) > bar;
     const cells3 = cells2({ style: j.style, box: d, size: j.size, detail: j.detail / 100, busy, seed: j.seed });
     progress?.(0.5);
     if (cells3.length > j.maxTiles) return { tiles: cells3.length, lines: [], palette: [] };
@@ -11495,7 +11561,7 @@ ${sections.join("\n")}
     });
     const list = dlg5.querySelector("#hist-list");
     let thumbs2 = [];
-    async function render4() {
+    async function render3() {
       thumbs2.forEach((u) => URL.revokeObjectURL(u));
       thumbs2 = [];
       let versions;
@@ -11511,8 +11577,8 @@ ${sections.join("\n")}
       }
       list.innerHTML = "";
       for (const v of versions) {
-        const row2 = document.createElement("div");
-        row2.className = "hist-row" + (v.pinned ? " pinned" : "");
+        const row = document.createElement("div");
+        row.className = "hist-row" + (v.pinned ? " pinned" : "");
         const url2 = URL.createObjectURL(host2.thumbnail(v));
         thumbs2.push(url2);
         const when = new Date(v.time).toLocaleString(lang);
@@ -11524,7 +11590,7 @@ ${sections.join("\n")}
           v.size ? `${num(+v.size.w.toFixed(1))} × ${num(+v.size.h.toFixed(1))} ${v.size.unit}` : "",
           v.colors != null ? t("{n} {n|color|colors}", { n: v.colors }) : ""
         ].filter(Boolean);
-        row2.innerHTML = `<img src="${url2}" alt=""><div class="hist-info"><b>${v.pinned ? "★ " : ""}${esc(v.title || when)}</b><span>${esc(facts.join(" · "))}</span></div>`;
+        row.innerHTML = `<img src="${url2}" alt=""><div class="hist-info"><b>${v.pinned ? "★ " : ""}${esc(v.title || when)}</b><span>${esc(facts.join(" · "))}</span></div>`;
         const pin = document.createElement("button"), rename = document.createElement("button"), restore2 = document.createElement("button");
         pin.className = "hist-pin";
         pin.textContent = "★";
@@ -11542,8 +11608,8 @@ ${sections.join("\n")}
           dlg5.close();
           await host2.restore(v);
         };
-        row2.append(pin, rename, restore2);
-        list.append(row2);
+        row.append(pin, rename, restore2);
+        list.append(row);
       }
     }
     async function change(v, what) {
@@ -11552,15 +11618,15 @@ ${sections.join("\n")}
       } catch {
         toast(t("Could not save a version (browser storage unavailable)."));
       }
-      render4();
+      render3();
     }
     button.onclick = () => {
-      render4();
+      render3();
       dlg5.showModal();
     };
     dlg5.querySelector("#hist-save").onclick = async () => {
       toast(await host2.saveNow() ? t("Version saved.") : t("Could not save a version (browser storage unavailable)."));
-      render4();
+      render3();
     };
   }
 
@@ -11769,8 +11835,8 @@ ${sections.join("\n")}
     const grout = rgba(o.groutColor);
     const counts = /* @__PURE__ */ new Map();
     let tiles = 0;
-    for (let ty = 0, row2 = 0; ty < H; ty += T, row2++) {
-      const shift = o.bricks && row2 % 2 ? -Math.floor(T / 2) : 0;
+    for (let ty = 0, row = 0; ty < H; ty += T, row++) {
+      const shift = o.bricks && row % 2 ? -Math.floor(T / 2) : 0;
       for (let tx = shift; tx < W; tx += T) {
         const x0 = Math.max(0, tx), x1 = Math.min(W, tx + T), y1 = Math.min(H, ty + T);
         let r = 0, g = 0, b = 0, n4 = 0, all = 0;
@@ -11937,8 +12003,8 @@ ${sections.join("\n")}
       while (x + rw < w && grid[i + rw] === lv && !done[i + rw]) rw++;
       let rh = 1;
       grow: while (y + rh < h) {
-        const row2 = (y + rh) * w + x;
-        for (let k = 0; k < rw; k++) if (grid[row2 + k] !== lv || done[row2 + k]) break grow;
+        const row = (y + rh) * w + x;
+        for (let k = 0; k < rw; k++) if (grid[row + k] !== lv || done[row + k]) break grow;
         rh++;
       }
       for (let yy = y; yy < y + rh; yy++) done.fill(1, yy * w + x, yy * w + x + rw);
@@ -12856,12 +12922,12 @@ ${shapes.join("\n")}
     r = Math.max(1, Math.round(r));
     for (let pass = 0; pass < 3; pass++) {
       for (let y = 0; y < h; y++) {
-        const row2 = y * w;
+        const row = y * w;
         let sum = 0;
-        for (let i = -r; i <= r; i++) sum += a[row2 + Math.min(w - 1, Math.max(0, i))];
+        for (let i = -r; i <= r; i++) sum += a[row + Math.min(w - 1, Math.max(0, i))];
         for (let x = 0; x < w; x++) {
-          b[row2 + x] = sum / (2 * r + 1);
-          sum += a[row2 + Math.min(w - 1, x + r + 1)] - a[row2 + Math.max(0, x - r)];
+          b[row + x] = sum / (2 * r + 1);
+          sum += a[row + Math.min(w - 1, x + r + 1)] - a[row + Math.max(0, x - r)];
         }
       }
       for (let x = 0; x < w; x++) {
@@ -13155,8 +13221,8 @@ ${shapes.join("\n")}
     if (m.shape === "offset" || m.shape === "square" && !adaptive) {
       return mosaic(img, { tile: m.tile, grout: m.grout, groutColor: m.groutColor, palette: m.palette, bricks: m.shape === "offset" });
     }
-    const bar2 = 4 + (1 - m.detail / 100) * 26;
-    const busy = (x, y, w, h) => detailAt2(img, x, y, w, h) > bar2;
+    const bar = 4 + (1 - m.detail / 100) * 26;
+    const busy = (x, y, w, h) => detailAt2(img, x, y, w, h) > bar;
     const size = m.shape === "brick" ? m.tile / 2 : m.tile;
     const cells3 = cells2({ style: m.shape, box: { x: 0, y: 0, w: img.width, h: img.height }, size, detail: m.detail / 100, busy, seed: 7 });
     progress(0.5);
@@ -13502,6 +13568,49 @@ ${shapes.join("\n")}
     return { panels, panelAt, countByPanel };
   })();
 
+  // src/shared/kid-colors.ts
+  function initKidColors(host2) {
+    const { state: state11 } = host2;
+    const bar = document.createElement("div");
+    bar.id = "kid-colors";
+    bar.setAttribute("role", "toolbar");
+    bar.setAttribute("aria-label", t("Colors"));
+    const row = document.createElement("div");
+    row.className = "kc-row";
+    bar.append(row, $("#btn-kid-add"));
+    $("#main").after(bar);
+    $("#btn-kid-add").onclick = () => $("#btn-choose-color").click();
+    $("#btn-kid-clear").onclick = () => $("#btn-pal-clear").click();
+    function render3() {
+      const colors = [null, ...state11.palette];
+      if (row.childElementCount !== colors.length || colors.some((c, i) => row.children[i].dataset.color !== String(c))) {
+        row.innerHTML = "";
+        for (const c of colors) {
+          const b = document.createElement("button");
+          b.className = "kc" + (c ? "" : " none");
+          b.dataset.color = String(c);
+          if (c) b.style.background = c;
+          b.setAttribute("aria-label", c || host2.none);
+          b.onclick = (e) => {
+            if (e.shiftKey && host2.shiftClick) host2.shiftClick(c);
+            else host2.setFill(c, true);
+          };
+          row.append(b);
+        }
+      }
+      for (const b of row.children) {
+        const on2 = b.dataset.color === String(state11.fill);
+        b.classList.toggle("active", on2);
+        b.setAttribute("aria-pressed", String(on2));
+      }
+    }
+    host2.on("palette", render3);
+    render3();
+  }
+
+  // src/features/kid-colors.ts
+  initKidColors({ state, on, setFill, shiftClick: (c) => emit("swatch-shift", c), none: t("No color – the bucket erases with it") });
+
   // src/features/mix.ts
   var { state: state7 } = MZ;
   var mix = { on: false, colors: [], avoid: true };
@@ -13517,6 +13626,24 @@ ${shapes.join("\n")}
     return options[Math.floor(Math.random() * options.length)];
   }
   var chooser = (q, face, ctx2) => pick(face ? ctx2.ix.region(face) : null);
+  var kidButton = document.createElement("button");
+  kidButton.id = "btn-kid-mix";
+  kidButton.className = "icon-text";
+  kidButton.title = t("Mix colors: tap the colors you want, and every tile gets one of them at random");
+  kidButton.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="7" height="7" rx="1.5" fill="#fac52b"/><rect x="11" y="2" width="7" height="7" rx="1.5" fill="#d23c26"/><rect x="2" y="11" width="7" height="7" rx="1.5" fill="#2fa36b"/><rect x="11" y="11" width="7" height="7" rx="1.5" fill="#1f57c3"/></svg><span></span>';
+  kidButton.querySelector("span").textContent = t("Mix");
+  $("#btn-kid-add").before(kidButton);
+  var tapMixes = () => state7.mode === "simple" && mix.on;
+  kidButton.onclick = () => {
+    mix.on = !mix.on;
+    if (mix.on) {
+      mix.colors = mix.colors.filter((c) => state7.palette.includes(c));
+      if (!mix.colors.length && state7.fill && state7.palette.includes(state7.fill)) mix.colors.push(state7.fill);
+      MZ.setTool("bucket");
+    }
+    render();
+    MZ.toast(mix.on ? t("Tap the colors to mix. Tap Mix again to stop.") : t("Mixing off – painting with one color."));
+  };
   function render() {
     MZ.setFillChooser(active() ? chooser : null);
     $("#mix-on").checked = mix.on;
@@ -13533,13 +13660,15 @@ ${shapes.join("\n")}
     }
     $("#mix-hint").textContent = mix.colors.length < 2 ? t("Shift+click two or more swatches to put them in the mix.") : !mix.on ? t("Off: every tile gets the one color you picked. Turn it on to give each tile one of these {n} colors at random.", { n: mix.colors.length }) : t("Each tile gets one of these {n} colors at random. Shift+click swatches to change the mix.", { n: mix.colors.length });
     $("#btn-mix-sel").hidden = mix.colors.length < 2;
+    kidButton.setAttribute("aria-pressed", String(mix.on));
+    $("#kid-colors").classList.toggle("mixing", mix.on);
     markSwatches();
     save3();
   }
   function markSwatches() {
     for (const sel2 of ["#palette .swatch", "#kid-colors .kc"]) {
       const sw = document.querySelectorAll(sel2);
-      [null, ...state7.palette].forEach((c, i) => sw[i]?.classList.toggle("in-mix", !!c && active() && mix.colors.includes(c)));
+      [null, ...state7.palette].forEach((c, i) => sw[i]?.classList.toggle("in-mix", !!c && mix.colors.includes(c) && (active() || mix.on && sel2.startsWith("#kid"))));
     }
   }
   function toggle(c) {
@@ -13569,8 +13698,14 @@ ${shapes.join("\n")}
     if (c) toggle(c);
   });
   document.addEventListener("click", (e) => {
+    const kid = e.target?.closest?.("#kid-colors .kc");
+    if (kid && !e.shiftKey && tapMixes() && kid.dataset.color !== "null") {
+      e.stopPropagation();
+      toggle(kid.dataset.color);
+      return;
+    }
     const el = e.target?.closest?.("#palette .swatch, #kid-colors .kc, .qm-swatch");
-    if (!el || e.shiftKey || e.target.closest(".del") || !active()) return;
+    if (!el || e.shiftKey || e.target.closest(".del") || !(active() || kid && mix.on)) return;
     mix.on = false;
     render();
     MZ.toast(t("Mixing off – painting with one color. (Mix colors in the Paint options turns it on again.)"));
@@ -13619,12 +13754,12 @@ ${others}
       list.sort((a, b) => a.index - b.index);
       pages = list.map((p) => ({ name: p.name, svg: p.svg, history: null, view: null }));
       cur = pages.findIndex((p) => p.svg === null);
-      render4();
+      render3();
     });
     MZ.on("reset", () => {
       pages = [{ name: t("Page {n}", { n: 1 }), svg: null, history: null, view: null }];
       cur = 0;
-      render4();
+      render3();
     });
     function capture2() {
       const p = pages[cur];
@@ -13647,7 +13782,7 @@ ${others}
         Object.assign(state11.view, p.view);
         MZ.updateView();
       }
-      render4();
+      render3();
       MZ.docChanged();
     }
     function switchTo(i) {
@@ -13675,7 +13810,7 @@ ${others}
       const n4 = await ask(t("Page name:"), pages[i].name);
       if (!n4 || !n4.trim()) return;
       pages[i].name = n4.trim();
-      render4();
+      render3();
       MZ.docChanged();
     }
     async function remove(i) {
@@ -13691,7 +13826,7 @@ ${others}
       } else {
         pages.splice(i, 1);
         if (i < cur) cur--;
-        render4();
+        render3();
         MZ.docChanged();
       }
     }
@@ -13701,7 +13836,7 @@ ${others}
       [pages[i], pages[j]] = [pages[j], pages[i]];
       if (cur === i) cur = j;
       else if (cur === j) cur = i;
-      render4();
+      render3();
       MZ.docChanged();
     }
     function closeMenu() {
@@ -13736,7 +13871,7 @@ ${others}
     document.addEventListener("pointerdown", (e) => {
       if (!e.target.closest("#page-menu, .page-more")) closeMenu();
     });
-    function render4() {
+    function render3() {
       const box4 = $("#page-tabs");
       box4.innerHTML = "";
       pages.forEach((p, i) => {
@@ -13760,7 +13895,7 @@ ${others}
       });
     }
     $("#page-add").onclick = () => add(false);
-    render4();
+    render3();
     return { switchTo, add, get count() {
       return pages.length;
     }, get current() {
@@ -14243,9 +14378,9 @@ void main() {
       count = n4 * 3;
       center = [(x0 + x1) / 2, (y0 + y1) / 2, 0];
       radius = Math.max(1e-3, Math.hypot(x1 - x0, y1 - y0) / 2, z1);
-      render4();
+      render3();
     }
-    function render4() {
+    function render3() {
       const dpr = window.devicePixelRatio || 1, w = Math.round(canvas.clientWidth * dpr) || canvas.width, h = Math.round(canvas.clientHeight * dpr) || canvas.height;
       if (canvas.width !== w || canvas.height !== h) {
         canvas.width = w;
@@ -14274,7 +14409,7 @@ void main() {
       cam.yaw = -0.5;
       cam.pitch = 0.85;
       cam.dist = 3;
-      render4();
+      render3();
     }
     const pointers2 = /* @__PURE__ */ new Map();
     let pinch2 = 0;
@@ -14303,7 +14438,7 @@ void main() {
         cam.pitch = Math.min(1.5, Math.max(0, cam.pitch - (e.clientY - p.y) * 0.01));
         pointers2.set(e.pointerId, { x: e.clientX, y: e.clientY });
       }
-      render4();
+      render3();
     });
     const end = (e) => {
       pointers2.delete(e.pointerId);
@@ -14314,13 +14449,13 @@ void main() {
     canvas.addEventListener("wheel", (e) => {
       e.preventDefault();
       cam.dist = Math.min(8, Math.max(0.4, cam.dist * Math.exp(e.deltaY * 1e-3)));
-      render4();
+      render3();
     }, { passive: false });
     canvas.addEventListener("dblclick", reset);
     return { show: show2, setExaggeration: (k) => {
       exaggeration = k;
-      render4();
-    }, reset, render: render4 };
+      render3();
+    }, reset, render: render3 };
   }
 
   // src/shared/export3d.ts
@@ -14454,7 +14589,7 @@ void main() {
           cached = m;
           cachedKey = key;
           busy("");
-          render4();
+          render3();
         }, (e) => {
           if (isCancelled(e) || wanted !== key) return;
           wanted = "";
@@ -14467,7 +14602,7 @@ void main() {
     const byBrightness = (lightFirst) => (a, b) => +isLine(b) - +isLine(a) || (luminance(colors[b]) - luminance(colors[a])) * (lightFirst ? 1 : -1);
     function sortBy(lightFirst) {
       order.sort(byBrightness(lightFirst));
-      render4();
+      render3();
     }
     async function analyse() {
       const { w, h } = size();
@@ -14492,7 +14627,7 @@ void main() {
       const fresh = colors.map((_, i) => i).filter((i) => !known.includes(i)).sort(byBrightness(true));
       order = [...known, ...fresh];
       normalize();
-      render4();
+      render3();
     }
     const rows = /* @__PURE__ */ new Map();
     function move(c, d) {
@@ -14501,7 +14636,7 @@ void main() {
       if (k < 0 || other == null || isLine(other) !== isLine(list[k])) return;
       const a = order.indexOf(list[k]), b = order.indexOf(other);
       [order[a], order[b]] = [order[b], order[a]];
-      render4();
+      render3();
     }
     function toggleGrout(c) {
       const on2 = !lines2.has(c);
@@ -14509,9 +14644,9 @@ void main() {
       if (on2) lines2.add(c);
       else lines2.delete(c);
       normalize();
-      render4();
+      render3();
     }
-    function render4() {
+    function render3() {
       const { w, h } = size(), fl = isFlat();
       for (const el of dlg5.querySelectorAll("[data-mode]")) el.hidden = el.dataset.mode !== opts2.mode;
       $("#m3-mode-height").classList.toggle("active", !fl);
@@ -14540,24 +14675,24 @@ void main() {
       }
       list.forEach((ci, k) => {
         const c = colors[ci], p = plan[k];
-        let row2 = rows.get(c);
-        if (!row2) {
-          row2 = document.createElement("div");
-          row2.className = "m3-row";
-          row2.innerHTML = `<span class="mini" style="background:${c}"></span><code>${c}</code><button class="tag" title="${t("Grout / lines: always printed first, so they stay low")}">${t("grout")}</button><span class="note"></span><button title="${t("Print earlier (lower)")}">↑</button><button title="${t("Print later (higher)")}">↓</button>`;
-          const [tag2, up2, down2] = row2.querySelectorAll("button");
+        let row = rows.get(c);
+        if (!row) {
+          row = document.createElement("div");
+          row.className = "m3-row";
+          row.innerHTML = `<span class="mini" style="background:${c}"></span><code>${c}</code><button class="tag" title="${t("Grout / lines: always printed first, so they stay low")}">${t("grout")}</button><span class="note"></span><button title="${t("Print earlier (lower)")}">↑</button><button title="${t("Print later (higher)")}">↓</button>`;
+          const [tag2, up2, down2] = row.querySelectorAll("button");
           tag2.onclick = () => toggleGrout(c);
           up2.onclick = () => move(c, -1);
           down2.onclick = () => move(c, 1);
-          rows.set(c, row2);
+          rows.set(c, row);
         }
         const share = num(Math.max(0.1, +(m.counts[k] / total * 100).toFixed(1)));
-        row2.querySelector(".note").textContent = fl ? t("{share} % · filament {k}", { share, k: k + 1 }) : p.z == null ? t("{share} % · layers {from}–{to}", { share, from: p.fromLayer, to: p.toLayer }) : t("{share} % · layers {from}–{to} · change at Z {z}", { share, from: p.fromLayer, to: p.toLayer, z: num(p.z, 2) });
-        const [tag, up, down] = row2.querySelectorAll("button");
+        row.querySelector(".note").textContent = fl ? t("{share} % · filament {k}", { share, k: k + 1 }) : p.z == null ? t("{share} % · layers {from}–{to}", { share, from: p.fromLayer, to: p.toLayer }) : t("{share} % · layers {from}–{to} · change at Z {z}", { share, from: p.fromLayer, to: p.toLayer, z: num(p.z, 2) });
+        const [tag, up, down] = row.querySelectorAll("button");
         tag.classList.toggle("on", isLine(ci));
         up.disabled = k === 0 || isLine(list[k - 1]) !== isLine(ci);
         down.disabled = k === list.length - 1 || isLine(list[k + 1]) !== isLine(ci);
-        if (box4.children[k] !== row2) box4.insertBefore(row2, box4.children[k] || null);
+        if (box4.children[k] !== row) box4.insertBefore(row, box4.children[k] || null);
       });
       const unpainted = grid ? grid.filter((v) => v < 0).length : 0;
       const fs = flat();
@@ -14771,7 +14906,7 @@ void main() {
         }
         i.value = opts2[key];
         if (again) reanalyse();
-        else render4();
+        else render3();
       };
     };
     bindNum("#m3-detail", "detail", 0.1, 5, false, true);
@@ -14791,7 +14926,7 @@ void main() {
     const setMode2 = (mode) => {
       opts2.mode = mode;
       saveOpts();
-      render4();
+      render3();
     };
     $("#m3-mode-height").onclick = () => setMode2("height");
     $("#m3-mode-flat").onclick = () => setMode2("flat");
@@ -15646,44 +15781,17 @@ ${tiles.map(([x, y, s, c]) => `<rect x="${n3(x)}" y="${n3(y)}" width="${n3(s)}" 
     document.head.append(s);
   }
 
-  // src/features/kid-colors.ts
-  var bar = document.createElement("div");
-  bar.id = "kid-colors";
-  bar.setAttribute("role", "toolbar");
-  bar.setAttribute("aria-label", t("Colors"));
-  var row = document.createElement("div");
-  row.className = "kc-row";
-  bar.append(row, document.querySelector("#btn-kid-add"));
-  document.querySelector("#main").after(bar);
-  function render3() {
-    const colors = [null, ...state.palette];
-    if (row.childElementCount !== colors.length || colors.some((c, i) => row.children[i].dataset.color !== String(c))) {
-      row.innerHTML = "";
-      for (const c of colors) {
-        const b = document.createElement("button");
-        b.className = "kc" + (c ? "" : " none");
-        b.dataset.color = String(c);
-        if (c) b.style.background = c;
-        b.setAttribute("aria-label", c || t("No color – the bucket erases with it"));
-        b.onclick = (e) => {
-          if (e.shiftKey) emit("swatch-shift", c);
-          else setFill(c, true);
-        };
-        row.append(b);
-      }
-    }
-    for (const b of row.children) {
-      const on2 = b.dataset.color === String(state.fill);
-      b.classList.toggle("active", on2);
-      b.setAttribute("aria-pressed", String(on2));
-    }
-  }
-  on("palette", render3);
-  render3();
-
   // src/shared/whats-new.ts
-  var VERSION = true ? "3.4.0" : "dev";
+  var VERSION = true ? "3.5.0" : "dev";
   var RELEASES = [
+    {
+      version: "3.5.0",
+      date: "2026-12-30",
+      items: [
+        "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.",
+        "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want."
+      ]
+    },
     {
       version: "3.4.0",
       date: "2026-12-30",

@@ -29,6 +29,7 @@ async function mosaic(page, url) {
     x.fillStyle = g; x.fillRect(0, 0, 100, 60); RZ.commit();
     RZ.state.palettes['Test'] = ['#e76f51', '#457b9d', '#1d3557', '#f1faee']; RZ.state.paletteName = 'Test';
   });
+  await page.evaluate(() => RZ.setMode('expert'));
   await page.click('#btn-mosaic');
   await page.fill('#mo-tile', '10');
   await page.dispatchEvent('#mo-tile', 'change');

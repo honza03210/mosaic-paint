@@ -218,7 +218,7 @@ const unit2: Task[] = [
   {
     id: 'hive', unit: 2, tool: 'ngon',
     title: t('Beehive'), story: t('Bees build cells with 6 sides. Draw 3 honeycomb cells.'),
-    learned: t('The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.'),
+    learned: t('The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.'),
     setup: (c) => {
       picture(c, 500, 300, (x) => {
         x.fillStyle = '#fff3c4'; x.fillRect(0, 0, 500, 300);
@@ -230,7 +230,7 @@ const unit2: Task[] = [
       setCheck(c, '#opt-ngon-fill', false);
     },
     steps: [
-      pickTool('ngon', t('Tap the Polygon tool.')),
+      pickTool('ngon', t('Tap Shapes.')),
       { say: t('Tap 6 – a honeycomb cell has 6 sides.'), at: '#quick-sides [data-sides="6"]', done: (c) => S(c).sides === 6 },
       { say: t('Turn on Fill – the cells will be full of color.'), at: labelOf('#opt-ngon-fill'), done: (c) => S(c).ngonFill },
       { say: t('Tap the yellow color.'), at: swatch('#fac52b'), done: (c) => S(c).fill === '#fac52b' },
@@ -240,7 +240,7 @@ const unit2: Task[] = [
   {
     id: 'bubbles', unit: 2, tool: 'ellipse',
     title: t('Bubbles'), story: t('Blow 3 round soap bubbles – just the outline, you can see through them.'),
-    learned: t('The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.'),
+    learned: t('The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.'),
     setup: (c) => {
       picture(c, 500, 300, (x) => {
         x.fillStyle = '#6db1ef'; x.fillRect(0, 0, 500, 300);
@@ -252,7 +252,7 @@ const unit2: Task[] = [
       setCheck(c, '#opt-ngon-outline', false);
     },
     steps: [
-      pickTool('ellipse', t('Tap the Ellipse tool.')),
+      pickTool('ellipse', t('Tap Circles.')),
       { say: t('Choose From center.'), at: (c) => c.d.querySelector('input[name=elmode][value=center]')?.closest('label'), done: (c) => S(c).ellipseMode === 'center' },
       { say: t('Turn Fill off – a bubble is see-through.'), at: labelOf('#opt-ngon-fill'), done: (c) => !S(c).ngonFill },
       { say: t('Turn Outline on.'), at: labelOf('#opt-ngon-outline'), done: (c) => S(c).ngonOutline },

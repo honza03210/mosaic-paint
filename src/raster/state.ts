@@ -22,6 +22,8 @@ export type Selection = Box & { mask?: Uint8Array; edges?: number[] };
 
 export const state = {
   mode: 'simple',
+  /** the mode was chosen with the switch (it isn't just the one the app started with) */
+  modeChosen: false,
   tool: 'brush',
   fill: '#d23c26' as string | null, stroke: '#222222' as string | null,
   palettes: { [t('My palette')]: [...DEFAULT_PALETTE] } as Record<string, string[]>, paletteName: t('My palette'),
@@ -77,7 +79,7 @@ export const rt = {
 
 // ---- remembered settings ---------------------------------------------------------------------------
 const KEY = 'mz-raster-prefs';
-const PREF_KEYS = ['mode', 'tool', 'fill', 'stroke', 'size', 'tip', 'nibAngle', 'opacity', 'smooth', 'pressure', 'cloneAligned', 'blurRadius', 'noiseAmount', 'noiseColor', 'sides', 'ellipseMode', 'curveType', 'ngonFill', 'ngonOutline', 'tolerance', 'contiguous', 'selShape', 'removeMethod', 'grid', 'mosaic', 'realWidth'];
+const PREF_KEYS = ['mode', 'modeChosen', 'tool', 'fill', 'stroke', 'size', 'tip', 'nibAngle', 'opacity', 'smooth', 'pressure', 'cloneAligned', 'blurRadius', 'noiseAmount', 'noiseColor', 'sides', 'ellipseMode', 'curveType', 'ngonFill', 'ngonOutline', 'tolerance', 'contiguous', 'selShape', 'removeMethod', 'grid', 'mosaic', 'realWidth'];
 export function savePrefs(): void {
   const o: Record<string, unknown> = {};
   for (const k of PREF_KEYS) o[k] = state[k];
@@ -96,6 +98,8 @@ export function loadPrefs(): void {
       Object.assign(state.mosaic, o.mosaic);
     } else state[k] = o[k];
   }
+  // inside Discord people edit photos: Expert, unless they chose Simple themselves
+  if (!state.modeChosen && typeof location !== 'undefined' && (location.hostname.endsWith('discordsays.com') || (globalThis as any).__discordSdk)) state.mode = 'expert';
   loadSharedPalettes(state);
   if (!state.palettes[state.paletteName]) state.paletteName = Object.keys(state.palettes)[0] || t('My palette');
 }

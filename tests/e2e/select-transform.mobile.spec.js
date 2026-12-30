@@ -20,7 +20,7 @@ async function twoFingers(page, [a1, b1], [a2, b2]) {
 }
 
 async function setup(page) {
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(200, 200);

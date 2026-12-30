@@ -4,7 +4,7 @@ const { expect } = require('./helpers');
 
 const RED = '#ff0000', BLUE = '#0000ff';
 async function setup(page) {
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(200, 200);

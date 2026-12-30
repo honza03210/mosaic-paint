@@ -24,6 +24,12 @@ async function open(page, { mode = 'expert', doc = blank() } = {}) {
   return { errors };
 }
 
+/** Opens the raster app in Expert mode (Simple has only eight tools), unless its settings say otherwise. */
+async function raster(page) {
+  await page.addInitScript(() => { if (!localStorage.getItem('mz-raster-prefs')) localStorage.setItem('mz-raster-prefs', '{"mode":"expert"}'); });
+  return page.goto('raster.html');
+}
+
 async function scr(page, p) {
   return page.evaluate(({ x, y }) => {
     const r = document.querySelector('#canvas').getBoundingClientRect(), v = MZ.state.view;
@@ -112,6 +118,7 @@ async function answer(page, value = null, { cancel = false } = {}) {
 /** The vector app opens in Expert mode (Simple is for children: most of the app is hidden there) – as if chosen before. */
 async function expert(page) {
   await page.addInitScript(() => {
+    if (!localStorage.getItem('mz-raster-prefs')) localStorage.setItem('mz-raster-prefs', '{"mode":"expert"}');
     try { const p = JSON.parse(localStorage.getItem('mz-prefs') || '{}'); if (!p.mode) { p.mode = 'expert'; localStorage.setItem('mz-prefs', JSON.stringify(p)); } } catch { /* storage blocked */ }
   });
 }
@@ -123,4 +130,4 @@ async function menu(page, sel) {
   await b.click();
 }
 
-module.exports = { menu, expect, blank, open, expert, scr, drag, click, key, fills, expectFills, near, colorAt, count, setState, png, answer };
+module.exports = { raster, menu, expect, blank, open, expert, scr, drag, click, key, fills, expectFills, near, colorAt, count, setState, png, answer };

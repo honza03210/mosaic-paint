@@ -141,3 +141,14 @@ test('switching apps – even before signing in has finished – keeps the conne
   await expect(page.locator('#btn-post-discord')).toBeVisible({ timeout: 10000 });
   expect(await where()).toEqual(['index.html', 'f1']);
 });
+
+test('inside Discord the editor starts with every tool; Simple stays when it was chosen', async ({ page }) => {
+  await page.addInitScript(() => { window.__discordSdk = window.__discordSdk || { ready: () => new Promise(() => {}), commands: {}, subscribe() {} }; });
+  await page.goto('raster.html');
+  await page.waitForFunction(() => window.RZ && RZ.ready);
+  expect(await page.evaluate(() => RZ.state.mode)).toBe('expert');
+  await page.click('#mode-switch [data-mode=simple]');
+  await page.reload();
+  await page.waitForFunction(() => window.RZ && RZ.ready);
+  expect(await page.evaluate(() => RZ.state.mode)).toBe('simple');
+});

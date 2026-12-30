@@ -5,11 +5,11 @@ const h = require('./helpers');
 const { expect } = h;
 
 /** Opens the raster app with a blank white 200 × 150 image, zoomed so that 1 pixel = several screen pixels. */
-async function open(page, { w = 200, h: hh = 150, mode = 'simple' } = {}) {
+async function open(page, { w = 200, h: hh = 150, mode = 'expert' } = {}) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(([w, hh, m]) => {
     RZ.setMode(m);

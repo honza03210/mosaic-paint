@@ -5,7 +5,7 @@ const h = require('./helpers');
 const { expect } = h;
 
 async function setup(page) {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(120, 60);

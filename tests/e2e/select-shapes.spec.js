@@ -5,7 +5,7 @@ const h = require('./helpers');
 const { expect } = h;
 
 async function open(page, draw) {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(draw);
   await page.click('#btn-fit');

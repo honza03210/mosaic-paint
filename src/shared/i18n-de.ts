@@ -2564,10 +2564,10 @@ export const DE: Record<string, string> = {
     'Bienenstock',
   'Bees build cells with 6 sides. Draw 3 honeycomb cells.':
     'Bienen bauen Zellen mit 6 Seiten. Zeichne 3 Wabenzellen.',
-  'The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.':
-    'Das Vieleck zeichnet Formen mit so vielen Seiten, wie du wählst – gefüllt, umrandet oder beides.',
-  'Tap the Polygon tool.':
-    'Tippe auf das Vieleck-Werkzeug.',
+  'The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.':
+    'Das Werkzeug Formen zeichnet Figuren mit so vielen Seiten, wie du wählst – gefüllt, umrandet oder beides.',
+  'Tap Shapes.':
+    'Tippe auf Formen.',
   'Tap 6 – a honeycomb cell has 6 sides.':
     'Tippe auf 6 – eine Wabenzelle hat 6 Seiten.',
   'Turn on Fill – the cells will be full of color.':
@@ -2578,10 +2578,10 @@ export const DE: Record<string, string> = {
     'Seifenblasen',
   'Blow 3 round soap bubbles – just the outline, you can see through them.':
     'Puste 3 runde Seifenblasen – nur der Rand, man kann durch sie hindurchsehen.',
-  'The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.':
-    'Die Ellipse zeichnet Kreise und Ovale. Vom Mittelpunkt beginnt in der Mitte; Füllung und Kontur bestimmen, wie sie aussieht.',
-  'Tap the Ellipse tool.':
-    'Tippe auf das Ellipsen-Werkzeug.',
+  'The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.':
+    'Das Werkzeug Kreise zeichnet Kreise und Ovale. Vom Mittelpunkt beginnt in der Mitte; Füllung und Kontur bestimmen, wie alles aussieht.',
+  'Tap Circles.':
+    'Tippe auf Kreise.',
   'Choose From center.':
     'Wähl Vom Mittelpunkt.',
   'Turn Fill off – a bubble is see-through.':
@@ -2806,4 +2806,38 @@ export const DE: Record<string, string> = {
     'Einfacher Modus der Vektor-App: größere Werkzeuge, die Farben auf jedem Bildschirm in einer Reihe unter der Zeichnung und daneben nur die Einstellungen des gewählten Werkzeugs.',
   'A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.':
     'Eine neue Startpalette mit 13 Glasurfarben. Die alte wird ersetzt, falls Sie sie nie geändert haben; Ihre Zeichnungen und eigenen Paletten bleiben, wie sie sind.',
+  'Pencil':
+    'Stift',
+  'Eraser':
+    'Radierer',
+  'Bucket':
+    'Farbeimer',
+  'Picker':
+    'Pipette',
+  'Move':
+    'Bewegen',
+  'Mix':
+    'Mischen',
+  'Mix colors: tap the colors you want, and every tile gets one of them at random':
+    'Farben mischen: Tippe die gewünschten Farben an, und jede Fliese bekommt zufällig eine davon',
+  'Tap the colors to mix. Tap Mix again to stop.':
+    'Tippe die Farben zum Mischen an. Noch einmal auf Mischen tippen beendet es.',
+  'Mixing off – painting with one color.':
+    'Mischen aus – du malst mit einer Farbe.',
+  'No color – paints transparent':
+    'Keine Farbe – malt durchsichtig',
+  'Turn the picture into tiles – with an empty page, first choose a photo':
+    'Macht aus dem Bild Fliesen – bei leerer Seite wählst du zuerst ein Foto',
+  'Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export':
+    'Einfach: die Grundwerkzeuge und die Farben. Experte: alle Werkzeuge, Ebenen, Fotobearbeitung und Export',
+  'Paint a picture, or turn a photo into a mosaic.':
+    'Male ein Bild oder verwandle ein Foto in ein Mosaik.',
+  'Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.':
+    'Wähle links ein Werkzeug und unter dem Bild eine Farbe. Vertan? Der Pfeil oben macht es rückgängig.',
+  'This button turns your picture into tiles. With an empty page, it asks for a photo first.':
+    'Dieser Knopf macht aus deinem Bild Fliesen. Bei leerer Seite fragt er zuerst nach einem Foto.',
+  'The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.':
+    'Der einfache Modus der Raster-App ist jetzt wirklich einfach: acht beschriftete Werkzeuge, die Farben unter dem Bild und oben „Mosaik erstellen“ (bei leerer Seite fragt es nach einem Foto). Alles andere ist im Expertenmodus – und in den Lektionen, die das Werkzeug zeigen, um das es geht.',
+  'Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.':
+    'Farben mischen geht im einfachen Modus jetzt mit dem Finger: In der Farbreihe auf Mischen tippen, dann auf die gewünschten Farben.',
 };

@@ -29,7 +29,7 @@ const tap = (page, x, y) => stroke(page, [[x, y]]);
 const line = (a, b, n = 12) => Array.from({ length: n + 1 }, (_, i) => [a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n]);
 const circle = (cx, cy, r, turns = 1, n = 40) => Array.from({ length: n + 1 }, (_, i) => [cx + r * Math.cos(-Math.PI / 2 + turns * 2 * Math.PI * i / n), cy + r * Math.sin(-Math.PI / 2 + turns * 2 * Math.PI * i / n)]);
 const zigzag = (x0, y0, x1, y1, rows = 6) => Array.from({ length: rows + 1 }, (_, i) => [[x0, y0 + (y1 - y0) * i / rows], [x1, y0 + (y1 - y0) * (i + 0.5) / rows]]).flat();
-const sw = (page, hex) => ed(page).locator(`#palette .swatch[aria-label*="${hex}"]`).click();
+const sw = (page, hex) => ed(page).locator(`#kid-colors .kc[data-color="${hex}"]`).click();
 const toolBtn = (page, id) => ed(page).locator(`#tools [data-tool="${id}"]`).click();
 const setRange = (page, sel, v) => ed(page).locator(sel).fill(String(v));
 

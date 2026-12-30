@@ -16,7 +16,7 @@ async function doubleTap(page, p) {
 }
 
 async function openRaster(page) {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => { RZ.blank(200, 200); Object.assign(RZ.state, { fill: '#ff0000', opacity: 1, size: 20 }); });
   await page.click('#btn-fit');

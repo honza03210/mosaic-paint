@@ -5,7 +5,7 @@ import '../shared/i18n-start.ts';
 import { t, lang, LANGS, setLang } from '../shared/i18n.ts';
 import { lsGet, lsSet } from '../shared/ui.ts';
 import { TASKS, UNITS } from './tasks.ts';
-import { spotlight, type Spotlight } from './engine.ts';
+import { spotlight, reveal, type Spotlight } from './engine.ts';
 import type { Ctx, Task } from './types.ts';
 
 const $ = <E extends HTMLElement = HTMLElement>(s: string) => document.querySelector<E>(s);
@@ -71,6 +71,7 @@ async function start(task: Task): Promise<void> {
   if (me !== run) return;
   const c: Ctx = { w, d: frame.contentDocument, RZ: w.RZ, mem: {} };
   task.setup(c);
+  for (const s of task.steps) try { reveal(typeof s.at === 'string' ? c.d.querySelector(s.at) : s.at?.(c) || null); } catch { /* it isn't there yet: when its step comes */ }
   await new Promise(r => setTimeout(r, 150));
   light = spotlight(c);
   for (let i = 0; i < task.steps.length; i++) {

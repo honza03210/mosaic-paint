@@ -19,6 +19,11 @@ for (const url of ['index.html', 'raster.html']) for (const mode of ['simple', '
     expect(await cutOff(page, '#topbar button, #topbar select, #topbar a')).toEqual([]);
     // hidden by the scrolling part's edge?
     expect(await page.evaluate(() => { const m = document.querySelector('.tb-main'); return m.scrollWidth - m.clientWidth; })).toBeLessThanOrEqual(1);
+    // Simple mode on smaller laptops, too
+    for (const width of mode === 'simple' ? [1280, 1024] : []) {
+      await page.setViewportSize({ width, height: 700 });
+      expect(await page.evaluate(() => { const m = document.querySelector('.tb-main'); return m.scrollWidth - m.clientWidth; }), String(width)).toBeLessThanOrEqual(1);
+    }
     await page.setViewportSize({ width: 800, height: 700 });
     expect(await cutOff(page, '.tb-keep button')).toEqual([]);
     await expect(page.locator('#btn-undo')).toBeVisible();

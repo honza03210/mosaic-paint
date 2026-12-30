@@ -5,7 +5,7 @@ const h = require('./helpers');
 const { expect } = h;
 
 test('New asks in the page – for the raster image size, and before discarding a drawing', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await h.menu(page, '#btn-new');
   expect(await h.answer(page, '120 × 80')).toContain('Size of the new image');
@@ -28,7 +28,7 @@ test('New asks in the page – for the raster image size, and before discarding 
 });
 
 test('the color chooser: an area, a hue slider and a code; it can add the color to the palette', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   const before = await page.evaluate(() => RZ.state.palette.length);
   await page.click('#btn-choose-color');
@@ -64,7 +64,7 @@ test('the color chooser: an area, a hue slider and a code; it can add the color 
 });
 
 test('inside Discord on a phone the top bar stays below Discord’s own controls', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   const top = () => page.evaluate(() => document.querySelector('#topbar').getBoundingClientRect().top);
   expect(await top()).toBe(0);

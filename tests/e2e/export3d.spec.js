@@ -92,7 +92,7 @@ test('vector: the page at real size, one height per color, grout lines lowest', 
 });
 
 test('raster: transparent pixels stay at the base; the print order can be changed', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(100, 50, null);
@@ -123,7 +123,7 @@ test('raster: transparent pixels stay at the base; the print order can be change
 });
 
 test('raster: the mosaic grout stays lowest, and specks that would print as thin towers are lowered', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     // grout everywhere, two 20 px tiles, and single-pixel specks of a third color
@@ -156,7 +156,7 @@ test('raster: the mosaic grout stays lowest, and specks that would print as thin
 });
 
 test('the 3D view shows the model and turns when dragged', async ({ page, browserName }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(40, 30, '#b8b2a7');
@@ -191,7 +191,7 @@ test('the 3D view shows the model and turns when dragged', async ({ page, browse
 });
 
 test('several filaments: a flat model, one part per color with its filament, for PrusaSlicer or Bambu Studio', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(40, 30, '#b8b2a7');
@@ -234,7 +234,7 @@ test('several filaments: a flat model, one part per color with its filament, for
 });
 
 test('finishing: a raised frame, rounded corners, a hanging hole and magnet pockets', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(40, 30, '#b8b2a7');

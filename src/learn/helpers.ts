@@ -74,9 +74,9 @@ export function dot(x: CanvasRenderingContext2D, cx: number, cy: number, r = 6):
   x.fill();
   x.stroke();
 }
-/** A palette swatch by its color (the swatch's label starts "#n #rrggbb"). */
+/** A color to tap: in the row under the picture, else in the panel's palette (its label starts "#n #rrggbb"). */
 export const swatch = (hex: string) => (c: Ctx): Element | null =>
-  [...c.d.querySelectorAll('#palette .swatch')].find(s => (s.getAttribute('aria-label') || '').includes(hex)) || null;
+  [...c.d.querySelectorAll(`#kid-colors .kc[data-color="${hex}"]`)].find(b => b.getClientRects().length) || [...c.d.querySelectorAll('#palette .swatch')].find(s => (s.getAttribute('aria-label') || '').includes(hex)) || null;
 /** Counts clicks on a button (some steps are done by pressing it). */
 export function clicks(c: Ctx, sel: string, key: string): void {
   c.mem[key] = 0;

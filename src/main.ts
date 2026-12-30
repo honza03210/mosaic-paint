@@ -14,6 +14,7 @@ import './features/rulers.ts';
 import './features/shell.ts';
 import './features/automosaic.ts';
 import { LayPlan } from './features/layplan.ts';
+import './features/kid-colors.ts';
 import './features/mix.ts';
 import { Vision } from './features/vision.ts';
 import { Pages } from './features/pages.ts';
@@ -25,7 +26,6 @@ import './features/raster-import.ts';
 import { Share } from './features/share.ts';
 import './features/examples.ts';
 import './features/discord-host.ts';
-import './features/kid-colors.ts';
 import { initWhatsNew } from './shared/whats-new.ts';
 
 // the version in the status bar, and what's new after an update

@@ -13,7 +13,7 @@ async function finger(page, pts) {
 }
 
 test('the toolbar fits the phone; Turn right by tap; the knob turns it back with a finger', async ({ page }) => {
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => {
     RZ.blank(200, 200);

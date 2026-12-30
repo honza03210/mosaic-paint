@@ -31,7 +31,7 @@
   --r: 5px;
   --R: 12px;
   /* the glazes – all dark enough for white icons and words */
-  --slate: #5c6b8f; --violet: #7a3fa0; --green: #187a4e; --teal: #0f7f94; --cobalt: #1f57c3; --red: #cf3a24; --brown: #a85a00;
+  --slate: #5c6b8f; --violet: #7a3fa0; --green: #187a4e; --teal: #0f7f94; --cobalt: #1f57c3; --red: #cf3a24; --brown: #a85a00; --rose: #b0336a;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
@@ -128,65 +128,83 @@ body[data-mode=simple] #tools [data-tool=text] { --glaze: var(--cobalt); }
 body[data-mode=simple] #tools :is([data-tool=blur], [data-tool=noise], [data-tool=twist]) { --glaze: var(--violet); }
 body[data-mode=simple] #tools :is([data-tool=line], [data-tool=ngon], [data-tool=ellipse], [data-tool=curve]) { --glaze: var(--teal); }
 body[data-mode=simple] #tools :is([data-tool=bucket], [data-tool=picker]) { --glaze: var(--brown); }
-/* the vector app's Simple mode, for children: few and large, with a word on each */
+body[data-mode=simple] #tools [data-tool=pencil] { --glaze: var(--cobalt); }
+body[data-mode=simple] #tools [data-tool=eraser] { --glaze: var(--rose); }
+body[data-mode=simple] #tools [data-tool=line] { --glaze: var(--violet); }
+body[data-mode=simple] #tools [data-tool=ngon] { --glaze: var(--green); }
+/* Simple mode, for children: few tools and large, with a word on each */
 body.app-vector[data-mode=simple] #tools [data-tool=line] { --glaze: var(--violet); }
 body.app-vector[data-mode=simple] #tools [data-tool=ngon] { --glaze: var(--green); }
 body.app-vector[data-mode=simple] #tools [data-tool=pattern] { --glaze: var(--cobalt); }
 body.app-vector[data-mode=simple] #tools [data-tool=bucket] { --glaze: var(--red); }
 body.app-vector[data-mode=simple] #tools #btn-hand { --glaze: var(--brown); margin: 0; }
 body.app-vector[data-mode=simple] #tools #btn-hand::before { display: none; }
-body.app-vector[data-mode=simple] #tools { width: 84px; padding: 8px; }
-body.app-vector[data-mode=simple] #tools button { width: 100%; height: 60px; grid-template-rows: auto auto; gap: 5px; align-content: center; }
-body.app-vector[data-mode=simple] #tools svg { width: 24px; height: 24px; }
-body.app-vector[data-mode=simple] #tools .tl { display: block; font-size: 13px; font-weight: 700; line-height: 1; }
-body.app-vector[data-mode=simple] #palette { grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px; }
-body.app-vector[data-mode=simple] .active-colors .acbox { width: 46px; height: 46px; }
+body[data-mode=simple] #tools { width: 84px; padding: 8px; }
+body[data-mode=simple] #tools button { width: 100%; height: 60px; grid-template-rows: auto auto; gap: 5px; align-content: center; }
+body[data-mode=simple] #tools svg { width: 24px; height: 24px; }
+body[data-mode=simple] #tools .tl { display: block; max-width: 100%; font-size: 13px; font-weight: 700; line-height: 1.05; text-align: center; hyphens: auto; overflow-wrap: anywhere; }
+#btn-mosaic-top .short { display: none; }
+@media (max-width: 900px) { #btn-mosaic-top .short { display: inline; } #btn-mosaic-top .long { display: none; } }
+body[data-mode=simple] #palette { grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px; }
+body[data-mode=simple] .active-colors .acbox { width: 46px; height: 46px; }
 /* children don't remove colors by accident (the small × on touch screens) */
-body.app-vector[data-mode=simple] .swatch .del { display: none !important; }
+body[data-mode=simple] .swatch .del { display: none !important; }
 /* the colors: a row of tiles under the drawing (kid-colors.ts) */
 #kid-colors { display: none; }
-body.app-vector[data-mode=simple]:not(.viewer) #kid-colors { display: flex; align-items: stretch; gap: 6px; padding: 2px 8px; background: var(--panel); }
+body[data-mode=simple]:not(.viewer) #kid-colors { display: flex; align-items: stretch; gap: 6px; padding: 2px 8px; background: var(--panel); }
 .kc-row { flex: 1; min-width: 0; display: flex; gap: 6px; padding: 7px; overflow-x: auto; scrollbar-width: none; }
 #kid-colors .kc { flex: 1 0 44px; height: 44px; padding: 0; position: relative; border: 1px solid rgba(20, 34, 74, .18); }
 #kid-colors .kc.none { flex-grow: 0; background: linear-gradient(to top right, transparent calc(50% - 2px), #d23c26 calc(50% - 2px), #d23c26 calc(50% + 2px), transparent calc(50% + 2px)), #fff; }
-#kid-colors .kc.active { box-shadow: 0 0 0 2px #fff, 0 0 0 5px var(--text); z-index: 1; }
-#btn-kid-add { flex: none; margin: 7px 0; }
+/* mixing (mix.ts): the colors in the mix are the marked ones */
+#kid-colors.mixing .kc.in-mix, #kid-colors:not(.mixing) .kc.active { box-shadow: 0 0 0 2px #fff, 0 0 0 5px var(--text); z-index: 1; }
+#btn-kid-add, #btn-kid-mix { flex: none; margin: 7px 0; }
+#btn-kid-mix svg { width: 20px; height: 20px; }
+#btn-kid-mix[aria-pressed=true] { box-shadow: 0 0 0 2px #fff, 0 0 0 5px var(--text); }
 @media (max-width: 900px) {
-  body.app-vector[data-mode=simple]:not(.viewer) #kid-colors { overflow-x: auto; scrollbar-width: none; }
+  body[data-mode=simple]:not(.viewer) #kid-colors { overflow-x: auto; scrollbar-width: none; }
   .kc-row { flex: none; overflow: visible; }
+  /* (fixed widths: Safari would let the tiles run over what follows the row) */
+  #kid-colors .kc { flex: none; width: 44px; }
+  #btn-kid-mix { order: -1; }
 }
 @media (min-width: 901px) {
-  body.app-vector[data-mode=simple] { font-size: 16px; }
-  body.app-vector[data-mode=simple] #topbar { font-size: 16px; padding: 10px 20px 12px; gap: 8px; background: var(--bg); border: 0; }
-  body.app-vector[data-mode=simple] #topbar .brand { font-size: 24px; margin-right: 12px; }
-  body.app-vector[data-mode=simple] :is(.tb-main, .tb-keep) > button, body.app-vector[data-mode=simple] .menu-pop button { min-height: 44px; padding: 0 14px; border-radius: var(--R); font-weight: 700; }
-  body.app-vector[data-mode=simple] #main { gap: 16px; padding: 0 20px; }
-  body.app-vector[data-mode=simple] #tools {
+  body[data-mode=simple] { font-size: 16px; }
+  body[data-mode=simple] #topbar { font-size: 16px; padding: 10px 20px 12px; gap: 8px; background: var(--bg); border: 0; }
+  body[data-mode=simple] #topbar .brand { font-size: 24px; margin-right: 12px; }
+  body[data-mode=simple] :is(.tb-main, .tb-keep) > button, body[data-mode=simple] .menu-btn, body.app-vector[data-mode=simple] .menu-pop button { min-height: 44px; padding: 0 14px; border-radius: var(--R); font-weight: 700; }
+  body[data-mode=simple] #main { gap: 16px; padding: 0 20px; }
+  body[data-mode=simple] #tools {
     width: 176px; align-self: flex-start; max-height: 100%; padding: 8px; border: 0; border-radius: var(--R);
     display: grid; grid-template-columns: 1fr 1fr; gap: 7px;
   }
-  body.app-vector[data-mode=simple] #tools button { height: clamp(64px, 12vh, 100px); }
-  body.app-vector[data-mode=simple] #tools button:nth-of-type(1) { border-top-left-radius: 9px; }
+  body[data-mode=simple] #tools button { height: clamp(64px, 12vh, 100px); }
+  body[data-mode=simple] #tools button:nth-of-type(1) { border-top-left-radius: 9px; }
   body.app-vector[data-mode=simple] #tools #btn-hand { grid-column: span 2; height: 64px; grid-template: auto / auto auto; justify-content: center; align-items: center; gap: 9px; border-radius: var(--r) var(--r) 9px 9px; }
-  body.app-vector[data-mode=simple] #tools svg { width: 30px; height: 30px; }
-  body.app-vector[data-mode=simple] #tools .tl { font-size: 15px; }
-  body.app-vector[data-mode=simple] #stage { background: none; }
+  body[data-mode=simple] #tools svg { width: 30px; height: 30px; }
+  body[data-mode=simple] #tools .tl { font-size: 15px; }
+  body[data-mode=simple] #stage { background: none; }
   /* the panel: only what the chosen tool can do, and the picture to draw over; the colors are below the drawing */
-  body.app-vector[data-mode=simple] #panel { width: 236px; align-self: flex-start; max-height: 100%; border: 0; border-radius: var(--R); display: flex; flex-direction: column; }
-  body.app-vector[data-mode=simple] #panel section { padding: 14px 16px; }
-  body.app-vector[data-mode=simple] #panel section:has(#palette) { order: 9; border: 0; }
-  body.app-vector[data-mode=simple] :is(#palette, .active-colors) { display: none; }
-  body.app-vector[data-mode=simple] #panel #hand-section { order: 1; }
-  body.app-vector[data-mode=simple] #panel label.grow { flex-basis: 100%; }
-  body.app-vector[data-mode=simple] #panel section:has(#btn-ref-load) { order: 2; }
-  body.app-vector[data-mode=simple] #panel h3 { font-size: 17px; }
-  body.app-vector[data-mode=simple] #panel .note { font-size: 14px; }
-  body.app-vector[data-mode=simple] #panel .mix-box { margin: 0; padding: 0; border: 0; }
-  body.app-vector[data-mode=simple] #panel button { min-height: 38px; font-size: 15px; }
-  body.app-vector[data-mode=simple] #kid-colors { margin: 14px 20px 6px; border-radius: var(--R); }
-  body.app-vector[data-mode=simple] #kid-colors .kc { height: 58px; }
-  #btn-kid-add { padding: 0 18px; font-weight: 700; }
-  body.app-vector[data-mode=simple] #status { padding: 4px 24px 8px; background: none; border: 0; font-size: 14px; }
+  body[data-mode=simple] #panel { width: 236px; align-self: flex-start; max-height: 100%; border: 0; border-radius: var(--R); display: flex; flex-direction: column; }
+  body[data-mode=simple] #panel section { padding: 14px 16px; }
+  body[data-mode=simple] #panel section:has(#palette) { order: 9; border: 0; }
+  body[data-mode=simple] :is(#palette, .active-colors) { display: none; }
+  body[data-mode=simple] #panel #hand-section { order: 1; }
+  body[data-mode=simple] #panel label.grow { flex-basis: 100%; }
+  body[data-mode=simple] #panel section:has(#btn-ref-load) { order: 2; }
+  body[data-mode=simple] #panel h3 { font-size: 17px; }
+  body[data-mode=simple] #panel .note { font-size: 14px; }
+  body[data-mode=simple] #panel button { min-height: 38px; font-size: 15px; }
+  body[data-mode=simple] #kid-colors { margin: 14px 20px 6px; border-radius: var(--R); }
+  body[data-mode=simple] #kid-colors .kc { height: 58px; }
+  #btn-kid-add, #btn-kid-mix { padding: 0 16px; font-weight: 700; }
+  body[data-mode=simple] #status { padding: 4px 24px 8px; background: none; border: 0; font-size: 14px; }
+}
+/* smaller laptops: the bar still fits */
+@media (min-width: 901px) and (max-width: 1400px) { body[data-mode=simple] :is(#zoom-label, .tb-keep .sep) { display: none; } }
+@media (min-width: 901px) and (max-width: 1150px) {
+  body[data-mode=simple] #topbar .brand { display: none; }
+  body[data-mode=simple] #topbar { gap: 6px; padding-left: 12px; padding-right: 12px; }
+  body[data-mode=simple] #topbar :is(button, .menu-btn) { padding: 0 9px; }
 }
 
 #stage { flex: 1; position: relative; overflow: hidden; background: #dce2ec; }
@@ -290,7 +308,7 @@ details summary { cursor: pointer; color: var(--muted); }
 
 /* ---- modes ---- */
 [hidden] { display: none !important; }
-body[data-mode=simple] .expert { display: none !important; }
+body[data-mode=simple] .expert:not(.lsn-show) { display: none !important; }
 .seg-btns { display: inline-flex; flex-wrap: wrap; max-width: 100%; border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; }
 .seg-btns button { flex: 1 0 auto; border: 0; border-radius: 0; padding: 4px 11px; background: transparent; color: var(--muted); }
 .seg-btns button.active, .seg-btns button.active:hover { background: var(--accent-fill); color: #fff; }
@@ -375,7 +393,7 @@ dialog h2 { margin: 0; font-size: 16px; }
 #btn-panel { display: none; }
 @media (max-width: 900px) {
   /* the menus come first; the switches can be scrolled to */
-  .tb-main .menu, .tb-main .menu-pop > button { order: -1; }
+  .tb-main .menu, .tb-main .menu-pop > button, #btn-mosaic-top { order: -1; }
   #btn-post-discord { order: -2; }
   .tb-keep .sep { display: none; }
   #topbar .brand, #zoom-label, #btn-zoomin, #btn-zoomout { display: none; }
@@ -387,10 +405,6 @@ dialog h2 { margin: 0; font-size: 16px; }
   }
   body.panel-open #panel { transform: none; box-shadow: var(--shadow); }
   #st-hint { display: none; }
-}
-@media (min-width: 901px) and (pointer: fine) {
-  body[data-mode=simple]:not(.app-vector) #tools { width: 98px; display: grid; grid-template-columns: 1fr 1fr; align-content: start; padding: 9px; }
-  body[data-mode=simple]:not(.app-vector) #tools button { width: 37px; height: 37px; }
 }
 @media (pointer: coarse) {
   #tools button { width: 44px; height: 44px; }
@@ -407,7 +421,7 @@ dialog hr { border: 0; border-top: 1px solid var(--border); margin: 10px 0; }
 .mix-box { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); }
 .mix-chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
 .mix-chip { width: 22px; height: 22px; border-radius: var(--r); border: 1px solid rgba(20, 34, 74, .25); cursor: pointer; }
-:is(.swatch, .kc).in-mix::after { content: ''; position: absolute; right: 3px; top: 3px; width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1.5px #000; }
+.swatch.in-mix::after { content: ''; position: absolute; right: 3px; top: 3px; width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1.5px #000; }
 
 /* ---- vision checks ---- */
 .contrast-mark { fill: rgba(255,45,120,.22); stroke: #ff2d78; stroke-width: 2; vector-effect: non-scaling-stroke; }

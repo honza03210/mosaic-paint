@@ -9,7 +9,7 @@ const evFor = (page) => (kind, x, y) => page.evaluate(([kind, x, y]) => {
 }, [kind, x, y]);
 
 test('tap, type, style, drag, edit and place text', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => { RZ.blank(300, 200); RZ.state.fill = '#ff0000'; RZ.state.stroke = '#000000'; });
   await page.click('#btn-fit');
@@ -59,7 +59,7 @@ test('tap, type, style, drag, edit and place text', async ({ page }) => {
 });
 
 test('curved text bends; Cancel on a new text leaves nothing', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => { RZ.blank(400, 300); RZ.state.fill = '#0000ff'; });
   await page.click('#btn-fit');

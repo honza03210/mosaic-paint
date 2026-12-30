@@ -63,7 +63,7 @@ test('the Done bar closes a free polygon without a keyboard', async ({ page }) =
 test('raster app on a phone: a finger paints, two fingers zoom without painting, Paste is in the toolbar', async ({ page }) => {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => { RZ.blank(100, 100); Object.assign(RZ.state, { fill: '#e76f51', size: 4 }); RZ.setTool('pencil'); });
   const at = (x, y) => page.evaluate(([x, y]) => RZ.screen(x + 0.5, y + 0.5), [x, y]);

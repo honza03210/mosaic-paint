@@ -3,13 +3,14 @@
 import '../shared/i18n-start.ts';
 import '../shared/a11y.ts';
 import * as R from '../lib/raster.ts';
-import { $$, toast } from '../shared/ui.ts';
+import { toast } from '../shared/ui.ts';
 import { canvasToPng } from '../shared/clipboard.ts';
 import { initShell } from '../shared/shell.ts';
-import { state, rt, loadPrefs } from './state.ts';
+import { state, rt, loadPrefs, on } from './state.ts';
 import { stage, doc, dctx, getImage, toDoc, fitView, flat, layers, knobAt, pieceCorners } from './canvas.ts';
 import { resetHistory, afterChange, updateTitle, startAutosave, loadAutosave, commit } from './history.ts';
-import { renderPalette, renderPaletteSelect } from './palette.ts';
+import { renderPalette, renderPaletteSelect, setFill } from './palette.ts';
+import { initKidColors } from '../shared/kid-colors.ts';
 import { selectionChanged, pasteImage } from './select.ts';
 import { setTool, setMode } from './tools.ts';
 import { loadCanvas, fileToCanvas, openImageFile } from './files.ts';
@@ -31,6 +32,7 @@ import { t } from '../shared/i18n.ts';
 
 loadPrefs();
 bindPanel();
+initKidColors({ state, on, setFill, none: t('No color – paints transparent') });
 bindInput();
 bindAiFeatures();
 bindLayers();
@@ -54,8 +56,7 @@ initHistoryUI({
 }, document.querySelector('#btn-history'));
 initShell(stage);
 renderPaletteSelect();
-document.body.dataset.mode = state.mode;
-for (const b of $$('#mode-switch button')) b.classList.toggle('active', b.dataset.mode === state.mode);
+setMode(state.mode);
 setTool(state.tool);
 // a new image starts white
 dctx.fillStyle = '#ffffff';

@@ -29,6 +29,11 @@ export interface Spotlight {
   stop(): void;
 }
 
+/** Shows something Simple mode hides: a lesson adds the tool and the settings it is about. */
+export function reveal(el: Element | null): void {
+  for (let e = el; e; e = e.parentElement) if (e.classList.contains('expert')) e.classList.add('lsn-show');
+}
+
 export function spotlight(c: Ctx): Spotlight {
   const d = c.d;
   const style = d.createElement('style');
@@ -67,9 +72,12 @@ export function spotlight(c: Ctx): Spotlight {
       const el = typeof step.at === 'string' ? d.querySelector(step.at) : step.at(c);
       if (el) {
         // inside the side panel on a narrow screen: open the panel first
+        reveal(el);
         const panel = el.closest('#panel');
         // (opened, not toggled: while it slides in it still looks closed)
         if (panel && c.w.innerWidth <= 900 && !d.body.classList.contains('panel-open')) d.body.classList.add('panel-open');
+        // … and out of the way for something beside or below it
+        if (!panel && !el.closest('dialog, #btn-panel') && c.w.innerWidth <= 900) d.body.classList.remove('panel-open');
         (el as HTMLElement).scrollIntoView?.({ block: 'nearest', inline: 'nearest' });
         const r = el.getBoundingClientRect();
         if (r.width || r.height) return { x: r.left - PAD, y: r.top - PAD, w: r.width + 2 * PAD, h: r.height + 2 * PAD };

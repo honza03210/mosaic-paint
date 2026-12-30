@@ -24,7 +24,7 @@ async function setup(page) {
     window.__ocrStub = { recognize: async () => 'HELLO from the stand-in' };
   });
   page.on('console', m => { if (/addon-dialog|error/i.test(m.text())) console.log('page:', m.text()); });
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   // (for a stuck test: every add-on question, as it comes)
   await page.evaluate(() => new MutationObserver(() => { const d = document.querySelector('#dlg-addon'); if (d?.open) console.log('addon-dialog: ' + d.textContent.slice(0, 60)); }).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['open'] }));

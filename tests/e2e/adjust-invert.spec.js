@@ -4,7 +4,7 @@ const h = require('./helpers');
 const { expect } = h;
 
 test('Adjust from the toolbar: warmth and vignette', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => RZ.blank(60, 40, '#808080'));
   await page.click('#btn-adjust-top');
@@ -22,7 +22,7 @@ test('Adjust from the toolbar: warmth and vignette', async ({ page }) => {
 });
 
 test('raster: Ctrl+I inverts the selection – a shape too', async ({ page }) => {
-  await page.goto('raster.html');
+  await h.raster(page);
   await page.waitForFunction(() => window.RZ && window.RZ.ready);
   await page.evaluate(() => { RZ.blank(60, 40); const x = RZ.doc.getContext('2d'); x.fillStyle = '#ff0000'; x.beginPath(); x.arc(30, 20, 10, 0, 7); x.fill(); RZ.commit(); });
   await page.click('#btn-fit');

@@ -27,3 +27,12 @@ test('in the side panel, the swatches have no × to remove a color in Simple mod
   await expect(page.locator('#palette .swatch').nth(1)).toBeVisible();
   await expect(page.locator('#palette .swatch .del').first()).toBeHidden();
 });
+
+test('mixing works with a finger: Mix, then the colors', async ({ page }) => {
+  await h.open(page, { mode: 'simple' });
+  const kc = page.locator('#kid-colors .kc');
+  await kc.nth(2).tap();
+  await page.locator('#btn-kid-mix').tap();
+  await kc.nth(3).tap();
+  await expect(page.locator('#kid-colors .kc.in-mix')).toHaveCount(2);
+});

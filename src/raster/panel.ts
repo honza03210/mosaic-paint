@@ -48,6 +48,7 @@ function bindCheck(id: string, key: string, after?: () => void): void {
   const i = $(id);
   i.checked = !!state[key];
   i.onchange = () => { state[key] = i.checked; savePrefs(); if (after) after(); };
+  on('mode', () => { i.checked = !!state[key]; });
 }
 function showImageSize(): void {
   $('#img-w').value = doc.width;
@@ -65,7 +66,7 @@ async function pasteButton(): Promise<void> {
 
 export function bindPanel(): void {
   for (const b of $$('#tools button')) b.onclick = () => setTool(b.dataset.tool);
-  for (const b of $$('#mode-switch button')) b.onclick = () => setMode(b.dataset.mode);
+  for (const b of $$('#mode-switch button')) b.onclick = () => { state.modeChosen = true; setMode(b.dataset.mode); };
   $('#btn-new').onclick = newImage;
   $('#btn-open').onclick = openFile;
   $('#btn-import').onclick = () => $('#import-input').click();
@@ -134,6 +135,7 @@ export function bindPanel(): void {
   const segs = (id: string, attr: string, key: 'selShape' | 'selOp', after = () => {}) => {
     const show = () => { for (const b of $$(`${id} button`)) { const on = b.dataset[attr] === state[key]; b.classList.toggle('active', on); b.setAttribute('aria-checked', String(on)); b.setAttribute('role', 'radio'); } after(); };
     for (const b of $$(`${id} button`)) b.onclick = () => { (state as any)[key] = b.dataset[attr]; if (key === 'selShape') savePrefs(); show(); };
+    on('mode', show);
     show();
   };
   segs('#sel-shape', 'shape', 'selShape', () => { $('#sel-wand-row').hidden = state.selShape !== 'wand'; });

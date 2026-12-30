@@ -2,10 +2,11 @@
    where the picture has detail) with grout, colored from the palette (or a palette suggested from the
    picture), and reducing a picture to the palette's colors. The tile layouts are the vector app's. */
 import * as R from '../lib/raster.ts';
-import { $, toast, working } from '../shared/ui.ts';
+import { $, $$, toast, working } from '../shared/ui.ts';
 import { run, isCancelled } from '../shared/work.ts';
 import { state, savePrefs } from './state.ts';
-import { doc, dctx } from './canvas.ts';
+import { doc, dctx, flat } from './canvas.ts';
+import { openImageFile } from './files.ts';
 import { commit } from './history.ts';
 import { place } from './select.ts';
 import { addPalette, suggestColors } from './palette.ts';
@@ -20,7 +21,7 @@ const total = (counts: Map<string, number>) => [...counts.values()].reduce((s, n
 
 /** Makes the mosaic in a worker (the result replaces the area when it is done). */
 export async function makeMosaic(): Promise<void> {
-  const m = state.mosaic, b = region();
+  const m = settings(), b = region();
   const img = dctx.getImageData(b.x, b.y, b.w, b.h);
   let palette: string[] | null = null;
   if (m.colors === 'palette') {
@@ -59,9 +60,40 @@ export function reduceToPalette(): void {
   toast(t('Every pixel now has a palette color: {n} {n|pixel|pixels} in {c} {c|color|colors}.', { n: total(counts), c: counts.size }));
 }
 
+/** Simple mode: how many tiles go across the shorter side (its three buttons), instead of sizes in pixels. */
+let across = 36;
+function settings(): typeof state.mosaic {
+  if (state.mode !== 'simple') return state.mosaic;
+  const b = state.sel || { w: doc.width, h: doc.height }, tile = Math.max(2, Math.round(Math.min(b.w, b.h) / across));
+  return { ...state.mosaic, tile, grout: tile < 4 ? 0 : Math.max(1, Math.round(tile / 9)), detail: 0 };
+}
+/** Nothing but one color (a new image)? */
+function isBlank(): boolean {
+  const px = new Uint32Array(flat().getContext('2d').getImageData(0, 0, doc.width, doc.height).data.buffer);
+  return px.every(p => p === px[0]);
+}
+function openDialog(): void {
+  for (const b of $$('#mo-sizes button')) b.classList.toggle('active', +b.dataset.across === across);
+  estimate();
+  $('#dlg-mosaic').showModal();
+}
+/** "Make a mosaic" in the top bar: with an empty picture, first a photo to make it from. */
+function start(): void {
+  if (state.floating || !isBlank()) { openDialog(); return; }
+  const i = document.createElement('input');
+  i.type = 'file';
+  i.id = 'mosaic-photo';
+  i.accept = 'image/*';
+  i.hidden = true;
+  $('#mosaic-photo')?.remove();
+  document.body.append(i);
+  i.onchange = async () => { if (i.files[0] && await openImageFile(i.files[0])) openDialog(); i.remove(); };
+  i.click();
+}
+
 // ---- dialog ------------------------------------------------------------------------------------------
 function estimate(): void {
-  const m = state.mosaic, b = state.sel || { w: doc.width, h: doc.height }, ts = Math.max(2, m.tile);
+  const m = settings(), b = state.sel || { w: doc.width, h: doc.height }, ts = Math.max(2, m.tile);
   // area of one tile in ts² (a hexagon ts wide covers ts² × √3/2; a brick ts wide is half as high)
   const per = { hex: Math.sqrt(3) / 2, brick: 0.5 }[m.shape] || 1;
   const base = (b.w * b.h) / (ts * ts * per);
@@ -92,7 +124,9 @@ export function bindMosaic(): void {
     r.checked = r.value === m.colors;
     r.onchange = () => { if (r.checked) { m.colors = r.value; savePrefs(); } };
   }
-  $('#btn-mosaic').onclick = () => { estimate(); $('#dlg-mosaic').showModal(); };
+  $('#btn-mosaic').onclick = openDialog;
+  $('#btn-mosaic-top').onclick = start;
+  for (const b of $$('#mo-sizes button')) b.onclick = () => { across = +b.dataset.across; for (const x of $$('#mo-sizes button')) x.classList.toggle('active', x === b); estimate(); };
   $('#mo-go').onclick = () => { $('#dlg-mosaic').close(); makeMosaic(); };
   $('#btn-reduce').onclick = reduceToPalette;
 }

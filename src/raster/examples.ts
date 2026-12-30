@@ -6,6 +6,7 @@ import { initGuide } from '../shared/guide.ts';
 import { t } from '../shared/i18n.ts';
 import { confirmDiscard, openCanvas } from './files.ts';
 import { addPalette } from './palette.ts';
+import { state } from './state.ts';
 
 function toCanvas(img: R.Img): HTMLCanvasElement {
   const c = document.createElement('canvas');
@@ -36,7 +37,12 @@ export function bindExamples(): void {
       open: () => open(sunset(), t('sunset') + '.png', t('Sunset'), [...Ex.SUNSET_COLORS, '#e9e4dc']),
     },
   ]);
-  initGuide(document.querySelector('#btn-guide'), [
+  initGuide(document.querySelector('#btn-guide'), () => state.mode === 'simple' ? [
+    // Simple mode: only what is there
+    { title: t('Welcome to Mosaic Paint Raster'), text: t('Paint a picture, or turn a photo into a mosaic.') },
+    { title: t('Paint'), text: t('Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.'), target: '#tools' },
+    { title: t('Make a mosaic'), text: t('This button turns your picture into tiles. With an empty page, it asks for a photo first.'), target: '#btn-mosaic-top' },
+  ] : [
     { title: t('Welcome to Mosaic Paint Raster'), text: t('Paint with pixels: pixel art, or a photo turned into a mosaic. Each pixel can become a tile.') },
     { title: t('Paint'), text: t('The tools are on the left: pencil, brush, bucket, lines, shapes and selection.'), target: '#tools' },
     { title: t('Colors'), text: t('Pick a color in the palette. Palettes are shared with the vector app.'), target: '#palette' },

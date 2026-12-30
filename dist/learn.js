@@ -1283,15 +1283,15 @@
     "Draw a line from each bottom dot up to the dot above it.": "Nakresli čáru od každé spodní tečky nahoru k tečce nad ní.",
     "Beehive": "Úl",
     "Bees build cells with 6 sides. Draw 3 honeycomb cells.": "Včely stavějí buňky se 6 stranami. Nakresli 3 plástve.",
-    "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Mnohoúhelník kreslí tvary s tolika stranami, kolik zvolíš – vyplněné, obtažené nebo obojí.",
-    "Tap the Polygon tool.": "Klepni na nástroj Mnohoúhelník.",
+    "The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.": "Nástroj Tvary kreslí útvary s tolika stranami, kolik zvolíš – vyplněné, obtažené nebo obojí.",
+    "Tap Shapes.": "Klepni na Tvary.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Klepni na 6 – buňka plástve má 6 stran.",
     "Turn on Fill – the cells will be full of color.": "Zapni Vyplnit barvou malování – buňky budou plné barvy.",
     "Drag from the middle of each cell outwards.": "Táhni od středu každé buňky ven.",
     "Bubbles": "Bubliny",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Vyfoukni 3 kulaté mýdlové bubliny – jen obrys, je skrz ně vidět.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa kreslí kruhy a ovály. Ze středu začíná uprostřed; výplň a obrys určují, jak vypadá.",
-    "Tap the Ellipse tool.": "Klepni na nástroj Elipsa.",
+    "The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Nástroj Kruhy kreslí kruhy a ovály. Ze středu začíná uprostřed; výplň a obrys určují, jak vypadá.",
+    "Tap Circles.": "Klepni na Kruhy.",
     "Choose From center.": "Vyber Ze středu.",
     "Turn Fill off – a bubble is see-through.": "Vypni Vyplnit barvou malování – bublina je průhledná.",
     "Turn Outline on.": "Zapni Obrys.",
@@ -1403,7 +1403,24 @@
     "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady.",
     "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhled Kachlíky: v jednoduchém režimu a v lekcích jsou nástroje, úkoly i barvy barevné glazované kachlíky; režim Expert je jeho klidnější verze – bílé panely a jedna modrá.",
     "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorové aplikace: větší nástroje, barvy v řadě pod kresbou na každé obrazovce a vedle ní jen nastavení vybraného nástroje.",
-    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou."
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou.",
+    "Pencil": "Tužka",
+    "Eraser": "Guma",
+    "Bucket": "Kbelík",
+    "Picker": "Kapátko",
+    "Move": "Posun",
+    "Mix": "Míchat",
+    "Mix colors: tap the colors you want, and every tile gets one of them at random": "Míchání barev: klepni na barvy, které chceš, a každá dlaždice dostane náhodně jednu z nich",
+    "Tap the colors to mix. Tap Mix again to stop.": "Klepni na barvy, které chceš míchat. Dalším klepnutím na Míchat skončíš.",
+    "Mixing off – painting with one color.": "Míchání vypnuto – maluješ jednou barvou.",
+    "No color – paints transparent": "Žádná barva – maluje průhledně",
+    "Turn the picture into tiles – with an empty page, first choose a photo": "Promění obrázek v dlaždice – na prázdné stránce si nejdřív vybereš fotku",
+    "Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export": "Jednoduchý: základní nástroje a barvy. Expert: všechny nástroje, vrstvy, úpravy fotek a export",
+    "Paint a picture, or turn a photo into a mosaic.": "Namaluj obrázek, nebo proměň fotku v mozaiku.",
+    "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Vlevo si vyber nástroj a pod obrázkem barvu. Chybička? Šipka nahoře ji vrátí zpět.",
+    "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Tohle tlačítko promění obrázek v dlaždice. Na prázdné stránce si nejdřív řekne o fotku.",
+    "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Jednoduchý režim rastrové aplikace je teď opravdu jednoduchý: osm nástrojů s popiskem, barvy pod obrázkem a nahoře Vytvořit mozaiku (na prázdné stránce si řekne o fotku). Všechno ostatní je v režimu Expert – a v lekcích, které ukážou nástroj, který učí.",
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Míchání barev v jednoduchém režimu funguje i prstem: klepněte na Míchat v řadě barev a pak na barvy, které chcete."
   };
 
   // src/shared/i18n-de.ts
@@ -2690,15 +2707,15 @@
     "Draw a line from each bottom dot up to the dot above it.": "Zeichne eine Linie von jedem unteren Punkt hinauf zum Punkt darüber.",
     "Beehive": "Bienenstock",
     "Bees build cells with 6 sides. Draw 3 honeycomb cells.": "Bienen bauen Zellen mit 6 Seiten. Zeichne 3 Wabenzellen.",
-    "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Das Vieleck zeichnet Formen mit so vielen Seiten, wie du wählst – gefüllt, umrandet oder beides.",
-    "Tap the Polygon tool.": "Tippe auf das Vieleck-Werkzeug.",
+    "The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.": "Das Werkzeug Formen zeichnet Figuren mit so vielen Seiten, wie du wählst – gefüllt, umrandet oder beides.",
+    "Tap Shapes.": "Tippe auf Formen.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Tippe auf 6 – eine Wabenzelle hat 6 Seiten.",
     "Turn on Fill – the cells will be full of color.": "Schalte Mit der Malfarbe füllen ein – die Zellen werden voller Farbe.",
     "Drag from the middle of each cell outwards.": "Zieh von der Mitte jeder Zelle nach außen.",
     "Bubbles": "Seifenblasen",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Puste 3 runde Seifenblasen – nur der Rand, man kann durch sie hindurchsehen.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Die Ellipse zeichnet Kreise und Ovale. Vom Mittelpunkt beginnt in der Mitte; Füllung und Kontur bestimmen, wie sie aussieht.",
-    "Tap the Ellipse tool.": "Tippe auf das Ellipsen-Werkzeug.",
+    "The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Das Werkzeug Kreise zeichnet Kreise und Ovale. Vom Mittelpunkt beginnt in der Mitte; Füllung und Kontur bestimmen, wie alles aussieht.",
+    "Tap Circles.": "Tippe auf Kreise.",
     "Choose From center.": "Wähl Vom Mittelpunkt.",
     "Turn Fill off – a bubble is see-through.": "Schalte Mit der Malfarbe füllen aus – eine Seifenblase ist durchsichtig.",
     "Turn Outline on.": "Schalte die Kontur ein.",
@@ -2810,7 +2827,24 @@
     "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt.",
     "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Neues Aussehen „Kachlíky“ (glasierte Kacheln): Im einfachen Modus und in den Lektionen sind Werkzeuge, Aufgaben und Farben bunte Keramikkacheln; der Expertenmodus ist die ruhige Fassung – weiße Flächen und ein Blau.",
     "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Einfacher Modus der Vektor-App: größere Werkzeuge, die Farben auf jedem Bildschirm in einer Reihe unter der Zeichnung und daneben nur die Einstellungen des gewählten Werkzeugs.",
-    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Eine neue Startpalette mit 13 Glasurfarben. Die alte wird ersetzt, falls Sie sie nie geändert haben; Ihre Zeichnungen und eigenen Paletten bleiben, wie sie sind."
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Eine neue Startpalette mit 13 Glasurfarben. Die alte wird ersetzt, falls Sie sie nie geändert haben; Ihre Zeichnungen und eigenen Paletten bleiben, wie sie sind.",
+    "Pencil": "Stift",
+    "Eraser": "Radierer",
+    "Bucket": "Farbeimer",
+    "Picker": "Pipette",
+    "Move": "Bewegen",
+    "Mix": "Mischen",
+    "Mix colors: tap the colors you want, and every tile gets one of them at random": "Farben mischen: Tippe die gewünschten Farben an, und jede Fliese bekommt zufällig eine davon",
+    "Tap the colors to mix. Tap Mix again to stop.": "Tippe die Farben zum Mischen an. Noch einmal auf Mischen tippen beendet es.",
+    "Mixing off – painting with one color.": "Mischen aus – du malst mit einer Farbe.",
+    "No color – paints transparent": "Keine Farbe – malt durchsichtig",
+    "Turn the picture into tiles – with an empty page, first choose a photo": "Macht aus dem Bild Fliesen – bei leerer Seite wählst du zuerst ein Foto",
+    "Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export": "Einfach: die Grundwerkzeuge und die Farben. Experte: alle Werkzeuge, Ebenen, Fotobearbeitung und Export",
+    "Paint a picture, or turn a photo into a mosaic.": "Male ein Bild oder verwandle ein Foto in ein Mosaik.",
+    "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Wähle links ein Werkzeug und unter dem Bild eine Farbe. Vertan? Der Pfeil oben macht es rückgängig.",
+    "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Dieser Knopf macht aus deinem Bild Fliesen. Bei leerer Seite fragt er zuerst nach einem Foto.",
+    "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Der einfache Modus der Raster-App ist jetzt wirklich einfach: acht beschriftete Werkzeuge, die Farben unter dem Bild und oben „Mosaik erstellen“ (bei leerer Seite fragt es nach einem Foto). Alles andere ist im Expertenmodus – und in den Lektionen, die das Werkzeug zeigen, um das es geht.",
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Farben mischen geht im einfachen Modus jetzt mit dem Finger: In der Farbreihe auf Mischen tippen, dann auf die gewünschten Farben."
   };
 
   // src/shared/i18n-sk.ts
@@ -4097,15 +4131,15 @@
     "Draw a line from each bottom dot up to the dot above it.": "Nakresli čiaru od každej spodnej bodky hore k bodke nad ňou.",
     "Beehive": "Úľ",
     "Bees build cells with 6 sides. Draw 3 honeycomb cells.": "Včely stavajú bunky so 6 stranami. Nakresli 3 plásty.",
-    "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Mnohouholník kreslí tvary s toľkými stranami, koľko zvolíš – vyplnené, obtiahnuté alebo oboje.",
-    "Tap the Polygon tool.": "Ťukni na nástroj Mnohouholník.",
+    "The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.": "Nástroj Tvary kreslí útvary s toľkými stranami, koľko zvolíš – vyplnené, obtiahnuté alebo oboje.",
+    "Tap Shapes.": "Ťukni na Tvary.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Ťukni na 6 – bunka plástu má 6 strán.",
     "Turn on Fill – the cells will be full of color.": "Zapni Vyplniť farbou maľovania – bunky budú plné farby.",
     "Drag from the middle of each cell outwards.": "Ťahaj od stredu každej bunky von.",
     "Bubbles": "Bubliny",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Vyfúkni 3 okrúhle mydlové bubliny – len obrys, je cez ne vidieť.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa kreslí kruhy a ovály. Zo stredu začína v strede; výplň a obrys určujú, ako vyzerá.",
-    "Tap the Ellipse tool.": "Ťukni na nástroj Elipsa.",
+    "The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Nástroj Kruhy kreslí kruhy a ovály. Zo stredu začína v strede; výplň a obrys určujú, ako vyzerá.",
+    "Tap Circles.": "Ťukni na Kruhy.",
     "Choose From center.": "Vyber Zo stredu.",
     "Turn Fill off – a bubble is see-through.": "Vypni Vyplniť farbou maľovania – bublina je priehľadná.",
     "Turn Outline on.": "Zapni Obrys.",
@@ -4217,7 +4251,24 @@
     "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady.",
     "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhľad Kachlíky: v jednoduchom režime a v lekciách sú nástroje, úlohy aj farby farebné glazované kachličky; režim Expert je jeho pokojnejšia verzia – biele panely a jedna modrá.",
     "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorovej aplikácie: väčšie nástroje, farby v rade pod kresbou na každej obrazovke a vedľa nej len nastavenia vybraného nástroja.",
-    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová východisková paleta 13 farieb glazúr. Ak ste tú starú nikdy nemenili, nahradí sa; vaše kresby a vlastné palety zostávajú, ako sú."
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová východisková paleta 13 farieb glazúr. Ak ste tú starú nikdy nemenili, nahradí sa; vaše kresby a vlastné palety zostávajú, ako sú.",
+    "Pencil": "Ceruzka",
+    "Eraser": "Guma",
+    "Bucket": "Vedro",
+    "Picker": "Kvapkadlo",
+    "Move": "Posun",
+    "Mix": "Miešať",
+    "Mix colors: tap the colors you want, and every tile gets one of them at random": "Miešanie farieb: ťukni na farby, ktoré chceš, a každá dlaždica dostane náhodne jednu z nich",
+    "Tap the colors to mix. Tap Mix again to stop.": "Ťukni na farby, ktoré chceš miešať. Ďalším ťuknutím na Miešať skončíš.",
+    "Mixing off – painting with one color.": "Miešanie vypnuté – maľuješ jednou farbou.",
+    "No color – paints transparent": "Žiadna farba – maľuje priehľadne",
+    "Turn the picture into tiles – with an empty page, first choose a photo": "Premení obrázok na dlaždice – na prázdnej stránke si najprv vyberieš fotku",
+    "Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export": "Jednoduchý: základné nástroje a farby. Expert: všetky nástroje, vrstvy, úpravy fotiek a export",
+    "Paint a picture, or turn a photo into a mosaic.": "Namaľuj obrázok alebo premeň fotku na mozaiku.",
+    "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Vľavo si vyber nástroj a pod obrázkom farbu. Chybička? Šípka hore ju vráti späť.",
+    "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Toto tlačidlo premení obrázok na dlaždice. Na prázdnej stránke si najprv vypýta fotku.",
+    "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Jednoduchý režim rastrovej aplikácie je teraz naozaj jednoduchý: osem nástrojov s popisom, farby pod obrázkom a hore Vytvoriť mozaiku (na prázdnej stránke si vypýta fotku). Všetko ostatné je v režime Expert – a v lekciách, ktoré ukážu nástroj, ktorý učia.",
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Miešanie farieb v jednoduchom režime funguje aj prstom: ťuknite na Miešať v rade farieb a potom na farby, ktoré chcete."
   };
 
   // src/shared/i18n-pl.ts
@@ -5504,15 +5555,15 @@
     "Draw a line from each bottom dot up to the dot above it.": "Narysuj linię od każdej dolnej kropki w górę do kropki nad nią.",
     "Beehive": "Ul",
     "Bees build cells with 6 sides. Draw 3 honeycomb cells.": "Pszczoły budują komórki o 6 bokach. Narysuj 3 komórki plastra.",
-    "The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both.": "Wielokąt rysuje kształty o tylu bokach, ile wybierzesz – wypełnione, obrysowane albo jedno i drugie.",
-    "Tap the Polygon tool.": "Stuknij narzędzie Wielokąt.",
+    "The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both.": "Narzędzie Kształty rysuje figury o tylu bokach, ile wybierzesz – wypełnione, obrysowane albo jedno i drugie.",
+    "Tap Shapes.": "Stuknij Kształty.",
     "Tap 6 – a honeycomb cell has 6 sides.": "Stuknij 6 – komórka plastra ma 6 boków.",
     "Turn on Fill – the cells will be full of color.": "Włącz Wypełnij kolorem malowania – komórki będą pełne koloru.",
     "Drag from the middle of each cell outwards.": "Przeciągnij od środka każdej komórki na zewnątrz.",
     "Bubbles": "Bańki",
     "Blow 3 round soap bubbles – just the outline, you can see through them.": "Wydmuchaj 3 okrągłe bańki mydlane – tylko obrys, widać przez nie.",
-    "The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Elipsa rysuje koła i owale. Od środka zaczyna w środku; Wypełnienie i Obrys decydują, jak wygląda.",
-    "Tap the Ellipse tool.": "Stuknij narzędzie Elipsa.",
+    "The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.": "Narzędzie Koła rysuje koła i owale. Od środka zaczyna w środku; Wypełnienie i Obrys decydują, jak wygląda.",
+    "Tap Circles.": "Stuknij Koła.",
     "Choose From center.": "Wybierz Od środka.",
     "Turn Fill off – a bubble is see-through.": "Wyłącz Wypełnij kolorem malowania – bańka jest przezroczysta.",
     "Turn Outline on.": "Włącz Obrys.",
@@ -5527,7 +5578,7 @@
     "Move the cat": "Przenieś kota",
     "The cat wants to sleep on the red cushion. Carry it there!": "Kot chce spać na czerwonej poduszce. Przenieś go tam!",
     "Select a part of the picture with a box, drag it somewhere else, then Place it.": "Zaznacz część obrazka prostokątem, przeciągnij ją gdzie indziej, a potem Umieść.",
-    "Tap the Select tool.": "Stuknij narzędzie Zaznaczenie.",
+    "Tap the Select tool.": "Stuknij narzędzie Zaznaczanie.",
     "Drag a box around the whole cat.": "Przeciągnij prostokąt wokół całego kota.",
     "Now drag the cat onto the cushion.": "Teraz przeciągnij kota na poduszkę.",
     "Tap Place – the cat lies down.": "Stuknij Umieść – kot się kładzie.",
@@ -5624,7 +5675,24 @@
     "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia.",
     "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nowy wygląd „Kachlíky” (glazurowane kafelki): w trybie prostym i w lekcjach narzędzia, zadania i kolory to barwne kafelki; tryb Ekspert to jego spokojna wersja – białe panele i jeden niebieski.",
     "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Tryb prosty aplikacji wektorowej: większe narzędzia, kolory w rzędzie pod rysunkiem na każdym ekranie, a obok tylko ustawienia wybranego narzędzia.",
-    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian."
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian.",
+    "Pencil": "Ołówek",
+    "Eraser": "Gumka",
+    "Bucket": "Wiadro",
+    "Picker": "Pipeta",
+    "Move": "Przesuń",
+    "Mix": "Mieszaj",
+    "Mix colors: tap the colors you want, and every tile gets one of them at random": "Mieszanie kolorów: stuknij wybrane kolory, a każda płytka dostanie losowo jeden z nich",
+    "Tap the colors to mix. Tap Mix again to stop.": "Stuknij kolory, które chcesz mieszać. Stuknij Mieszaj jeszcze raz, aby skończyć.",
+    "Mixing off – painting with one color.": "Mieszanie wyłączone – malujesz jednym kolorem.",
+    "No color – paints transparent": "Brak koloru – maluje przezroczyście",
+    "Turn the picture into tiles – with an empty page, first choose a photo": "Zamienia obraz w płytki – przy pustej stronie najpierw wybierasz zdjęcie",
+    "Simple: the basic tools and the colors. Expert: every tool, layers, photo editing and export": "Prosty: podstawowe narzędzia i kolory. Ekspert: wszystkie narzędzia, warstwy, edycja zdjęć i eksport",
+    "Paint a picture, or turn a photo into a mosaic.": "Namaluj obraz albo zamień zdjęcie w mozaikę.",
+    "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Wybierz narzędzie po lewej i kolor pod obrazem. Pomyłka? Strzałka u góry ją cofa.",
+    "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Ten przycisk zamienia obraz w płytki. Przy pustej stronie najpierw prosi o zdjęcie.",
+    "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Tryb prosty aplikacji rastrowej jest teraz naprawdę prosty: osiem podpisanych narzędzi, kolory pod obrazem i tworzenie mozaiki u góry (przy pustej stronie prosi o zdjęcie). Cała reszta jest w trybie Ekspert – i w lekcjach, które pokazują omawiane narzędzie.",
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Mieszanie kolorów w trybie prostym działa palcem: stuknij Mieszaj w rzędzie kolorów, a potem wybrane kolory."
   };
 
   // src/shared/i18n.ts
@@ -5778,7 +5846,7 @@
     x.fill();
     x.stroke();
   }
-  var swatch = (hex) => (c) => [...c.d.querySelectorAll("#palette .swatch")].find((s) => (s.getAttribute("aria-label") || "").includes(hex)) || null;
+  var swatch = (hex) => (c) => [...c.d.querySelectorAll(`#kid-colors .kc[data-color="${hex}"]`)].find((b) => b.getClientRects().length) || [...c.d.querySelectorAll("#palette .swatch")].find((s) => (s.getAttribute("aria-label") || "").includes(hex)) || null;
   function clicks(c, sel, key) {
     c.mem[key] = 0;
     c.d.addEventListener("click", (e) => {
@@ -6112,7 +6180,7 @@
       tool: "ngon",
       title: t("Beehive"),
       story: t("Bees build cells with 6 sides. Draw 3 honeycomb cells."),
-      learned: t("The Polygon tool draws shapes with as many sides as you choose – filled, outlined or both."),
+      learned: t("The Shapes tool draws shapes with as many sides as you choose – filled, outlined or both."),
       setup: (c) => {
         picture(c, 500, 300, (x) => {
           x.fillStyle = "#fff3c4";
@@ -6124,7 +6192,7 @@
         setCheck(c, "#opt-ngon-fill", false);
       },
       steps: [
-        pickTool("ngon", t("Tap the Polygon tool.")),
+        pickTool("ngon", t("Tap Shapes.")),
         { say: t("Tap 6 – a honeycomb cell has 6 sides."), at: '#quick-sides [data-sides="6"]', done: (c) => S(c).sides === 6 },
         { say: t("Turn on Fill – the cells will be full of color."), at: labelOf("#opt-ngon-fill"), done: (c) => S(c).ngonFill },
         { say: t("Tap the yellow color."), at: swatch("#fac52b"), done: (c) => S(c).fill === "#fac52b" },
@@ -6137,7 +6205,7 @@
       tool: "ellipse",
       title: t("Bubbles"),
       story: t("Blow 3 round soap bubbles – just the outline, you can see through them."),
-      learned: t("The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks."),
+      learned: t("The Circles tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks."),
       setup: (c) => {
         picture(c, 500, 300, (x) => {
           x.fillStyle = "#6db1ef";
@@ -6150,7 +6218,7 @@
         setCheck(c, "#opt-ngon-outline", false);
       },
       steps: [
-        pickTool("ellipse", t("Tap the Ellipse tool.")),
+        pickTool("ellipse", t("Tap Circles.")),
         { say: t("Choose From center."), at: (c) => c.d.querySelector("input[name=elmode][value=center]")?.closest("label"), done: (c) => S(c).ellipseMode === "center" },
         { say: t("Turn Fill off – a bubble is see-through."), at: labelOf("#opt-ngon-fill"), done: (c) => !S(c).ngonFill },
         { say: t("Turn Outline on."), at: labelOf("#opt-ngon-outline"), done: (c) => S(c).ngonOutline },
@@ -6672,6 +6740,9 @@
 @keyframes lsn-wiggle { 0%, 100% { transform: translateX(0); } 20%, 60% { transform: translateX(-8px); } 40%, 80% { transform: translateX(8px); } }
 @media (prefers-reduced-motion: reduce) { #lsn-layer .lsn-ring, #lsn-layer .lsn-bubble.wiggle { animation: none; } }
 `;
+  function reveal(el) {
+    for (let e = el; e; e = e.parentElement) if (e.classList.contains("expert")) e.classList.add("lsn-show");
+  }
   function spotlight(c) {
     const d = c.d;
     const style = d.createElement("style");
@@ -6716,8 +6787,10 @@
       if (step.at) {
         const el = typeof step.at === "string" ? d.querySelector(step.at) : step.at(c);
         if (el) {
+          reveal(el);
           const panel = el.closest("#panel");
           if (panel && c.w.innerWidth <= 900 && !d.body.classList.contains("panel-open")) d.body.classList.add("panel-open");
+          if (!panel && !el.closest("dialog, #btn-panel") && c.w.innerWidth <= 900) d.body.classList.remove("panel-open");
           el.scrollIntoView?.({ block: "nearest", inline: "nearest" });
           const r = el.getBoundingClientRect();
           if (r.width || r.height) return { x: r.left - PAD, y: r.top - PAD, w: r.width + 2 * PAD, h: r.height + 2 * PAD };
@@ -6901,6 +6974,10 @@
     if (me !== run) return;
     const c = { w, d: frame.contentDocument, RZ: w.RZ, mem: {} };
     task.setup(c);
+    for (const s of task.steps) try {
+      reveal(typeof s.at === "string" ? c.d.querySelector(s.at) : s.at?.(c) || null);
+    } catch {
+    }
     await new Promise((r) => setTimeout(r, 150));
     light = spotlight(c);
     for (let i = 0; i < task.steps.length; i++) {

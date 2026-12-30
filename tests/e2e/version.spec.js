@@ -15,7 +15,7 @@ test('the version is shown; after an update it points at what is new until looke
   expect(await page.evaluate(() => localStorage.getItem('mz-version'))).toBe(version);
   // an older version was seen before
   await page.evaluate(() => localStorage.setItem('mz-version', '0.9.0'));
-  await page.goto('raster.html');
+  await require('./helpers').raster(page);
   await page.waitForFunction(() => window.RZ && RZ.ready);
   await expect(button).toHaveClass(/new/);
   await expect(page.locator('#st-msg')).toContainText(`Updated to version ${version}`);
