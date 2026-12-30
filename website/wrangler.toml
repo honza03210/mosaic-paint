@@ -1,0 +1,9 @@
+# The website (both editors and the lessons) on Cloudflare: only static files, no Worker code and no secrets.
+# The files come from ./public, made by prepare.mjs.
+name = "mosaic-paint"
+compatibility_date = "2025-06-01"
+
+[assets]
+directory = "./public"
+# keep the .html addresses as they are (no redirects to /raster), as on GitHub Pages: the service worker needs that
+html_handling = "none"
