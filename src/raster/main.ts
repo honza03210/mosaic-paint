@@ -8,7 +8,7 @@ import { canvasToPng } from '../shared/clipboard.ts';
 import { initShell } from '../shared/shell.ts';
 import { state, rt, loadPrefs, on } from './state.ts';
 import { stage, doc, dctx, getImage, toDoc, fitView, flat, layers, knobAt, pieceCorners } from './canvas.ts';
-import { resetHistory, afterChange, updateTitle, startAutosave, loadAutosave, commit } from './history.ts';
+import { resetHistory, afterChange, updateTitle, startAutosave, flushAutosave, loadAutosave, commit } from './history.ts';
 import { renderPalette, renderPaletteSelect, setFill } from './palette.ts';
 import { LESSON } from '../shared/lesson-mode.ts';
 import { initKidColors } from '../shared/kid-colors.ts';
@@ -55,7 +55,7 @@ initHistoryUI({
   restore: restoreVersion,
   saveNow: () => saveVersion(t('Saved by hand')),
 }, document.querySelector('#btn-history'));
-initShell(stage);
+initShell(stage, flushAutosave);
 renderPaletteSelect();
 if (LESSON) document.body.classList.add('lesson');
 setMode(state.mode);

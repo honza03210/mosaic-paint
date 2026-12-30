@@ -2906,6 +2906,10 @@ export const SK: Record<string, string> = {
     'Vyfarbi muchotrávku nástrojom Ceruzka, štvorček po štvorčeku. Bodky ostanú biele.',
   'Lay a fish from tiles: fill them one by one with the Bucket.':
     'Zlož rybu z dlaždíc: vyfarbuj ich jednu po druhej nástrojom Vedro.',
+  'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.':
+    'Opravené: prepínač Vektor | Raster je aj v jednoduchom režime vektorovej aplikácie, takže sa dá prejsť do rastrovej a späť.',
+  'Fixed: going to the other app right after drawing no longer loses the last stroke.':
+    'Opravené: keď hneď po kreslení prejdeš do druhej aplikácie, posledný ťah sa už nestratí.',
   'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.':
     'Novinka na stránke s lekciami: Namaľuj to rovnako – šesť obrázkov na napodobnenie, od vlajky po mozaikovú rybu. Nápoveda ukáže, kde sa váš líši najviac, a až tri hviezdičky povedia, ako blízko ste.',
   'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.':

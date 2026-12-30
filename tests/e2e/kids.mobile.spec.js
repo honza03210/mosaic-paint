@@ -36,3 +36,12 @@ test('mixing works with a finger: Mix, then the colors', async ({ page }) => {
   await kc.nth(3).tap();
   await expect(page.locator('#kid-colors .kc.in-mix')).toHaveCount(2);
 });
+
+test('the raster app can be reached: swipe the top bar, tap Raster', async ({ page }) => {
+  await h.open(page, { mode: 'simple' });
+  const link = page.locator('.app-switch [data-app=raster]');
+  await link.scrollIntoViewIfNeeded();
+  await expect(link).toBeInViewport({ ratio: 0.9 });
+  await link.tap();
+  await page.waitForFunction(() => window.RZ && RZ.ready);
+});

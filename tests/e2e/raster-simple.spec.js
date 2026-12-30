@@ -95,3 +95,27 @@ test('the color row follows the palette: the color chosen is marked, added ones 
   await page.locator('#dlg-palsetup .ps-ok').click();
   await expect(kc).toHaveCount(n + 1);
 });
+
+test('going to the vector app right after a stroke keeps the stroke', async ({ page }) => {
+  await page.goto('/raster.html');
+  await page.waitForFunction(() => window.RZ && RZ.ready);
+  await page.click('#tools [data-tool=brush]');
+  const b = await page.locator('#stage').boundingBox();
+  await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(b.x + b.width / 2 + 60, b.y + b.height / 2 + 20, { steps: 4 });
+  await page.mouse.up();
+  const painted = () => page.evaluate(() => {
+    const c = RZ.flat(), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data;
+    let n = 0;
+    for (let i = 0; i < d.length; i += 4) if (Math.min(d[i], d[i + 1], d[i + 2]) < 250) n++;
+    return n;
+  });
+  const n = await painted();
+  expect(n).toBeGreaterThan(50);
+  await page.click('.app-switch [data-app=vector]');
+  await page.waitForFunction(() => window.MZ && MZ.ready);
+  await page.click('.app-switch [data-app=raster]');
+  await page.waitForFunction(() => window.RZ && RZ.ready);
+  await expect.poll(painted).toBe(n);
+});

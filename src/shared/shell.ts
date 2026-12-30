@@ -2,12 +2,23 @@
 import { $, toast } from './ui.ts';
 import { t, lang, LANGS, setLang } from './i18n.ts';
 
-export function initShell(stage: HTMLElement): void {
+/** save: finishes saving the drawing; leaving the page (for the other app, or to change the language) waits
+    for it, 3 seconds at most, so the last stroke isn't lost. */
+export function initShell(stage: HTMLElement, save: () => Promise<void>): void {
+  const saved = (then: () => void) => { Promise.race([save(), new Promise((r) => setTimeout(r, 3000))]).then(then, then); };
+  for (const a of document.querySelectorAll<HTMLAnchorElement>('.app-switch a')) {
+    a.addEventListener('click', (e) => {
+      if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // (a new tab or window)
+      e.preventDefault();
+      saved(() => { location.href = a.href; });
+    });
+  }
+
   // ---- language ---------------------------------------------------------------------------------
   const ls = $('#lang-select');
   for (const [code, name] of LANGS) { const o = document.createElement('option'); o.value = code; o.textContent = name; ls.append(o); }
   ls.value = lang;
-  ls.onchange = () => setLang(ls.value);
+  ls.onchange = () => saved(() => setLang(ls.value));
 
   // ---- the File and Export menus -----------------------------------------------------------------
   const menus = [...document.querySelectorAll<HTMLElement>('.menu')];

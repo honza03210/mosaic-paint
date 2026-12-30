@@ -9,8 +9,8 @@ test('Simple shows only the basic tools (with words), the colors and the essenti
   expect(await visibleTools()).toEqual(['select', 'line', 'ngon', 'ellipse', 'pattern', 'bucket']);
   await expect(page.locator('[data-tool=line] .tl')).toHaveText('Line');
   // the top bar: the essentials only
-  for (const id of ['#btn-new', '#btn-save', '#btn-png', '#btn-undo', '#btn-redo', '#btn-fit', '#mode-switch']) await expect(page.locator(id)).toBeVisible();
-  for (const id of ['#btn-open', '#btn-examples', '#btn-3d', '#btn-report', '#btn-share', '#btn-history', '#btn-copy-img', '#view-filter', '.app-switch']) await expect(page.locator(id)).toBeHidden();
+  for (const id of ['#btn-new', '#btn-save', '#btn-png', '#btn-undo', '#btn-redo', '#btn-fit', '#mode-switch', '.app-switch']) await expect(page.locator(id)).toBeVisible();
+  for (const id of ['#btn-open', '#btn-examples', '#btn-3d', '#btn-report', '#btn-share', '#btn-history', '#btn-copy-img', '#view-filter']) await expect(page.locator(id)).toBeHidden();
   // the panel: the colors; no palette management, no outline color, no other sections
   await expect(page.locator('#kid-colors .kc').first()).toBeVisible();
   await expect(page.locator('#palette')).toBeHidden(); // (the row under the drawing instead)
@@ -137,4 +137,24 @@ test('nothing sticks out of the side panel in Simple mode', async ({ page }) => 
     await page.click(`[data-tool=${tool}]`);
     expect(await page.evaluate(() => { const p = document.querySelector('#panel'), r = p.getBoundingClientRect().right - 10; return [...p.querySelectorAll('input, button, select, p')].filter(e => e.getClientRects().length && e.getBoundingClientRect().right > r).map(e => e.id || e.textContent); }), tool).toEqual([]);
   }
+});
+
+test('Vector | Raster works both ways in Simple mode, and what was drawn just before is kept', async ({ page }) => {
+  await h.open(page, { mode: 'simple' });
+  await page.click('[data-tool=ngon]');
+  const b = await page.locator('#stage').boundingBox();
+  await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(b.x + b.width / 2 + 60, b.y + b.height / 2 + 20, { steps: 4 });
+  await page.mouse.up();
+  const drawn = await h.count(page, '#mz-shapes *');
+  expect(drawn).toBeGreaterThan(0);
+  await page.click('.app-switch [data-app=raster]');
+  await page.waitForFunction(() => window.RZ && RZ.ready);
+  await expect(page.locator('body')).toHaveAttribute('data-mode', 'simple');
+  await page.click('.app-switch [data-app=vector]');
+  await page.waitForFunction(() => window.MZ && MZ.ready);
+  await expect(page.locator('body')).toHaveAttribute('data-mode', 'simple');
+  await expect(page.locator('.app-switch [data-app=raster]')).toBeVisible();
+  await expect.poll(() => h.count(page, '#mz-shapes *')).toBe(drawn);
 });

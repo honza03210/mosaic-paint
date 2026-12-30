@@ -83,11 +83,18 @@ let autosaveTimer: any, lastVersionAt = Date.now(), restored = false, autosavePa
 /** Autosave starts once the saved drawing has been loaded (so it is never overwritten by an empty page). */
 export function startAutosave(): void { restored = true; }
 /** While viewing a shared mosaic nothing is autosaved. */
-export function pauseAutosave(on: boolean): void { autosavePaused = on; if (on) clearTimeout(autosaveTimer); }
+export function pauseAutosave(on: boolean): void { autosavePaused = on; if (on) { clearTimeout(autosaveTimer); autosaveTimer = null; } }
 export function scheduleAutosave(): void {
   if (!restored || autosavePaused) return;
   clearTimeout(autosaveTimer);
-  autosaveTimer = setTimeout(autosaveNow, 700);
+  autosaveTimer = setTimeout(saveSoon, 700);
+}
+let saving: Promise<void> = Promise.resolve();
+function saveSoon(): void { autosaveTimer = null; saving = saving.catch(() => { /* the next save goes on */ }).then(autosaveNow); }
+/** Saves now what is still waiting to be saved (before going to the other app). */
+export async function flushAutosave(): Promise<void> {
+  if (autosaveTimer) { clearTimeout(autosaveTimer); saveSoon(); }
+  await saving;
 }
 async function autosaveNow(): Promise<void> {
   const svgText = buildSVGString();

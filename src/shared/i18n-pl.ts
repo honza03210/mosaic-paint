@@ -2906,6 +2906,10 @@ export const PL: Record<string, string> = {
     'Pokoloruj muchomora narzędziem Ołówek, kratka po kratce. Kropki zostają białe.',
   'Lay a fish from tiles: fill them one by one with the Bucket.':
     'Ułóż rybę z płytek: wypełniaj je po kolei narzędziem Wiadro.',
+  'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.':
+    'Naprawiono: przełącznik Wektor | Raster jest też w trybie prostym aplikacji wektorowej, więc można przejść do rastrowej i z powrotem.',
+  'Fixed: going to the other app right after drawing no longer loses the last stroke.':
+    'Naprawiono: przejście do drugiej aplikacji zaraz po rysowaniu nie gubi już ostatniej kreski.',
   'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.':
     'Nowość na stronie z lekcjami: Odtwórz obrazek – sześć obrazków do skopiowania, od flagi po rybę z mozaiki. Podpowiedź pokazuje, gdzie twój różni się najbardziej, a do trzech gwiazdek mówi, jak blisko jesteś.',
   'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.':

@@ -2906,6 +2906,10 @@ export const DE: Record<string, string> = {
     'Male den Fliegenpilz mit dem Stift aus, Kästchen für Kästchen. Die Punkte bleiben weiß.',
   'Lay a fish from tiles: fill them one by one with the Bucket.':
     'Leg einen Fisch aus Fliesen: Fülle sie eine nach der anderen mit dem Farbeimer.',
+  'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.':
+    'Behoben: Den Umschalter Vektor | Raster gibt es jetzt auch im einfachen Modus der Vektor-App – so kommt man zur Raster-App und zurück.',
+  'Fixed: going to the other app right after drawing no longer loses the last stroke.':
+    'Behoben: Wer gleich nach dem Zeichnen in die andere App wechselt, verliert den letzten Strich nicht mehr.',
   'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.':
     'Neu auf der Lektionen-Seite: Mal es nach – sechs Bilder zum Nachmalen, von der Flagge bis zum Mosaikfisch. Ein Tipp zeigt, wo deins am meisten abweicht, und bis zu drei Sterne sagen, wie nah du dran bist.',
   'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.':

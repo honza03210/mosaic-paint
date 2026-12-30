@@ -2906,6 +2906,10 @@ export const CS: Record<string, string> = {
     'Vybarvi muchomůrku nástrojem Tužka, čtvereček po čtverečku. Tečky zůstanou bílé.',
   'Lay a fish from tiles: fill them one by one with the Bucket.':
     'Slož rybu z dlaždic: vybarvuj je jednu po druhé nástrojem Kbelík.',
+  'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.':
+    'Opraveno: přepínač Vektor | Rastr je i v jednoduchém režimu vektorové aplikace, takže se dá přejít do rastrové a zpátky.',
+  'Fixed: going to the other app right after drawing no longer loses the last stroke.':
+    'Opraveno: když hned po kreslení přejdeš do druhé aplikace, poslední tah se už neztratí.',
   'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.':
     'Novinka na stránce s lekcemi: Namaluj to stejně – šest obrázků k napodobení, od vlajky po mozaikovou rybu. Nápověda ukáže, kde se váš liší nejvíc, a až tři hvězdičky řeknou, jak blízko jste.',
   'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.':

@@ -103,11 +103,18 @@ let timer: any, started = false, paused = false;
 /** Autosave starts once the saved image has been loaded (so it is never overwritten by an empty one). */
 export function startAutosave(): void { started = true; }
 /** While viewing a shared image nothing is autosaved. */
-export function pauseAutosave(on: boolean): void { paused = on; if (on) clearTimeout(timer); }
+export function pauseAutosave(on: boolean): void { paused = on; if (on) { clearTimeout(timer); timer = null; } }
 export function scheduleAutosave(): void {
   if (!started || paused) return;
   clearTimeout(timer);
-  timer = setTimeout(autosaveNow, 800);
+  timer = setTimeout(saveSoon, 800);
+}
+let saving: Promise<void> = Promise.resolve();
+function saveSoon(): void { timer = null; saving = saving.catch(() => { /* the next save goes on */ }).then(autosaveNow); }
+/** Saves now what is still waiting to be saved (before going to the other app). */
+export async function flushAutosave(): Promise<void> {
+  if (timer) { clearTimeout(timer); saveSoon(); }
+  await saving;
 }
 async function autosaveNow(): Promise<void> {
   try {

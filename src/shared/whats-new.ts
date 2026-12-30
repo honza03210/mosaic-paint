@@ -11,6 +11,12 @@ export const VERSION = typeof __VERSION__ === 'string' ? __VERSION__ : 'dev';
 /** The releases, newest first: version, date, and what changed (English, translated when shown). */
 export const RELEASES: { version: string; date: string; items: string[] }[] = [
   {
+    version: '3.6.1', date: '2026-12-30', items: [
+      'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.',
+      'Fixed: going to the other app right after drawing no longer loses the last stroke.',
+    ],
+  },
+  {
     version: '3.6.0', date: '2026-12-30', items: [
       'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.',
       'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.',

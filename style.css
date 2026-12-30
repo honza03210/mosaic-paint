@@ -110,7 +110,6 @@ body:not([data-mode=simple]) .simple-only { display: none !important; }
 #tools #btn-hand { margin-top: 6px; position: relative; }
 #tools #btn-hand::before { content: ''; position: absolute; left: 4px; right: 4px; top: -6px; border-top: 1px solid var(--border); }
 #tools #btn-hand svg { fill: currentColor; }
-body.in-discord .app-switch.expert { display: inline-flex !important; }
 #tools .tl { display: none; }
 /* its few commands need no menus */
 body.app-vector[data-mode=simple] .menu, body.app-vector[data-mode=simple] .menu-pop { display: contents; }
