@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#27282c">
+<meta name="theme-color" content="#eef1f6">
 <meta name="description" content="Learn the raster editor's tools step by step – small tasks for children, one tool at a time.">
 <title>Mosaic Paint – Lessons</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -11,52 +11,56 @@
 <link rel="stylesheet" href="style.css">
 <style>
   html, body { height: 100%; }
-  body { margin: 0; display: flex; flex-direction: column; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  .learn-bar { display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: var(--panel); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
-  .learn-bar .brand { font-weight: 700; }
+  body { margin: 0; display: flex; flex-direction: column; background: var(--bg); color: var(--text); font: 500 16px/1.45 var(--font); }
+  .learn-bar { display: flex; align-items: center; gap: 10px; padding: 12px 20px; flex-wrap: wrap; }
+  .learn-bar .brand { font-weight: 800; font-size: 22px; letter-spacing: -.02em; }
   .learn-bar .grow { flex: 1; }
   .learn-bar a { color: var(--accent); }
   /* the course */
   #course-view { flex: 1; overflow: auto; padding: 18px 16px 40px; }
   .intro { max-width: 900px; margin: 0 auto 8px; }
-  .intro h1 { font-size: 26px; margin: 4px 0 6px; }
+  .intro h1 { font-size: 34px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: 4px 0 6px; }
   .intro p { margin: 0 0 10px; color: var(--muted); }
-  .progress-row { display: flex; align-items: center; gap: 10px; }
-  .progress-row progress { flex: 1; max-width: 320px; height: 12px; accent-color: #ffd23f; }
+  .progress-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  #progress-tiles { display: flex; flex-wrap: wrap; gap: 3px; padding: 4px; background: #fff; border-radius: 7px; }
+  #progress-tiles i { width: 14px; height: 14px; border-radius: 3px; background: var(--panel2); }
+  #progress-tiles i.on { background: var(--glaze); }
+  /* each unit has its glaze */
+  .u1 { --glaze: var(--red); } .u2 { --glaze: var(--teal); } .u3 { --glaze: var(--slate); } .u4 { --glaze: var(--cobalt); } .u5 { --glaze: var(--green); }
   #course { max-width: 900px; margin: 0 auto; }
-  .unit h2 { font-size: 18px; margin: 22px 0 10px; display: flex; align-items: center; gap: 8px; }
-  .unit-n { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent-fill); color: #fff; font-size: 15px; }
-  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
-  .card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; padding: 14px 12px; min-height: 64px; text-align: left;
-    font: 600 16px/1.25 inherit; border-radius: 14px; background: var(--panel); border: 2px solid var(--border); color: var(--text); cursor: pointer; }
-  .card:hover { border-color: var(--accent); }
-  .card.next { border-color: #ffd23f; box-shadow: 0 0 0 3px rgba(255,210,63,.25); }
-  .card.done { background: #24352c; }
-  .card-icon { width: 28px; height: 28px; }
+  .unit h2 { font-size: 21px; font-weight: 700; margin: 26px 0 10px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; padding: 6px; background: #fff; border-radius: var(--R); }
+  .card { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 14px; min-height: 112px; padding: 14px; text-align: left;
+    font-size: 17px; font-weight: 700; line-height: 1.15; border: 0; border-radius: var(--r); background: var(--glaze); color: #fff; }
+  .card:hover:not(:disabled) { background: var(--glaze); filter: brightness(1.12); }
+  .card.next { box-shadow: 0 0 0 3px #fff, 0 0 0 7px var(--text); z-index: 1; }
+  .card-icon { width: 34px; height: 34px; }
   .card-icon svg { width: 100%; height: 100%; fill: currentColor; }
   .card-icon .st { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
-  .card-star { font-size: 20px; }
+  .card-star { position: absolute; right: 12px; top: 10px; font-size: 24px; line-height: 1; color: #ffd95c; }
   /* a lesson */
   #lesson-view { display: none; flex: 1; flex-direction: column; min-height: 0; }
   body.in-lesson #course-view { display: none; }
   body.in-lesson #lesson-view { display: flex; }
-  .lesson-head { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--panel2); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
-  .lesson-head h1 { font-size: 17px; margin: 0; }
+  .lesson-head { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--panel); flex-wrap: wrap; }
+  .lesson-head h1 { font-size: 20px; font-weight: 800; margin: 0; }
   #lesson-story { margin: 0; color: var(--muted); flex: 1 1 260px; }
   #dots { display: flex; gap: 6px; }
-  #dots .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--border); }
-  #dots .dot.now { background: #ffd23f; }
-  #dots .dot.ok { background: #57c785; }
+  #dots .dot { width: 14px; height: 14px; border-radius: 3px; background: var(--border); }
+  #dots .dot.now { background: #fac52b; box-shadow: 0 0 0 2px var(--text); }
+  #dots .dot.ok { background: var(--green); }
   .lesson-head button { min-height: 38px; }
   #editor { flex: 1; width: 100%; border: 0; background: var(--bg); }
-  #finish { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(10,12,20,.6); z-index: 10; padding: 16px; }
+  #finish { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(20,34,74,.6); z-index: 10; padding: 16px; }
   #finish[hidden] { display: none; }
-  .finish-card { max-width: 420px; padding: 24px; border-radius: 18px; background: var(--panel); border: 1px solid var(--border); text-align: center; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
-  .finish-card .big { font-size: 54px; line-height: 1; animation: pop .5s ease; }
-  .finish-card h2 { margin: 10px 0 6px; font-size: 24px; }
+  .finish-card { max-width: 420px; padding: 24px; border-radius: var(--R); background: var(--panel); text-align: center; box-shadow: var(--shadow); }
+  .finish-card .big { width: 84px; fill: #fac52b; stroke: var(--text); stroke-width: 1; stroke-linejoin: round; animation: pop .5s ease; }
+  .finish-card h2 { margin: 10px 0 6px; font-size: 28px; font-weight: 800; }
+  .finish-card button { min-height: 44px; padding: 0 18px; font-size: 16px; }
   .finish-card p { margin: 0 0 18px; }
   .finish-card .row { justify-content: center; gap: 10px; display: flex; flex-wrap: wrap; }
   @keyframes pop { 0% { transform: scale(.3); } 70% { transform: scale(1.15); } 100% { transform: scale(1); } }
+  @media (max-width: 600px) { .learn-bar { padding: 10px 14px; } .learn-bar .brand { font-size: 18px; } #lang-select { max-width: 92px; } }
   @media (prefers-reduced-motion: reduce) { .finish-card .big { animation: none; } }
 </style>
 </head>
@@ -73,7 +77,7 @@
   <div class="intro">
     <h1>Learn the tools</h1>
     <p>Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.</p>
-    <div class="progress-row"><progress id="progress-bar" max="1" value="0"></progress><span id="progress"></span></div>
+    <div class="progress-row"><span id="progress-tiles" aria-hidden="true"></span><span id="progress"></span></div>
   </div>
   <div id="course"></div>
 </main>
@@ -84,7 +88,7 @@
     <h1 id="lesson-title"></h1>
     <div id="dots" aria-hidden="true"></div>
     <p id="lesson-story"></p>
-    <button id="btn-speak" title="Read the instruction aloud">🔊 Read aloud</button>
+    <button id="btn-speak" title="Read the instruction aloud">Read aloud</button>
     <button id="btn-again" title="Start this task again">↺ Start again</button>
   </div>
   <iframe id="editor" title="Mosaic Paint Raster"></iframe>
@@ -92,7 +96,7 @@
 
 <div id="finish" hidden role="dialog" aria-modal="true" aria-labelledby="finish-title">
   <div class="finish-card">
-    <div class="big" aria-hidden="true">⭐</div>
+    <svg class="big" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.500l2.500 5.600 6 .6-4.500 4.100 1.300 6L10 14.700l-5.300 3.100 1.300-6L1.500 7.700l6-.6z"/></svg>
     <h2 id="finish-title">Well done!</h2>
     <p id="finish-learned"></p>
     <div class="row">

@@ -52,7 +52,7 @@ const PLAY = {
   },
   async stars(page) {
     await toolBtn(page, 'brush');
-    await sw(page, '#e9c46a');
+    await sw(page, '#fac52b');
     await ed(page).locator('#opt-tip').selectOption('soft');
     await setRange(page, '#opt-size-range', 40);
     await at(page, 4);
@@ -60,7 +60,7 @@ const PLAY = {
   },
   async heart(page) {
     await toolBtn(page, 'pencil');
-    await sw(page, '#e76f51');
+    await sw(page, '#d23c26');
     await setRange(page, '#opt-size-range', 1);
     await at(page, 3);
     const rows = ['...........', '..oo...oo..', '.o##o.o##o.', 'o####o####o', 'o#########o', 'o#########o', '.o#######o.', '..o#####o..', '...o###o...', '....o#o....', '.....o.....'];
@@ -83,7 +83,7 @@ const PLAY = {
   },
   async comic(page) {
     await toolBtn(page, 'bucket');
-    await sw(page, '#f4a261');
+    await sw(page, '#ef6a1f');
     await at(page, 2);
     for (const [x, y] of [[100, 115], [245, 117], [400, 140]]) await tap(page, x, y);
     await setRange(page, '#opt-tolerance', 70);
@@ -92,7 +92,7 @@ const PLAY = {
   },
   async fence(page) {
     await toolBtn(page, 'line');
-    await sw(page, '#264653');
+    await sw(page, '#14224a');
     await setRange(page, '#opt-size-range', 10);
     await at(page, 3);
     for (const p of [130, 250, 370]) await stroke(page, line([p, 250], [p, 120], 6));
@@ -101,7 +101,7 @@ const PLAY = {
     await toolBtn(page, 'ngon');
     await ed(page).locator('#quick-sides [data-sides="6"]').click();
     await ed(page).locator('#opt-ngon-fill').check();
-    await sw(page, '#e9c46a');
+    await sw(page, '#fac52b');
     await at(page, 4);
     for (const [x, y] of [[120, 150], [250, 150], [380, 150]]) await stroke(page, line([x, y], [x + 55, y], 5));
   },
@@ -115,7 +115,7 @@ const PLAY = {
   },
   async snake(page) {
     await toolBtn(page, 'curve');
-    await sw(page, '#2a9d8f');
+    await sw(page, '#2fa36b');
     await setRange(page, '#opt-size-range', 12);
     await at(page, 3);
     const dots = [[70, 200], [150, 120], [250, 190], [350, 110], [430, 170]];
@@ -158,7 +158,7 @@ const PLAY = {
     await tap(page, 30, 30);
     await ed(page).locator('#btn-sel-del').click();
     await toolBtn(page, 'bucket');
-    await sw(page, '#f4a261');
+    await sw(page, '#ef6a1f');
     await at(page, 6);
     await tap(page, 30, 30);
   },

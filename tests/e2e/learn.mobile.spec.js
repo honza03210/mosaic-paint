@@ -16,7 +16,7 @@ test('Night sky with fingers: the panel opens for the color and size, and closes
   await at(page, 1);
   // the color is in the side panel: it slid in by itself
   await expect.poll(() => frame(page).evaluate(() => document.body.classList.contains('panel-open'))).toBe(true);
-  await ed(page).locator('#palette .swatch[aria-label*="#e9c46a"]').tap();
+  await ed(page).locator('#palette .swatch[aria-label*="#fac52b"]').tap();
   await at(page, 2);
   await ed(page).locator('#opt-tip').selectOption('soft');
   await at(page, 3);

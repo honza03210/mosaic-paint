@@ -3,7 +3,7 @@ import * as Colors from '../lib/colors.ts';
 import { state, isFill, emit, lsGet, lsSet } from './env.ts';
 import { allShapes, fillOf, paintFill, setPaint } from './doc.ts';
 import { commit } from './history.ts';
-import { createPaletteUI } from '../shared/palette-ui.ts';
+import { createPaletteUI, renewDefault } from '../shared/palette-ui.ts';
 import { t } from '../shared/i18n.ts';
 
 // ---- remembered settings ------------------------------------------------------------------------
@@ -26,6 +26,7 @@ export function loadPrefs(): void {
     else if (['pattern', 'sym', 'grout'].includes(k)) Object.assign(state[k], o[k]);
     else state[k] = o[k];
   }
+  renewDefault(state.palettes);
   if (!state.palettes[state.paletteName]) state.paletteName = Object.keys(state.palettes)[0] || t('My palette');
 }
 

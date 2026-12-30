@@ -44,8 +44,10 @@ function render() {
   save();
 }
 function markSwatches() {
-  const sw = document.querySelectorAll<any>('#palette .swatch');
-  [null, ...state.palette].forEach((c, i) => sw[i] && sw[i].classList.toggle('in-mix', !!c && active() && mix.colors.includes(c)));
+  for (const sel of ['#palette .swatch', '#kid-colors .kc']) {
+    const sw = document.querySelectorAll(sel);
+    [null, ...state.palette].forEach((c, i) => sw[i]?.classList.toggle('in-mix', !!c && active() && mix.colors.includes(c)));
+  }
 }
 function toggle(c) {
   const i = mix.colors.indexOf(c);

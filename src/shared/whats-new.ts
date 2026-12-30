@@ -11,6 +11,13 @@ export const VERSION = typeof __VERSION__ === 'string' ? __VERSION__ : 'dev';
 /** The releases, newest first: version, date, and what changed (English, translated when shown). */
 export const RELEASES: { version: string; date: string; items: string[] }[] = [
   {
+    version: '3.4.0', date: '2026-12-30', items: [
+      'A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.',
+      'Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.',
+      'A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.',
+    ],
+  },
+  {
     version: '3.3.1', date: '2026-12-30', items: [
       'Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.',
     ],

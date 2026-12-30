@@ -54,9 +54,9 @@ test('report: colors with their pieces, pixels and real area; replacing a color'
   await expect(rows.nth(1).locator('td')).toHaveText(['1', ' #e76f51', '2', '1,152', '48.0 %', '2.88 dm²', /transparent/]);
   await expect(rows.nth(2)).toContainText('#ffffff');
   await expect(rows.nth(3)).toContainText('#264653');
-  await rows.nth(1).locator('select').selectOption('#2a9d8f');
+  await rows.nth(1).locator('select').selectOption('#2fa36b');
   await expect(page.locator('#st-msg')).toContainText('Recolored 1,152 pixels');
-  expect(await color(page, 10, 10)).toBe('#2a9d8f');
+  expect(await color(page, 10, 10)).toBe('#2fa36b');
   test.skip(browserName === 'webkit' && process.platform === 'win32', 'downloads are cancelled by WebKit on Windows');
   const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#rep-csv')]);
   expect(dl.suggestedFilename()).toBe('test-colors.csv');

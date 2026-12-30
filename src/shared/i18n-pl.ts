@@ -2760,8 +2760,8 @@ export const PL: Record<string, string> = {
     'Małe zadania, jedno narzędzie naraz. Świecąca ramka pokazuje, co stuknąć – po prostu za nią idź.',
   '← All tasks':
     '← Wszystkie zadania',
-  '🔊 Read aloud':
-    '🔊 Przeczytaj na głos',
+  'Read aloud':
+    'Przeczytaj na głos',
   '↺ Start again':
     '↺ Od nowa',
   'Well done!':
@@ -2800,4 +2800,10 @@ export const PL: Record<string, string> = {
     'W',
   'Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.':
     'Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia.',
+  'A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.':
+    'Nowy wygląd „Kachlíky” (glazurowane kafelki): w trybie prostym i w lekcjach narzędzia, zadania i kolory to barwne kafelki; tryb Ekspert to jego spokojna wersja – białe panele i jeden niebieski.',
+  'Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.':
+    'Tryb prosty aplikacji wektorowej: większe narzędzia, kolory w rzędzie pod rysunkiem na każdym ekranie, a obok tylko ustawienia wybranego narzędzia.',
+  'A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.':
+    'Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian.',
 };

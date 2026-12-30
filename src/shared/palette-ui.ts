@@ -38,7 +38,13 @@ export interface PaletteHost {
 }
 
 /** The palette a first visit starts with. */
-export const DEFAULT_PALETTE = ['#264653', '#2a9d8f', '#8ab17d', '#e9c46a', '#f4a261', '#e76f51', '#f1faee', '#a8dadc', '#457b9d', '#1d3557'];
+export const DEFAULT_PALETTE = ['#fbf7ec', '#fac52b', '#ef6a1f', '#d23c26', '#e889ac', '#7a3fa0', '#1f57c3', '#6db1ef', '#0f7f94', '#2fa36b', '#8fc93a', '#7b4a22', '#14224a'];
+/** … and the one it was until version 3.4. Where it is still as it came, the new one takes its place
+    (drawings keep their colors; a palette somebody has changed stays as it is). */
+const OLD_DEFAULT = '#264653 #2a9d8f #8ab17d #e9c46a #f4a261 #e76f51 #f1faee #a8dadc #457b9d #1d3557';
+export function renewDefault(palettes: Record<string, string[]>): void {
+  for (const k in palettes) if (Array.isArray(palettes[k]) && palettes[k].join(' ') === OLD_DEFAULT) palettes[k] = [...DEFAULT_PALETTE];
+}
 
 // ---- palettes shared between the apps (stored with the vector app's settings) --------------------------
 const SHARED_KEY = 'mz-prefs';
@@ -46,6 +52,7 @@ function readShared(): any { try { return JSON.parse(lsGet(SHARED_KEY) || '{}');
 export function loadSharedPalettes(st: PaletteState): void {
   const o = readShared();
   if (o.palettes && typeof o.palettes === 'object' && Object.keys(o.palettes).length) st.palettes = o.palettes;
+  renewDefault(st.palettes);
   if (o.paletteName && st.palettes[o.paletteName]) st.paletteName = o.paletteName;
 }
 export function saveSharedPalettes(st: PaletteState): void {

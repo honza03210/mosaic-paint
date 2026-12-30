@@ -25,12 +25,12 @@ function renderCourse(): void {
   const next = TASKS.find(k => !have.has(k.id));
   UNITS.forEach((name, i) => {
     const sec = document.createElement('section');
-    sec.className = 'unit';
-    sec.innerHTML = `<h2><span class="unit-n">${i + 1}</span> ${name}</h2><div class="cards"></div>`;
+    sec.className = 'unit u' + (i + 1);
+    sec.innerHTML = `<h2>${name}</h2><div class="cards"></div>`;
     for (const task of TASKS.filter(k => k.unit === i + 1)) {
       const b = document.createElement('button');
       b.className = 'card' + (have.has(task.id) ? ' done' : '') + (task === next ? ' next' : '');
-      b.innerHTML = `<span class="card-icon" aria-hidden="true"></span><span class="card-title"></span><span class="card-star" aria-hidden="true">${have.has(task.id) ? '⭐' : '☆'}</span>`;
+      b.innerHTML = `<span class="card-icon" aria-hidden="true"></span><span class="card-title"></span><span class="card-star" aria-hidden="true">${have.has(task.id) ? '★' : ''}</span>`;
       b.querySelector('.card-title').textContent = task.title;
       void icons.then((of) => { const svg = of(task.tool); if (svg) b.querySelector('.card-icon').replaceChildren(svg); });
       b.setAttribute('aria-label', task.title + (have.has(task.id) ? ' – ' + t('done') : ''));
@@ -41,7 +41,8 @@ function renderCourse(): void {
   });
   const n = have.size;
   $('#progress').textContent = t('{n} of {m} tasks done', { n, m: TASKS.length });
-  ($('#progress-bar') as HTMLProgressElement).value = n / TASKS.length;
+  // one little tile per task, in its unit's color once it is done
+  $('#progress-tiles').innerHTML = TASKS.map(k => `<i class="u${k.unit}${have.has(k.id) ? ' on' : ''}"></i>`).join('');
 }
 
 // ---- a lesson ------------------------------------------------------------------------------------------------

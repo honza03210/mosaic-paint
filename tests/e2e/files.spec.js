@@ -147,7 +147,7 @@ test('laying plan: numbered panels, each at real size, with tiles per panel (Exp
   await h.key(page, 't');
   await page.click('#btn-pat-page');
   await h.key(page, 'b');
-  for (const [x, c] of [[25, '#e76f51'], [75, '#2a9d8f'], [375, '#e76f51']]) {
+  for (const [x, c] of [[25, '#1f57c3'], [75, '#d23c26'], [375, '#1f57c3']]) {
     await h.setState(page, { fill: c });
     await h.click(page, { x, y: 25 });
   }
@@ -169,7 +169,7 @@ test('laying plan: numbered panels, each at real size, with tiles per panel (Exp
   // overview + 4 panels (200 × 150 mm fits one A4 sheet each) + counts + legend
   expect(info.sections).toBe(7);
   expect(info.labels[1]).toContain('Panel 1');
-  // columns in palette order (teal, red): panel 1 (top left) has one of each, panel 2 (top right) one red
+  // columns in palette order (red, blue): panel 1 (top left) has one of each, panel 2 (top right) one blue
   expect(info.counts[1]).toEqual(['1', '1', '1']);
   expect(info.counts[2]).toEqual(['2', '', '1']);
   if (browserName === 'chromium') {

@@ -1381,7 +1381,7 @@
     "Learn the tools": "Nauč se nástroje",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Malé úkoly, jeden nástroj po druhém. Zářící rámeček ukazuje, na co klepnout – stačí ho následovat.",
     "← All tasks": "← Všechny úkoly",
-    "🔊 Read aloud": "🔊 Přečíst nahlas",
+    "Read aloud": "Přečíst nahlas",
     "↺ Start again": "↺ Znovu",
     "Well done!": "Výborně!",
     "All tasks": "Všechny úkoly",
@@ -1400,7 +1400,10 @@
     "Smooth noise": "Vyhladit šum",
     "W": "Š",
     "H": "V",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhled Kachlíky: v jednoduchém režimu a v lekcích jsou nástroje, úkoly i barvy barevné glazované kachlíky; režim Expert je jeho klidnější verze – bílé panely a jedna modrá.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorové aplikace: větší nástroje, barvy v řadě pod kresbou na každé obrazovce a vedle ní jen nastavení vybraného nástroje.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou."
   };
 
   // src/shared/i18n-de.ts
@@ -2785,7 +2788,7 @@
     "Learn the tools": "Lerne die Werkzeuge",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Kleine Aufgaben, ein Werkzeug nach dem anderen. Ein leuchtender Rahmen zeigt, was du als Nächstes antippst – folge ihm einfach.",
     "← All tasks": "← Alle Aufgaben",
-    "🔊 Read aloud": "🔊 Vorlesen",
+    "Read aloud": "Vorlesen",
     "↺ Start again": "↺ Noch mal",
     "Well done!": "Super gemacht!",
     "All tasks": "Alle Aufgaben",
@@ -2804,7 +2807,10 @@
     "Smooth noise": "Rauschen glätten",
     "W": "B",
     "H": "H",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Neues Aussehen „Kachlíky“ (glasierte Kacheln): Im einfachen Modus und in den Lektionen sind Werkzeuge, Aufgaben und Farben bunte Keramikkacheln; der Expertenmodus ist die ruhige Fassung – weiße Flächen und ein Blau.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Einfacher Modus der Vektor-App: größere Werkzeuge, die Farben auf jedem Bildschirm in einer Reihe unter der Zeichnung und daneben nur die Einstellungen des gewählten Werkzeugs.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Eine neue Startpalette mit 13 Glasurfarben. Die alte wird ersetzt, falls Sie sie nie geändert haben; Ihre Zeichnungen und eigenen Paletten bleiben, wie sie sind."
   };
 
   // src/shared/i18n-sk.ts
@@ -4189,7 +4195,7 @@
     "Learn the tools": "Nauč sa nástroje",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Malé úlohy, jeden nástroj po druhom. Žiariaci rámček ukazuje, na čo ťuknúť – stačí ho nasledovať.",
     "← All tasks": "← Všetky úlohy",
-    "🔊 Read aloud": "🔊 Prečítať nahlas",
+    "Read aloud": "Prečítať nahlas",
     "↺ Start again": "↺ Znova",
     "Well done!": "Výborne!",
     "All tasks": "Všetky úlohy",
@@ -4208,7 +4214,10 @@
     "Smooth noise": "Vyhladiť šum",
     "W": "Š",
     "H": "V",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhľad Kachlíky: v jednoduchom režime a v lekciách sú nástroje, úlohy aj farby farebné glazované kachličky; režim Expert je jeho pokojnejšia verzia – biele panely a jedna modrá.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorovej aplikácie: väčšie nástroje, farby v rade pod kresbou na každej obrazovke a vedľa nej len nastavenia vybraného nástroja.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová východisková paleta 13 farieb glazúr. Ak ste tú starú nikdy nemenili, nahradí sa; vaše kresby a vlastné palety zostávajú, ako sú."
   };
 
   // src/shared/i18n-pl.ts
@@ -5593,7 +5602,7 @@
     "Learn the tools": "Poznaj narzędzia",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Małe zadania, jedno narzędzie naraz. Świecąca ramka pokazuje, co stuknąć – po prostu za nią idź.",
     "← All tasks": "← Wszystkie zadania",
-    "🔊 Read aloud": "🔊 Przeczytaj na głos",
+    "Read aloud": "Przeczytaj na głos",
     "↺ Start again": "↺ Od nowa",
     "Well done!": "Brawo!",
     "All tasks": "Wszystkie zadania",
@@ -5612,7 +5621,10 @@
     "Smooth noise": "Wygładź szum",
     "W": "S",
     "H": "W",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nowy wygląd „Kachlíky” (glazurowane kafelki): w trybie prostym i w lekcjach narzędzia, zadania i kolory to barwne kafelki; tryb Ekspert to jego spokojna wersja – białe panele i jeden niebieski.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Tryb prosty aplikacji wektorowej: większe narzędzia, kolory w rzędzie pod rysunkiem na każdym ekranie, a obok tylko ustawienia wybranego narzędzia.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian."
   };
 
   // src/shared/i18n.ts
@@ -6686,7 +6698,11 @@
   }
 
   // src/shared/palette-ui.ts
-  var DEFAULT_PALETTE = ["#264653", "#2a9d8f", "#8ab17d", "#e9c46a", "#f4a261", "#e76f51", "#f1faee", "#a8dadc", "#457b9d", "#1d3557"];
+  var DEFAULT_PALETTE = ["#fbf7ec", "#fac52b", "#ef6a1f", "#d23c26", "#e889ac", "#7a3fa0", "#1f57c3", "#6db1ef", "#0f7f94", "#2fa36b", "#8fc93a", "#7b4a22", "#14224a"];
+  var OLD_DEFAULT = "#264653 #2a9d8f #8ab17d #e9c46a #f4a261 #e76f51 #f1faee #a8dadc #457b9d #1d3557";
+  function renewDefault(palettes) {
+    for (const k in palettes) if (Array.isArray(palettes[k]) && palettes[k].join(" ") === OLD_DEFAULT) palettes[k] = [...DEFAULT_PALETTE];
+  }
   var SHARED_KEY = "mz-prefs";
   function readShared() {
     try {
@@ -6698,6 +6714,7 @@
   function loadSharedPalettes(st) {
     const o = readShared();
     if (o.palettes && typeof o.palettes === "object" && Object.keys(o.palettes).length) st.palettes = o.palettes;
+    renewDefault(st.palettes);
     if (o.paletteName && st.palettes[o.paletteName]) st.paletteName = o.paletteName;
   }
   function saveSharedPalettes(st) {
@@ -7007,7 +7024,7 @@
   var state = {
     mode: "simple",
     tool: "brush",
-    fill: "#e76f51",
+    fill: "#d23c26",
     stroke: "#222222",
     palettes: { [t("My palette")]: [...DEFAULT_PALETTE] },
     paletteName: t("My palette"),
@@ -7319,14 +7336,14 @@
       vctx.setLineDash([]);
       vctx.beginPath();
       vctx.arc(at2.x, at2.y, g, 0, Math.PI * 2);
-      vctx.fillStyle = cs.live ? "rgba(43,140,255,.12)" : "rgba(43,140,255,.28)";
+      vctx.fillStyle = cs.live ? "rgba(31,87,195,.12)" : "rgba(31,87,195,.28)";
       vctx.fill();
       vctx.moveTo(at2.x - g * 0.55, at2.y);
       vctx.lineTo(at2.x + g * 0.55, at2.y);
       vctx.moveTo(at2.x, at2.y - g * 0.55);
       vctx.lineTo(at2.x, at2.y + g * 0.55);
       vctx.lineWidth = 2 / k;
-      vctx.strokeStyle = "#2b8cff";
+      vctx.strokeStyle = "#1f57c3";
       vctx.stroke();
     }
     if (c && ["brush", "pencil", "eraser", "clone", "heal", "blur", "noise"].includes(state.tool) && !state.space) {
@@ -10851,7 +10868,7 @@ ${shapes.join("\n")}
         tracePath(ctx2, pts);
         ctx2.lineWidth = px;
         ctx2.setLineDash([4 * px, 3 * px]);
-        ctx2.strokeStyle = "#2b8cff";
+        ctx2.strokeStyle = "#1f57c3";
         ctx2.stroke();
       };
       requestRender();
@@ -10895,7 +10912,7 @@ ${shapes.join("\n")}
     path();
     ctx2.lineWidth = px;
     ctx2.setLineDash([4 * px, 3 * px]);
-    ctx2.strokeStyle = "#2b8cff";
+    ctx2.strokeStyle = "#1f57c3";
     ctx2.stroke();
     ctx2.setLineDash([]);
   }
@@ -10949,7 +10966,7 @@ ${shapes.join("\n")}
         all.forEach((q, i) => i ? ctx2.lineTo(q.x, q.y) : ctx2.moveTo(q.x, q.y));
         ctx2.lineWidth = px;
         ctx2.setLineDash([3 * px, 3 * px]);
-        ctx2.strokeStyle = "rgba(43,140,255,.7)";
+        ctx2.strokeStyle = "rgba(31,87,195,.7)";
         ctx2.stroke();
         ctx2.setLineDash([]);
       }
@@ -10961,7 +10978,7 @@ ${shapes.join("\n")}
         ctx2.fillStyle = "#fff";
         ctx2.fill();
         ctx2.lineWidth = 1.2 * px;
-        ctx2.strokeStyle = "#2b8cff";
+        ctx2.strokeStyle = "#1f57c3";
         ctx2.stroke();
       });
     };
@@ -15564,8 +15581,17 @@ ${sections.join("\n")}
   }
 
   // src/shared/whats-new.ts
-  var VERSION = true ? "3.3.1" : "dev";
+  var VERSION = true ? "3.4.0" : "dev";
   var RELEASES = [
+    {
+      version: "3.4.0",
+      date: "2026-12-30",
+      items: [
+        "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.",
+        "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.",
+        "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are."
+      ]
+    },
     {
       version: "3.3.1",
       date: "2026-12-30",

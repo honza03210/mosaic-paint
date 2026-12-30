@@ -12,8 +12,8 @@ test('Simple shows only the basic tools (with words), the colors and the essenti
   for (const id of ['#btn-new', '#btn-save', '#btn-png', '#btn-undo', '#btn-redo', '#btn-fit', '#mode-switch']) await expect(page.locator(id)).toBeVisible();
   for (const id of ['#btn-open', '#btn-examples', '#btn-3d', '#btn-report', '#btn-share', '#btn-history', '#btn-copy-img', '#view-filter', '.app-switch']) await expect(page.locator(id)).toBeHidden();
   // the panel: the colors; no palette management, no outline color, no other sections
-  await expect(page.locator('#palette')).toBeVisible();
-  await expect(page.locator('#ac-fill')).toBeVisible();
+  await expect(page.locator('#kid-colors .kc').first()).toBeVisible();
+  await expect(page.locator('#palette')).toBeHidden(); // (the row under the drawing instead)
   for (const id of ['#pal-select', '#ac-stroke', '#stroke-width', '#color-input', '#btn-pal-import', '#grout-on', '#motif-list', '#opt-snap', '#doc-w', '#page-add']) await expect(page.locator(id)).toBeHidden();
   // a key for a hidden tool does nothing
   await h.key(page, 'p');
@@ -57,7 +57,7 @@ test('a whole mosaic the simple way: big tiles over the page, then paint one', a
   expect(await h.count(page, '#mz-shapes line, #mz-shapes polyline, #mz-shapes path')).toBeGreaterThan(5);
   await page.click('[data-tool=bucket]');
   // a color, then a tile
-  await page.locator('#palette .swatch').nth(3).click();
+  await page.locator('#kid-colors .kc').nth(3).click();
   const s = await h.scr(page, { x: 500, y: 500 });
   await page.mouse.click(s.x, s.y);
   expect(await h.count(page, '.mz-fill')).toBe(1);
@@ -87,7 +87,7 @@ test('Simple mode: the color mix can be switched off – and picking one color s
   await expect(page.locator('#mix-on')).toBeChecked();
   // one swatch, without Shift: that color, no mix
   const want = await page.evaluate(() => MZ.state.palette[3]);
-  await page.locator('#palette .swatch').nth(4).click();
+  await page.locator('#kid-colors .kc').nth(4).click();
   await expect(page.locator('#mix-on')).not.toBeChecked();
   await expect(page.locator('#st-msg')).toContainText('Mixing off');
   await expect(page.locator('#mix-hint')).toContainText('Off:');
@@ -96,6 +96,12 @@ test('Simple mode: the color mix can be switched off – and picking one color s
   const s = await h.scr(page, { x: 500, y: 500 });
   await page.mouse.click(s.x, s.y);
   expect(await page.evaluate(() => [...document.querySelectorAll('.mz-fill')].map(e => e.getAttribute('fill')))).toEqual([want]);
+  // Shift+click puts colors into the mix from the row, too
+  await page.locator('#kid-colors .kc').nth(6).click({ modifiers: ['Shift'] });
+  await expect(page.locator('#mix-on')).toBeChecked();
+  await expect(page.locator('#kid-colors .kc').nth(6)).toHaveClass(/in-mix/);
+  await page.locator('#kid-colors .kc').nth(6).click({ modifiers: ['Shift'] });
+  await page.uncheck('#mix-on');
   // and it can be switched on again
   await page.check('#mix-on');
   await expect(page.locator('#mix-hint')).toContainText('at random');
@@ -106,7 +112,7 @@ test('Simple mode: add a color and clear the palette', async ({ page }) => {
   await expect(page.locator('#btn-kid-add')).toBeVisible();
   await page.click('#btn-kid-clear');
   await h.answer(page);
-  await expect(page.locator('#palette .swatch')).toHaveCount(1); // only "no color"
+  await expect(page.locator('#kid-colors .kc')).toHaveCount(1); // only "no color"
   await page.click('#btn-kid-add');
   const d = page.locator('#dlg-color');
   await expect(d.locator('.cp-hex')).toBeVisible();
@@ -117,4 +123,12 @@ test('Simple mode: add a color and clear the palette', async ({ page }) => {
   await page.click('#mode-switch [data-mode=expert]');
   await expect(page.locator('#btn-kid-add')).toBeHidden();
   await expect(page.locator('#btn-pal-clear')).toBeVisible();
+});
+
+test('nothing sticks out of the side panel in Simple mode', async ({ page }) => {
+  await h.open(page, { mode: 'simple' });
+  for (const tool of ['select', 'line', 'ngon', 'ellipse', 'pattern', 'bucket']) {
+    await page.click(`[data-tool=${tool}]`);
+    expect(await page.evaluate(() => { const p = document.querySelector('#panel'), r = p.getBoundingClientRect().right - 10; return [...p.querySelectorAll('input, button, select, p')].filter(e => e.getClientRects().length && e.getBoundingClientRect().right > r).map(e => e.id || e.textContent); }), tool).toEqual([]);
+  }
 });

@@ -473,7 +473,7 @@ const ngonTool: Tool = {
       tracePath(ctx, pts);
       ctx.lineWidth = px;
       ctx.setLineDash([4 * px, 3 * px]);
-      ctx.strokeStyle = '#2b8cff';
+      ctx.strokeStyle = '#1f57c3';
       ctx.stroke();
     };
     requestRender();
@@ -504,7 +504,7 @@ function previewOutline(ctx: CanvasRenderingContext2D, px: number, pts: Pt[], cl
   path();
   ctx.lineWidth = px;
   ctx.setLineDash([4 * px, 3 * px]);
-  ctx.strokeStyle = '#2b8cff';
+  ctx.strokeStyle = '#1f57c3';
   ctx.stroke();
   ctx.setLineDash([]);
 }
@@ -552,7 +552,7 @@ function curvePreview(): void {
       all.forEach((q, i) => (i ? ctx.lineTo(q.x, q.y) : ctx.moveTo(q.x, q.y)));
       ctx.lineWidth = px;
       ctx.setLineDash([3 * px, 3 * px]);
-      ctx.strokeStyle = 'rgba(43,140,255,.7)';
+      ctx.strokeStyle = 'rgba(31,87,195,.7)';
       ctx.stroke();
       ctx.setLineDash([]);
     }
@@ -563,7 +563,7 @@ function curvePreview(): void {
       ctx.fillStyle = '#fff';
       ctx.fill();
       ctx.lineWidth = 1.2 * px;
-      ctx.strokeStyle = '#2b8cff';
+      ctx.strokeStyle = '#1f57c3';
       ctx.stroke();
     });
   };

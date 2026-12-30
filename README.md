@@ -29,6 +29,8 @@ Both apps are in English, Czech (čeština), German (Deutsch), Slovak (slovenči
 
 ## Simple and Expert mode
 
+The look is called *Kachlíky* (glazed tiles): in Simple mode and the lessons the tools and colors are bright tiles, Expert mode is its calm version. Its colors, corners and font are the variables at the top of `style.css`; the font (Bricolage Grotesque, SIL Open Font License) is in `fonts/`, so it works offline.
+
 The commands are in the **File** and **Export** menus (Simple mode of the vector app has its few as buttons); undo, redo, zoom and, on a phone, the panel button stay in reach in any window.
 
 The switch in the top-left corner chooses how much of the app you see.

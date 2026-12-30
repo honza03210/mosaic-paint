@@ -18,11 +18,12 @@ function drawRuler(cv, horizontal) {
   cv.height = Math.round(h * dpr);
   const c = cv.getContext('2d');
   c.setTransform(dpr, 0, 0, dpr, 0, 0);
-  c.fillStyle = '#27282c';
+  const css = getComputedStyle(document.body), color = (n: string) => css.getPropertyValue(n).trim();
+  c.fillStyle = color('--panel');
   c.fillRect(0, 0, w, h);
-  c.strokeStyle = '#7d8088';
-  c.fillStyle = '#b5b7bd';
-  c.font = '10px system-ui, sans-serif';
+  c.strokeStyle = color('--border-strong');
+  c.fillStyle = color('--muted');
+  c.font = '500 11px "Bricolage Grotesque", system-ui, sans-serif';
   const v = state.view, d = state.doc, len = horizontal ? w : h;
   const origin = horizontal ? d.x : d.y, start = horizontal ? v.x : v.y;
   // the ruler sits over the canvas edge, so position 0 of the ruler is the canvas edge

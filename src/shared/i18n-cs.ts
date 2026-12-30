@@ -2760,8 +2760,8 @@ export const CS: Record<string, string> = {
     'Malé úkoly, jeden nástroj po druhém. Zářící rámeček ukazuje, na co klepnout – stačí ho následovat.',
   '← All tasks':
     '← Všechny úkoly',
-  '🔊 Read aloud':
-    '🔊 Přečíst nahlas',
+  'Read aloud':
+    'Přečíst nahlas',
   '↺ Start again':
     '↺ Znovu',
   'Well done!':
@@ -2800,4 +2800,10 @@ export const CS: Record<string, string> = {
     'V',
   'Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.':
     'Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady.',
+  'A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.':
+    'Nový vzhled Kachlíky: v jednoduchém režimu a v lekcích jsou nástroje, úkoly i barvy barevné glazované kachlíky; režim Expert je jeho klidnější verze – bílé panely a jedna modrá.',
+  'Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.':
+    'Jednoduchý režim vektorové aplikace: větší nástroje, barvy v řadě pod kresbou na každé obrazovce a vedle ní jen nastavení vybraného nástroje.',
+  'A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.':
+    'Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou.',
 };

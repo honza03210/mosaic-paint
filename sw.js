@@ -1,9 +1,10 @@
 /* Mosaic Paint – service worker: keeps a copy of the app so it also runs offline.
    Network first, so updates arrive as soon as you're online; the cache is the fallback. */
-const CACHE = 'mosaic-paint-3.3.1-758851db8a';
+const CACHE = 'mosaic-paint-3.4.0-6a26a8d814';
 const FILES = [
   './', 'index.html', 'raster.html', 'learn.html', 'style.css', 'manifest.webmanifest',
   'dist/mosaic.js', 'dist/raster.js', 'dist/learn.js',
+  'fonts/bricolage-grotesque-latin-wght-normal.woff2', 'fonts/bricolage-grotesque-latin-ext-wght-normal.woff2',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
 ];
 

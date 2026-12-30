@@ -23,7 +23,7 @@ export type Selection = Box & { mask?: Uint8Array; edges?: number[] };
 export const state = {
   mode: 'simple',
   tool: 'brush',
-  fill: '#e76f51' as string | null, stroke: '#222222' as string | null,
+  fill: '#d23c26' as string | null, stroke: '#222222' as string | null,
   palettes: { [t('My palette')]: [...DEFAULT_PALETTE] } as Record<string, string[]>, paletteName: t('My palette'),
   size: 8, opacity: 1, smooth: true,
   /** the brush and eraser tip: round, soft, spray, calligraphy or chalk */

@@ -1387,7 +1387,7 @@
     "Learn the tools": "Nauč se nástroje",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Malé úkoly, jeden nástroj po druhém. Zářící rámeček ukazuje, na co klepnout – stačí ho následovat.",
     "← All tasks": "← Všechny úkoly",
-    "🔊 Read aloud": "🔊 Přečíst nahlas",
+    "Read aloud": "Přečíst nahlas",
     "↺ Start again": "↺ Znovu",
     "Well done!": "Výborně!",
     "All tasks": "Všechny úkoly",
@@ -1406,7 +1406,10 @@
     "Smooth noise": "Vyhladit šum",
     "W": "Š",
     "H": "V",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhled Kachlíky: v jednoduchém režimu a v lekcích jsou nástroje, úkoly i barvy barevné glazované kachlíky; režim Expert je jeho klidnější verze – bílé panely a jedna modrá.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorové aplikace: větší nástroje, barvy v řadě pod kresbou na každé obrazovce a vedle ní jen nastavení vybraného nástroje.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou."
   };
 
   // src/shared/i18n-de.ts
@@ -2791,7 +2794,7 @@
     "Learn the tools": "Lerne die Werkzeuge",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Kleine Aufgaben, ein Werkzeug nach dem anderen. Ein leuchtender Rahmen zeigt, was du als Nächstes antippst – folge ihm einfach.",
     "← All tasks": "← Alle Aufgaben",
-    "🔊 Read aloud": "🔊 Vorlesen",
+    "Read aloud": "Vorlesen",
     "↺ Start again": "↺ Noch mal",
     "Well done!": "Super gemacht!",
     "All tasks": "Alle Aufgaben",
@@ -2810,7 +2813,10 @@
     "Smooth noise": "Rauschen glätten",
     "W": "B",
     "H": "H",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Neues Aussehen „Kachlíky“ (glasierte Kacheln): Im einfachen Modus und in den Lektionen sind Werkzeuge, Aufgaben und Farben bunte Keramikkacheln; der Expertenmodus ist die ruhige Fassung – weiße Flächen und ein Blau.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Einfacher Modus der Vektor-App: größere Werkzeuge, die Farben auf jedem Bildschirm in einer Reihe unter der Zeichnung und daneben nur die Einstellungen des gewählten Werkzeugs.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Eine neue Startpalette mit 13 Glasurfarben. Die alte wird ersetzt, falls Sie sie nie geändert haben; Ihre Zeichnungen und eigenen Paletten bleiben, wie sie sind."
   };
 
   // src/shared/i18n-sk.ts
@@ -4195,7 +4201,7 @@
     "Learn the tools": "Nauč sa nástroje",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Malé úlohy, jeden nástroj po druhom. Žiariaci rámček ukazuje, na čo ťuknúť – stačí ho nasledovať.",
     "← All tasks": "← Všetky úlohy",
-    "🔊 Read aloud": "🔊 Prečítať nahlas",
+    "Read aloud": "Prečítať nahlas",
     "↺ Start again": "↺ Znova",
     "Well done!": "Výborne!",
     "All tasks": "Všetky úlohy",
@@ -4214,7 +4220,10 @@
     "Smooth noise": "Vyhladiť šum",
     "W": "Š",
     "H": "V",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhľad Kachlíky: v jednoduchom režime a v lekciách sú nástroje, úlohy aj farby farebné glazované kachličky; režim Expert je jeho pokojnejšia verzia – biele panely a jedna modrá.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorovej aplikácie: väčšie nástroje, farby v rade pod kresbou na každej obrazovke a vedľa nej len nastavenia vybraného nástroja.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová východisková paleta 13 farieb glazúr. Ak ste tú starú nikdy nemenili, nahradí sa; vaše kresby a vlastné palety zostávajú, ako sú."
   };
 
   // src/shared/i18n-pl.ts
@@ -5599,7 +5608,7 @@
     "Learn the tools": "Poznaj narzędzia",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Małe zadania, jedno narzędzie naraz. Świecąca ramka pokazuje, co stuknąć – po prostu za nią idź.",
     "← All tasks": "← Wszystkie zadania",
-    "🔊 Read aloud": "🔊 Przeczytaj na głos",
+    "Read aloud": "Przeczytaj na głos",
     "↺ Start again": "↺ Od nowa",
     "Well done!": "Brawo!",
     "All tasks": "Wszystkie zadania",
@@ -5618,7 +5627,10 @@
     "Smooth noise": "Wygładź szum",
     "W": "S",
     "H": "W",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nowy wygląd „Kachlíky” (glazurowane kafelki): w trybie prostym i w lekcjach narzędzia, zadania i kolory to barwne kafelki; tryb Ekspert to jego spokojna wersja – białe panele i jeden niebieski.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Tryb prosty aplikacji wektorowej: większe narzędzia, kolory w rzędzie pod rysunkiem na każdym ekranie, a obok tylko ustawienia wybranego narzędzia.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian."
   };
 
   // src/shared/i18n.ts
@@ -6167,7 +6179,11 @@
   }
 
   // src/shared/palette-ui.ts
-  var DEFAULT_PALETTE = ["#264653", "#2a9d8f", "#8ab17d", "#e9c46a", "#f4a261", "#e76f51", "#f1faee", "#a8dadc", "#457b9d", "#1d3557"];
+  var DEFAULT_PALETTE = ["#fbf7ec", "#fac52b", "#ef6a1f", "#d23c26", "#e889ac", "#7a3fa0", "#1f57c3", "#6db1ef", "#0f7f94", "#2fa36b", "#8fc93a", "#7b4a22", "#14224a"];
+  var OLD_DEFAULT = "#264653 #2a9d8f #8ab17d #e9c46a #f4a261 #e76f51 #f1faee #a8dadc #457b9d #1d3557";
+  function renewDefault(palettes) {
+    for (const k in palettes) if (Array.isArray(palettes[k]) && palettes[k].join(" ") === OLD_DEFAULT) palettes[k] = [...DEFAULT_PALETTE];
+  }
   var SHARED_KEY = "mz-prefs";
   function readShared() {
     try {
@@ -6179,6 +6195,7 @@
   function loadSharedPalettes(st) {
     const o = readShared();
     if (o.palettes && typeof o.palettes === "object" && Object.keys(o.palettes).length) st.palettes = o.palettes;
+    renewDefault(st.palettes);
     if (o.paletteName && st.palettes[o.paletteName]) st.paletteName = o.paletteName;
   }
   function createPaletteUI(host2) {
@@ -6505,7 +6522,7 @@
   var state = {
     mode: "simple",
     tool: "select",
-    fill: "#e9c46a",
+    fill: "#fac52b",
     stroke: "#222222",
     strokeWidth: 2,
     palettes: { [t("My palette")]: [...DEFAULT_PALETTE] },
@@ -7020,6 +7037,7 @@
       else if (["pattern", "sym", "grout"].includes(k)) Object.assign(state[k], o[k]);
       else state[k] = o[k];
     }
+    renewDefault(state.palettes);
     if (!state.palettes[state.paletteName]) state.paletteName = Object.keys(state.palettes)[0] || t("My palette");
   }
   function colorCounts() {
@@ -11493,8 +11511,8 @@ ${sections.join("\n")}
       }
       list.innerHTML = "";
       for (const v of versions) {
-        const row = document.createElement("div");
-        row.className = "hist-row" + (v.pinned ? " pinned" : "");
+        const row2 = document.createElement("div");
+        row2.className = "hist-row" + (v.pinned ? " pinned" : "");
         const url2 = URL.createObjectURL(host2.thumbnail(v));
         thumbs2.push(url2);
         const when = new Date(v.time).toLocaleString(lang);
@@ -11506,7 +11524,7 @@ ${sections.join("\n")}
           v.size ? `${num(+v.size.w.toFixed(1))} × ${num(+v.size.h.toFixed(1))} ${v.size.unit}` : "",
           v.colors != null ? t("{n} {n|color|colors}", { n: v.colors }) : ""
         ].filter(Boolean);
-        row.innerHTML = `<img src="${url2}" alt=""><div class="hist-info"><b>${v.pinned ? "★ " : ""}${esc(v.title || when)}</b><span>${esc(facts.join(" · "))}</span></div>`;
+        row2.innerHTML = `<img src="${url2}" alt=""><div class="hist-info"><b>${v.pinned ? "★ " : ""}${esc(v.title || when)}</b><span>${esc(facts.join(" · "))}</span></div>`;
         const pin = document.createElement("button"), rename = document.createElement("button"), restore2 = document.createElement("button");
         pin.className = "hist-pin";
         pin.textContent = "★";
@@ -11524,8 +11542,8 @@ ${sections.join("\n")}
           dlg5.close();
           await host2.restore(v);
         };
-        row.append(pin, rename, restore2);
-        list.append(row);
+        row2.append(pin, rename, restore2);
+        list.append(row2);
       }
     }
     async function change(v, what) {
@@ -11578,11 +11596,12 @@ ${sections.join("\n")}
     cv.height = Math.round(h * dpr);
     const c = cv.getContext("2d");
     c.setTransform(dpr, 0, 0, dpr, 0, 0);
-    c.fillStyle = "#27282c";
+    const css = getComputedStyle(document.body), color = (n4) => css.getPropertyValue(n4).trim();
+    c.fillStyle = color("--panel");
     c.fillRect(0, 0, w, h);
-    c.strokeStyle = "#7d8088";
-    c.fillStyle = "#b5b7bd";
-    c.font = "10px system-ui, sans-serif";
+    c.strokeStyle = color("--border-strong");
+    c.fillStyle = color("--muted");
+    c.font = '500 11px "Bricolage Grotesque", system-ui, sans-serif';
     const v = state5.view, d = state5.doc, len = horizontal ? w : h;
     const origin = horizontal ? d.x : d.y, start = horizontal ? v.x : v.y;
     const { step, minor } = niceStep(60 / v.s);
@@ -11750,8 +11769,8 @@ ${sections.join("\n")}
     const grout = rgba(o.groutColor);
     const counts = /* @__PURE__ */ new Map();
     let tiles = 0;
-    for (let ty = 0, row = 0; ty < H; ty += T, row++) {
-      const shift = o.bricks && row % 2 ? -Math.floor(T / 2) : 0;
+    for (let ty = 0, row2 = 0; ty < H; ty += T, row2++) {
+      const shift = o.bricks && row2 % 2 ? -Math.floor(T / 2) : 0;
       for (let tx = shift; tx < W; tx += T) {
         const x0 = Math.max(0, tx), x1 = Math.min(W, tx + T), y1 = Math.min(H, ty + T);
         let r = 0, g = 0, b = 0, n4 = 0, all = 0;
@@ -11918,8 +11937,8 @@ ${sections.join("\n")}
       while (x + rw < w && grid[i + rw] === lv && !done[i + rw]) rw++;
       let rh = 1;
       grow: while (y + rh < h) {
-        const row = (y + rh) * w + x;
-        for (let k = 0; k < rw; k++) if (grid[row + k] !== lv || done[row + k]) break grow;
+        const row2 = (y + rh) * w + x;
+        for (let k = 0; k < rw; k++) if (grid[row2 + k] !== lv || done[row2 + k]) break grow;
         rh++;
       }
       for (let yy = y; yy < y + rh; yy++) done.fill(1, yy * w + x, yy * w + x + rw);
@@ -12837,12 +12856,12 @@ ${shapes.join("\n")}
     r = Math.max(1, Math.round(r));
     for (let pass = 0; pass < 3; pass++) {
       for (let y = 0; y < h; y++) {
-        const row = y * w;
+        const row2 = y * w;
         let sum = 0;
-        for (let i = -r; i <= r; i++) sum += a[row + Math.min(w - 1, Math.max(0, i))];
+        for (let i = -r; i <= r; i++) sum += a[row2 + Math.min(w - 1, Math.max(0, i))];
         for (let x = 0; x < w; x++) {
-          b[row + x] = sum / (2 * r + 1);
-          sum += a[row + Math.min(w - 1, x + r + 1)] - a[row + Math.max(0, x - r)];
+          b[row2 + x] = sum / (2 * r + 1);
+          sum += a[row2 + Math.min(w - 1, x + r + 1)] - a[row2 + Math.max(0, x - r)];
         }
       }
       for (let x = 0; x < w; x++) {
@@ -13518,8 +13537,10 @@ ${shapes.join("\n")}
     save3();
   }
   function markSwatches() {
-    const sw = document.querySelectorAll("#palette .swatch");
-    [null, ...state7.palette].forEach((c, i) => sw[i] && sw[i].classList.toggle("in-mix", !!c && active() && mix.colors.includes(c)));
+    for (const sel2 of ["#palette .swatch", "#kid-colors .kc"]) {
+      const sw = document.querySelectorAll(sel2);
+      [null, ...state7.palette].forEach((c, i) => sw[i]?.classList.toggle("in-mix", !!c && active() && mix.colors.includes(c)));
+    }
   }
   function toggle(c) {
     const i = mix.colors.indexOf(c);
@@ -14519,24 +14540,24 @@ void main() {
       }
       list.forEach((ci, k) => {
         const c = colors[ci], p = plan[k];
-        let row = rows.get(c);
-        if (!row) {
-          row = document.createElement("div");
-          row.className = "m3-row";
-          row.innerHTML = `<span class="mini" style="background:${c}"></span><code>${c}</code><button class="tag" title="${t("Grout / lines: always printed first, so they stay low")}">${t("grout")}</button><span class="note"></span><button title="${t("Print earlier (lower)")}">↑</button><button title="${t("Print later (higher)")}">↓</button>`;
-          const [tag2, up2, down2] = row.querySelectorAll("button");
+        let row2 = rows.get(c);
+        if (!row2) {
+          row2 = document.createElement("div");
+          row2.className = "m3-row";
+          row2.innerHTML = `<span class="mini" style="background:${c}"></span><code>${c}</code><button class="tag" title="${t("Grout / lines: always printed first, so they stay low")}">${t("grout")}</button><span class="note"></span><button title="${t("Print earlier (lower)")}">↑</button><button title="${t("Print later (higher)")}">↓</button>`;
+          const [tag2, up2, down2] = row2.querySelectorAll("button");
           tag2.onclick = () => toggleGrout(c);
           up2.onclick = () => move(c, -1);
           down2.onclick = () => move(c, 1);
-          rows.set(c, row);
+          rows.set(c, row2);
         }
         const share = num(Math.max(0.1, +(m.counts[k] / total * 100).toFixed(1)));
-        row.querySelector(".note").textContent = fl ? t("{share} % · filament {k}", { share, k: k + 1 }) : p.z == null ? t("{share} % · layers {from}–{to}", { share, from: p.fromLayer, to: p.toLayer }) : t("{share} % · layers {from}–{to} · change at Z {z}", { share, from: p.fromLayer, to: p.toLayer, z: num(p.z, 2) });
-        const [tag, up, down] = row.querySelectorAll("button");
+        row2.querySelector(".note").textContent = fl ? t("{share} % · filament {k}", { share, k: k + 1 }) : p.z == null ? t("{share} % · layers {from}–{to}", { share, from: p.fromLayer, to: p.toLayer }) : t("{share} % · layers {from}–{to} · change at Z {z}", { share, from: p.fromLayer, to: p.toLayer, z: num(p.z, 2) });
+        const [tag, up, down] = row2.querySelectorAll("button");
         tag.classList.toggle("on", isLine(ci));
         up.disabled = k === 0 || isLine(list[k - 1]) !== isLine(ci);
         down.disabled = k === list.length - 1 || isLine(list[k + 1]) !== isLine(ci);
-        if (box4.children[k] !== row) box4.insertBefore(row, box4.children[k] || null);
+        if (box4.children[k] !== row2) box4.insertBefore(row2, box4.children[k] || null);
       });
       const unpainted = grid ? grid.filter((v) => v < 0).length : 0;
       const fs = flat();
@@ -15024,7 +15045,7 @@ ${tiles.map(([x, y, s, c]) => `<rect x="${n3(x)}" y="${n3(y)}" width="${n3(s)}" 
 </svg>`;
   }
   function coasterSvg(paletteName) {
-    const rings = ["#e76f51", "#f4a261", "#e9c46a", "#2a9d8f", "#264653"], tiles = [];
+    const rings = ["#d23c26", "#ef6a1f", "#fac52b", "#2fa36b", "#14224a"], tiles = [];
     for (let j = 0; j < 10; j++) for (let i = 0; i < 10; i++) {
       const ring = Math.floor(Math.max(Math.abs(i - 4.5), Math.abs(j - 4.5)));
       tiles.push([i * 10 + 0.75, j * 10 + 0.75, 8.5, rings[ring]]);
@@ -15047,9 +15068,9 @@ ${tiles.map(([x, y, s, c]) => `<rect x="${n3(x)}" y="${n3(y)}" width="${n3(s)}" 
     const letters = [...word.toUpperCase()].filter((c) => FONT[c]), pitch = 6, cols = letters.length * 6 + 3, rows = 11;
     const tiles = [];
     for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
-      let color = r === 0 || c === 0 || r === rows - 1 || c === cols - 1 ? "#e76f51" : "#f1e3c6";
+      let color = r === 0 || c === 0 || r === rows - 1 || c === cols - 1 ? "#d23c26" : "#f1e3c6";
       const li = Math.floor((c - 2) / 6), lc = (c - 2) % 6, lr = r - 2;
-      if (lr >= 0 && lr < 7 && li >= 0 && li < letters.length && lc < 5 && FONT[letters[li]][lr][lc] === "#") color = "#264653";
+      if (lr >= 0 && lr < 7 && li >= 0 && li < letters.length && lc < 5 && FONT[letters[li]][lr][lc] === "#") color = "#14224a";
       tiles.push([c * pitch + 0.5, r * pitch + 0.5, pitch - 1, color]);
     }
     return tileSvg(cols * pitch, rows * pitch, tiles, paletteName);
@@ -15630,22 +15651,28 @@ ${tiles.map(([x, y, s, c]) => `<rect x="${n3(x)}" y="${n3(y)}" width="${n3(s)}" 
   bar.id = "kid-colors";
   bar.setAttribute("role", "toolbar");
   bar.setAttribute("aria-label", t("Colors"));
-  stage.append(bar);
+  var row = document.createElement("div");
+  row.className = "kc-row";
+  bar.append(row, document.querySelector("#btn-kid-add"));
+  document.querySelector("#main").after(bar);
   function render3() {
     const colors = [null, ...state.palette];
-    if (bar.childElementCount !== colors.length || colors.some((c, i) => bar.children[i].dataset.color !== String(c))) {
-      bar.innerHTML = "";
+    if (row.childElementCount !== colors.length || colors.some((c, i) => row.children[i].dataset.color !== String(c))) {
+      row.innerHTML = "";
       for (const c of colors) {
         const b = document.createElement("button");
         b.className = "kc" + (c ? "" : " none");
         b.dataset.color = String(c);
         if (c) b.style.background = c;
         b.setAttribute("aria-label", c || t("No color – the bucket erases with it"));
-        b.onclick = () => setFill(c, true);
-        bar.append(b);
+        b.onclick = (e) => {
+          if (e.shiftKey) emit("swatch-shift", c);
+          else setFill(c, true);
+        };
+        row.append(b);
       }
     }
-    for (const b of bar.children) {
+    for (const b of row.children) {
       const on2 = b.dataset.color === String(state.fill);
       b.classList.toggle("active", on2);
       b.setAttribute("aria-pressed", String(on2));
@@ -15655,8 +15682,17 @@ ${tiles.map(([x, y, s, c]) => `<rect x="${n3(x)}" y="${n3(y)}" width="${n3(s)}" 
   render3();
 
   // src/shared/whats-new.ts
-  var VERSION = true ? "3.3.1" : "dev";
+  var VERSION = true ? "3.4.0" : "dev";
   var RELEASES = [
+    {
+      version: "3.4.0",
+      date: "2026-12-30",
+      items: [
+        "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.",
+        "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.",
+        "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are."
+      ]
+    },
     {
       version: "3.3.1",
       date: "2026-12-30",

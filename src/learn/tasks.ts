@@ -54,11 +54,11 @@ const unit1: Task[] = [
     setup: (c) => {
       const r = seeded(4);
       picture(c, 600, 400, (x) => {
-        x.fillStyle = '#a8dadc'; x.fillRect(0, 0, 600, 140);
-        x.fillStyle = '#8ab17d'; x.fillRect(0, 140, 600, 260);
-        for (let i = 0; i < 90; i++) { x.fillStyle = ['#f1faee', '#e9c46a', '#f4a261'][i % 3]; x.beginPath(); x.arc(r() * 600, 150 + r() * 245, 3 + r() * 3, 0, 7); x.fill(); }
+        x.fillStyle = '#6db1ef'; x.fillRect(0, 0, 600, 140);
+        x.fillStyle = '#8fc93a'; x.fillRect(0, 140, 600, 260);
+        for (let i = 0; i < 90; i++) { x.fillStyle = ['#fbf7ec', '#fac52b', '#ef6a1f'][i % 3]; x.beginPath(); x.arc(r() * 600, 150 + r() * 245, 3 + r() * 3, 0, 7); x.fill(); }
         // the ladybird, up on a leaf in the corner
-        x.fillStyle = '#2a9d8f'; x.beginPath(); x.ellipse(545, 60, 26, 14, -0.4, 0, 7); x.fill();
+        x.fillStyle = '#2fa36b'; x.beginPath(); x.ellipse(545, 60, 26, 14, -0.4, 0, 7); x.fill();
         x.fillStyle = '#d62828'; x.beginPath(); x.arc(545, 58, 9, 0, 7); x.fill();
         x.fillStyle = '#1d1d24'; for (const [a, b] of [[542, 55], [548, 61], [544, 62]]) { x.beginPath(); x.arc(a, b, 1.6, 0, 7); x.fill(); }
       });
@@ -85,17 +85,17 @@ const unit1: Task[] = [
     learned: t('The Brush paints soft lines. Size makes it bigger, and the Soft tip makes it glow at the edges.'),
     setup: (c) => {
       picture(c, 500, 300, (x) => {
-        x.fillStyle = '#1d3557'; x.fillRect(0, 0, 500, 300);
+        x.fillStyle = '#17307a'; x.fillRect(0, 0, 500, 300);
         for (const [a, b] of STARS) { x.fillStyle = '#8899aa'; x.beginPath(); x.arc(a, b, 4, 0, 7); x.fill(); dashedCircle(x, a, b, 26); }
       });
       c.RZ.setTool('select');
     },
     steps: [
       pickTool('brush', t('Tap the Brush.')),
-      { say: t('Tap the yellow color.'), at: swatch('#e9c46a'), done: (c) => S(c).fill === '#e9c46a' },
+      { say: t('Tap the yellow color.'), at: swatch('#fac52b'), done: (c) => S(c).fill === '#fac52b' },
       { say: t('Choose the Soft tip – it glows at the edges.'), at: '#opt-tip', done: (c) => S(c).tip === 'soft' },
       sizeAtLeast(30, t('Make the brush big: slide Size to 30 or more.')),
-      { say: t('Paint over the 3 stars.'), area: () => around(STARS, 34), done: (c) => STARS.every(([x, y]) => isColor(c, x, y, '#e9c46a', 90)) },
+      { say: t('Paint over the 3 stars.'), area: () => around(STARS, 34), done: (c) => STARS.every(([x, y]) => isColor(c, x, y, '#fac52b', 90)) },
     ],
   },
   {
@@ -105,17 +105,17 @@ const unit1: Task[] = [
     setup: (c) => {
       picture(c, 13, 13, (x) => {
         x.fillStyle = '#dfe7ef'; x.fillRect(0, 0, 13, 13);
-        HEART.forEach((row, y) => [...row].forEach((k, i) => { if (k === '.') return; x.fillStyle = k === 'o' ? '#264653' : '#ffffff'; x.fillRect(i + 1, y + 1, 1, 1); }));
+        HEART.forEach((row, y) => [...row].forEach((k, i) => { if (k === '.') return; x.fillStyle = k === 'o' ? '#14224a' : '#ffffff'; x.fillRect(i + 1, y + 1, 1, 1); }));
       });
       c.RZ.setTool('select');
       // red is the first paint color: start from another one, so choosing red is a real step
-      (swatch('#264653')(c) as HTMLElement | null)?.click();
+      (swatch('#14224a')(c) as HTMLElement | null)?.click();
     },
     steps: [
       pickTool('pencil', t('Tap the Pencil.')),
-      { say: t('Tap the red color.'), at: swatch('#e76f51'), done: (c) => S(c).fill === '#e76f51' },
+      { say: t('Tap the red color.'), at: swatch('#d23c26'), done: (c) => S(c).fill === '#d23c26' },
       { say: t('Make the pencil as small as it goes: slide Size all the way left.'), at: '#opt-size-range', done: (c) => S(c).size <= 2 },
-      { say: t('Fill the inside of the heart, square by square.'), area: () => ({ x: 1, y: 1, w: 11, h: 11 }), done: (c) => share(heartCells('#'), (x, y) => isColor(c, x, y, '#e76f51', 2)) >= 0.9 },
+      { say: t('Fill the inside of the heart, square by square.'), area: () => ({ x: 1, y: 1, w: 11, h: 11 }), done: (c) => share(heartCells('#'), (x, y) => isColor(c, x, y, '#d23c26', 2)) >= 0.9 },
     ],
   },
   {
@@ -124,9 +124,9 @@ const unit1: Task[] = [
     learned: t('The Eraser takes paint away – where it rubs, the picture becomes see-through (the checkerboard).'),
     setup: (c) => {
       picture(c, 500, 340, (x) => {
-        x.fillStyle = '#f4a261'; x.fillRect(0, 0, 500, 340);
+        x.fillStyle = '#ef6a1f'; x.fillRect(0, 0, 500, 340);
         x.fillStyle = '#7a4b2a'; x.fillRect(95, 55, 310, 230);
-        x.fillStyle = '#a8dadc'; x.fillRect(110, 70, 280, 200);
+        x.fillStyle = '#6db1ef'; x.fillRect(110, 70, 280, 200);
         x.fillStyle = '#7a4b2a'; x.fillRect(245, 70, 10, 200); x.fillRect(110, 165, 280, 10);
         x.fillStyle = '#6b4f2c'; for (const [a, b] of MUD) { x.beginPath(); x.arc(a, b, 22, 0, 7); x.fill(); }
       });
@@ -144,9 +144,9 @@ const unit1: Task[] = [
     learned: t('The color picker takes a color from the picture. (Tip: Alt+click does it with any brush.)'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        x.fillStyle = '#f1faee'; x.fillRect(0, 0, 500, 320);
+        x.fillStyle = '#fbf7ec'; x.fillRect(0, 0, 500, 320);
         x.fillStyle = PURPLE; feather(x, 170, 160); x.fill(); feather(x, 250, 160); x.fill();
-        x.fillStyle = '#ffffff'; x.strokeStyle = '#264653'; x.lineWidth = 3; feather(x, 330, 160); x.fill(); x.stroke();
+        x.fillStyle = '#ffffff'; x.strokeStyle = '#14224a'; x.lineWidth = 3; feather(x, 330, 160); x.fill(); x.stroke();
       });
       c.RZ.setTool('select');
     },
@@ -177,7 +177,7 @@ const unit1: Task[] = [
     },
     steps: [
       pickTool('bucket', t('Tap the Paint bucket.')),
-      { say: t('Tap the orange color.'), at: swatch('#f4a261'), done: (c) => S(c).fill === '#f4a261' },
+      { say: t('Tap the orange color.'), at: swatch('#ef6a1f'), done: (c) => S(c).fill === '#ef6a1f' },
       { say: t('Tap inside the circle, the square and the triangle.'), area: () => ({ x: 40, y: 50, w: 440, h: 130 }), done: (c) => [[100, 115], [245, 117], [400, 140]].every(([x, y]) => isColor(c, x, y, S(c).fill, 20)) },
       { say: t('This box is shaded. Slide Tolerance up to 60 or more.'), at: '#opt-tolerance', done: (c) => S(c).tolerance >= 60 },
       { say: t('Now tap inside the shaded box – all of it fills.'), area: () => ({ x: 120, y: 215, w: 260, h: 100 }), done: (c) => share(grid({ x: 126, y: 221, w: 248, h: 88 }, 6), (x, y) => isColor(c, x, y, S(c).fill, 20)) >= 0.92 },
@@ -199,15 +199,15 @@ const unit2: Task[] = [
     learned: t('The Line tool draws straight lines from where you press to where you let go.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        x.fillStyle = '#a8dadc'; x.fillRect(0, 0, 500, 180);
-        x.fillStyle = '#8ab17d'; x.fillRect(0, 180, 500, 140);
+        x.fillStyle = '#6db1ef'; x.fillRect(0, 0, 500, 180);
+        x.fillStyle = '#8fc93a'; x.fillRect(0, 180, 500, 140);
         for (const p of POSTS) { dot(x, p, 250); dot(x, p, 120); }
       });
       c.RZ.setTool('select');
     },
     steps: [
       pickTool('line', t('Tap the Line tool.')),
-      { say: t('Tap the dark color.'), at: swatch('#264653'), done: (c) => S(c).fill === '#264653' },
+      { say: t('Tap the dark color.'), at: swatch('#14224a'), done: (c) => S(c).fill === '#14224a' },
       sizeAtLeast(8, t('Make the line thicker: Size 8 or more.')),
       {
         say: t('Draw a line from each bottom dot up to the dot above it.'), area: () => ({ x: 100, y: 105, w: 300, h: 160 }),
@@ -233,8 +233,8 @@ const unit2: Task[] = [
       pickTool('ngon', t('Tap the Polygon tool.')),
       { say: t('Tap 6 – a honeycomb cell has 6 sides.'), at: '#quick-sides [data-sides="6"]', done: (c) => S(c).sides === 6 },
       { say: t('Turn on Fill – the cells will be full of color.'), at: labelOf('#opt-ngon-fill'), done: (c) => S(c).ngonFill },
-      { say: t('Tap the yellow color.'), at: swatch('#e9c46a'), done: (c) => S(c).fill === '#e9c46a' },
-      { say: t('Drag from the middle of each cell outwards.'), area: () => around(CELLS, 62), done: (c) => CELLS.every(([x, y]) => share([[x, y], ...ring(x, y, 30)], (a, b) => isColor(c, a, b, '#e9c46a', 40)) >= 0.75) },
+      { say: t('Tap the yellow color.'), at: swatch('#fac52b'), done: (c) => S(c).fill === '#fac52b' },
+      { say: t('Drag from the middle of each cell outwards.'), area: () => around(CELLS, 62), done: (c) => CELLS.every(([x, y]) => share([[x, y], ...ring(x, y, 30)], (a, b) => isColor(c, a, b, '#fac52b', 40)) >= 0.75) },
     ],
   },
   {
@@ -243,7 +243,7 @@ const unit2: Task[] = [
     learned: t('The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks.'),
     setup: (c) => {
       picture(c, 500, 300, (x) => {
-        x.fillStyle = '#a8dadc'; x.fillRect(0, 0, 500, 300);
+        x.fillStyle = '#6db1ef'; x.fillRect(0, 0, 500, 300);
         for (const [a, b] of CELLS) dashedCircle(x, a, b, 45);
       });
       c.RZ.setTool('select');
@@ -258,7 +258,7 @@ const unit2: Task[] = [
       { say: t('Turn Outline on.'), at: labelOf('#opt-ngon-outline'), done: (c) => S(c).ngonOutline },
       {
         say: t('Drag from the middle of each bubble to its edge.'), area: () => around(CELLS, 52),
-        done: (c) => CELLS.every(([x, y]) => isColor(c, x, y, '#a8dadc', 25) && share(ring(x, y, 45, 12), (a, b) => [-9, -5, 0, 5, 9].some(d => { const q = px(c, a + (a - x) / 45 * d, b + (b - y) / 45 * d); return dist(q.c, rgb('#a8dadc')) > 80; })) >= 0.6),
+        done: (c) => CELLS.every(([x, y]) => isColor(c, x, y, '#6db1ef', 25) && share(ring(x, y, 45, 12), (a, b) => [-9, -5, 0, 5, 9].some(d => { const q = px(c, a + (a - x) / 45 * d, b + (b - y) / 45 * d); return dist(q.c, rgb('#6db1ef')) > 80; })) >= 0.6),
       },
     ],
   },
@@ -275,11 +275,11 @@ const unit2: Task[] = [
     },
     steps: [
       pickTool('curve', t('Tap the Curve tool.')),
-      { say: t('Tap the green color.'), at: swatch('#2a9d8f'), done: (c) => S(c).fill === '#2a9d8f' },
+      { say: t('Tap the green color.'), at: swatch('#2fa36b'), done: (c) => S(c).fill === '#2fa36b' },
       sizeAtLeast(10, t('Make it a fat snake: Size 10 or more.')),
       {
         say: t('Tap the dots one by one from the head to the tail – tap the last one twice to finish.'), area: () => around(SNAKE, 26),
-        done: (c) => SNAKE.every(([x, y]) => [[0, 0], [5, 0], [-5, 0], [0, 5], [0, -5], [8, 8], [-8, -8], [8, -8], [-8, 8]].some(([a, b]) => isColor(c, x + a, y + b, '#2a9d8f', 40))),
+        done: (c) => SNAKE.every(([x, y]) => [[0, 0], [5, 0], [-5, 0], [0, 5], [0, -5], [8, 8], [-8, -8], [8, -8], [-8, 8]].some(([a, b]) => isColor(c, x + a, y + b, '#2fa36b', 40))),
       },
     ],
   },
@@ -291,7 +291,7 @@ const CUSHION = { cx: 380, cy: 215, rx: 85, ry: 32 };
 const FISH: Box = { x: 115, y: 110, w: 170, h: 80 };
 const BALLOON = { cx: 140, cy: 125, rx: 45, ry: 55 };
 const drawCat = (x: CanvasRenderingContext2D) => {
-  x.fillStyle = '#f4a261';
+  x.fillStyle = '#ef6a1f';
   x.beginPath(); x.arc(110, 150, 45, 0, 7); x.fill();
   x.beginPath(); x.moveTo(72, 125); x.lineTo(80, 85); x.lineTo(100, 110); x.fill();
   x.beginPath(); x.moveTo(148, 125); x.lineTo(140, 85); x.lineTo(120, 110); x.fill();
@@ -305,8 +305,8 @@ const unit3: Task[] = [
     learned: t('Select a part of the picture with a box, drag it somewhere else, then Place it.'),
     setup: (c) => {
       picture(c, 500, 300, (x) => {
-        x.fillStyle = '#f1faee'; x.fillRect(0, 0, 500, 300);
-        x.fillStyle = '#e76f51'; x.beginPath(); x.ellipse(CUSHION.cx, CUSHION.cy, CUSHION.rx, CUSHION.ry, 0, 0, 7); x.fill();
+        x.fillStyle = '#fbf7ec'; x.fillRect(0, 0, 500, 300);
+        x.fillStyle = '#d23c26'; x.beginPath(); x.ellipse(CUSHION.cx, CUSHION.cy, CUSHION.rx, CUSHION.ry, 0, 0, 7); x.fill();
         drawCat(x);
       });
       c.RZ.setTool('brush');
@@ -317,7 +317,7 @@ const unit3: Task[] = [
       {
         say: t('Now drag the cat onto the cushion.'), area: () => ({ x: CAT.x - 10, y: 60, w: 450, h: 200 }),
         // (or already put down there)
-        done: (c) => { const m = floatCentre(c); return m ? Math.abs(m.x - CUSHION.cx) < CUSHION.rx && Math.abs(m.y - (CUSHION.cy - 30)) < 60 : isColor(c, CUSHION.cx, CUSHION.cy - 30, '#f4a261', 30); },
+        done: (c) => { const m = floatCentre(c); return m ? Math.abs(m.x - CUSHION.cx) < CUSHION.rx && Math.abs(m.y - (CUSHION.cy - 30)) < 60 : isColor(c, CUSHION.cx, CUSHION.cy - 30, '#ef6a1f', 30); },
       },
       { say: t('Tap Place – the cat lies down.'), at: '#sa-finish', done: (c) => !S(c).floating },
     ],
@@ -328,8 +328,8 @@ const unit3: Task[] = [
     learned: t('A selection can be flipped, and turned with the round knob above it.'),
     setup: (c) => {
       picture(c, 500, 300, (x) => {
-        x.fillStyle = '#457b9d'; x.fillRect(0, 0, 500, 300);
-        x.fillStyle = '#f4a261';
+        x.fillStyle = '#1f57c3'; x.fillRect(0, 0, 500, 300);
+        x.fillStyle = '#ef6a1f';
         x.beginPath(); x.ellipse(210, 150, 62, 32, 0, 0, 7); x.fill();
         x.beginPath(); x.moveTo(152, 150); x.lineTo(120, 118); x.lineTo(120, 182); x.fill();
         x.fillStyle = '#1d1d24'; x.beginPath(); x.arc(248, 142, 5, 0, 7); x.fill();
@@ -355,9 +355,9 @@ const unit3: Task[] = [
     learned: t('The Lasso selects any shape you draw around. Duplicate leaves a copy and gives you a new one to move.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        x.fillStyle = '#a8dadc'; x.fillRect(0, 0, 500, 320);
-        x.strokeStyle = '#264653'; x.lineWidth = 2; x.beginPath(); x.moveTo(140, 180); x.quadraticCurveTo(130, 230, 145, 285); x.stroke();
-        x.fillStyle = '#e76f51'; x.beginPath(); x.ellipse(BALLOON.cx, BALLOON.cy, BALLOON.rx, BALLOON.ry, 0, 0, 7); x.fill();
+        x.fillStyle = '#6db1ef'; x.fillRect(0, 0, 500, 320);
+        x.strokeStyle = '#14224a'; x.lineWidth = 2; x.beginPath(); x.moveTo(140, 180); x.quadraticCurveTo(130, 230, 145, 285); x.stroke();
+        x.fillStyle = '#d23c26'; x.beginPath(); x.ellipse(BALLOON.cx, BALLOON.cy, BALLOON.rx, BALLOON.ry, 0, 0, 7); x.fill();
       });
       c.RZ.setTool('brush');
       clicks(c, '#sa-dup', 'dups');
@@ -371,7 +371,7 @@ const unit3: Task[] = [
       },
       { say: t('Tap Duplicate.'), at: '#sa-dup', done: (c) => c.mem.dups > 0 && !!S(c).floating },
       { say: t('Drag the new balloon over to the empty sky.'), area: () => ({ x: 60, y: 20, w: 430, h: 290 }), done: (c) => { const m = floatCentre(c); if (m && m.x > 260) c.mem.to = m; return !!m && m.x > 260; } },
-      { say: t('Tap Place.'), at: '#sa-finish', done: (c) => !S(c).floating && !!c.mem.to && isColor(c, c.mem.to.x, c.mem.to.y, '#e76f51', 40) },
+      { say: t('Tap Place.'), at: '#sa-finish', done: (c) => !S(c).floating && !!c.mem.to && isColor(c, c.mem.to.x, c.mem.to.y, '#d23c26', 40) },
     ],
   },
   {
@@ -380,9 +380,9 @@ const unit3: Task[] = [
     learned: t('The Wand selects everything of one color with a single tap. Clear empties the selection.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        x.fillStyle = '#a8dadc'; x.fillRect(0, 0, 500, 320);
-        x.fillStyle = '#8ab17d'; x.beginPath(); x.ellipse(250, 330, 330, 150, 0, 0, 7); x.fill();
-        x.fillStyle = '#264653'; x.fillRect(360, 150, 50, 50); x.beginPath(); x.moveTo(350, 150); x.lineTo(385, 120); x.lineTo(420, 150); x.fill();
+        x.fillStyle = '#6db1ef'; x.fillRect(0, 0, 500, 320);
+        x.fillStyle = '#8fc93a'; x.beginPath(); x.ellipse(250, 330, 330, 150, 0, 0, 7); x.fill();
+        x.fillStyle = '#14224a'; x.fillRect(360, 150, 50, 50); x.beginPath(); x.moveTo(350, 150); x.lineTo(385, 120); x.lineTo(420, 150); x.fill();
       });
       c.RZ.setTool('brush');
     },
@@ -392,8 +392,8 @@ const unit3: Task[] = [
       { say: t('Tap the blue sky.'), area: () => ({ x: 0, y: 0, w: 500, h: 170 }), done: (c) => { const s = S(c).sel; return !!s && s.w >= 450 && s.y <= 5; } },
       { say: t('Tap Clear – the sky disappears.'), at: '#btn-sel-del', done: (c) => c.RZ.alphaAt(30, 30) < 10 },
       pickTool('bucket', t('Now take the Paint bucket.')),
-      { say: t('Tap the orange color.'), at: swatch('#f4a261'), done: (c) => S(c).fill === '#f4a261' },
-      { say: t('Tap the empty sky – a sunset!'), area: () => ({ x: 0, y: 0, w: 500, h: 170 }), done: (c) => isColor(c, 30, 30, '#f4a261', 20) && isColor(c, 470, 40, '#f4a261', 20) },
+      { say: t('Tap the orange color.'), at: swatch('#ef6a1f'), done: (c) => S(c).fill === '#ef6a1f' },
+      { say: t('Tap the empty sky – a sunset!'), area: () => ({ x: 0, y: 0, w: 500, h: 170 }), done: (c) => isColor(c, 30, 30, '#ef6a1f', 20) && isColor(c, 470, 40, '#ef6a1f', 20) },
     ],
   },
 ];
@@ -408,9 +408,9 @@ const unit4: Task[] = [
     learned: t('The Text tool writes words in any size and font – with an outline, a shadow or bent in a curve.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        x.fillStyle = '#f1faee'; x.fillRect(0, 0, 500, 320);
-        x.fillStyle = '#2a9d8f'; x.fillRect(BANNER.x, BANNER.y, BANNER.w, BANNER.h);
-        x.fillStyle = '#e9c46a'; for (let i = 0; i < 6; i++) { x.beginPath(); x.arc(80 + i * 68, 230, 22, 0, 7); x.fill(); }
+        x.fillStyle = '#fbf7ec'; x.fillRect(0, 0, 500, 320);
+        x.fillStyle = '#2fa36b'; x.fillRect(BANNER.x, BANNER.y, BANNER.w, BANNER.h);
+        x.fillStyle = '#fac52b'; for (let i = 0; i < 6; i++) { x.beginPath(); x.arc(80 + i * 68, 230, 22, 0, 7); x.fill(); }
       });
       c.RZ.setTool('brush');
     },
@@ -448,11 +448,11 @@ const unit5: Task[] = [
     learned: t('Clone paints with a copy of another part of the picture: first tap where to copy from, then paint.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        x.fillStyle = '#f1faee'; x.fillRect(0, 0, 500, 320);
+        x.fillStyle = '#fbf7ec'; x.fillRect(0, 0, 500, 320);
         x.fillStyle = '#7a4b2a'; for (const p of [140, 360]) { x.beginPath(); x.moveTo(p - 45, 230); x.lineTo(p + 45, 230); x.lineTo(p + 32, 300); x.lineTo(p - 32, 300); x.fill(); }
-        x.strokeStyle = '#2a9d8f'; x.lineWidth = 6; x.beginPath(); x.moveTo(140, 230); x.lineTo(140, 150); x.stroke();
-        x.fillStyle = '#e76f51'; for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3; x.beginPath(); x.arc(FLOWER.cx + 26 * Math.cos(a), FLOWER.cy + 26 * Math.sin(a), 17, 0, 7); x.fill(); }
-        x.fillStyle = '#e9c46a'; x.beginPath(); x.arc(FLOWER.cx, FLOWER.cy, 14, 0, 7); x.fill();
+        x.strokeStyle = '#2fa36b'; x.lineWidth = 6; x.beginPath(); x.moveTo(140, 230); x.lineTo(140, 150); x.stroke();
+        x.fillStyle = '#d23c26'; for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3; x.beginPath(); x.arc(FLOWER.cx + 26 * Math.cos(a), FLOWER.cy + 26 * Math.sin(a), 17, 0, 7); x.fill(); }
+        x.fillStyle = '#fac52b'; x.beginPath(); x.arc(FLOWER.cx, FLOWER.cy, 14, 0, 7); x.fill();
         // where the twin grows: its middle is where the painting starts (Clone lines that point up with the source)
         dashedPath(x, Array.from({ length: 33 }, (_, i) => [360 + 48 * Math.cos(i * Math.PI / 16), 140 + 48 * Math.sin(i * Math.PI / 16)] as [number, number]), true);
       });
@@ -464,7 +464,7 @@ const unit5: Task[] = [
       { say: t('Tap the middle of the flower – the copy comes from there.'), area: () => ({ x: 90, y: 90, w: 100, h: 100 }), done: (c) => { const s = S(c).clone.src; return !!s && Math.hypot(s.x - FLOWER.cx, s.y - FLOWER.cy) < 35; } },
       {
         say: t('Start in the middle of the dashed circle, then paint all over it – a twin flower grows!'), area: () => ({ x: 300, y: 80, w: 120, h: 120 }),
-        done: (c) => share(grid({ x: 318, y: 98, w: 84, h: 84 }, 6), (x, y) => isColor(c, x, y, '#e76f51', 50) || isColor(c, x, y, '#e9c46a', 50)) >= 0.35,
+        done: (c) => share(grid({ x: 318, y: 98, w: 84, h: 84 }, 6), (x, y) => isColor(c, x, y, '#d23c26', 50) || isColor(c, x, y, '#fac52b', 50)) >= 0.35,
       },
     ],
   },
@@ -474,9 +474,9 @@ const unit5: Task[] = [
     learned: t('Heal copies a clean part and blends it in, so spots and scratches disappear.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        x.fillStyle = '#f1faee'; x.fillRect(0, 0, 500, 320);
+        x.fillStyle = '#fbf7ec'; x.fillRect(0, 0, 500, 320);
         x.fillStyle = '#d94b3a'; x.beginPath(); x.arc(APPLE.cx, APPLE.cy, APPLE.r, 0, 7); x.fill();
-        x.strokeStyle = '#2a9d8f'; x.lineWidth = 8; x.beginPath(); x.moveTo(250, 60); x.lineTo(262, 35); x.stroke();
+        x.strokeStyle = '#2fa36b'; x.lineWidth = 8; x.beginPath(); x.moveTo(250, 60); x.lineTo(262, 35); x.stroke();
         x.strokeStyle = '#4a1f18'; x.lineWidth = 5; x.lineCap = 'round';
         for (const [a, b, e, f] of SCRATCHES) { x.beginPath(); x.moveTo(a, b); x.lineTo(e, f); x.stroke(); }
       });
@@ -498,7 +498,7 @@ const unit5: Task[] = [
     learned: t('Remove fills what you paint over from the picture around it – things vanish.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        x.fillStyle = '#457b9d'; x.fillRect(0, 0, 500, 110);
+        x.fillStyle = '#1f57c3'; x.fillRect(0, 0, 500, 110);
         x.fillStyle = SAND; x.fillRect(0, 110, 500, 210);
         noisy(x, 500, 320, 9);
         x.fillStyle = '#9aa3a8'; x.fillRect(CAN.x, CAN.y, CAN.w, CAN.h);
@@ -521,10 +521,10 @@ const unit5: Task[] = [
     learned: t('Blur softens, Noise adds grain – together they blend a pasted picture into a photo.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        const g = x.createLinearGradient(0, 0, 500, 320); g.addColorStop(0, '#2a9d8f'); g.addColorStop(1, '#264653');
+        const g = x.createLinearGradient(0, 0, 500, 320); g.addColorStop(0, '#2fa36b'); g.addColorStop(1, '#14224a');
         x.fillStyle = g; x.fillRect(0, 0, 500, 320);
         noisy(x, 500, 320, 3);
-        x.fillStyle = '#e9c46a'; x.beginPath(); STAR.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath(); x.fill();
+        x.fillStyle = '#fac52b'; x.beginPath(); STAR.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath(); x.fill();
       });
       c.RZ.setTool('select');
       keepOriginal(c);
@@ -555,7 +555,7 @@ const unit5: Task[] = [
     learned: t('Twist swirls the picture: press the middle, drag out for the size, go round to twist.'),
     setup: (c) => {
       picture(c, 500, 320, (x) => {
-        for (let y = 0; y < 320; y += 16) { x.fillStyle = (y / 16) % 2 ? '#a8dadc' : '#457b9d'; x.fillRect(0, y, 500, 16); }
+        for (let y = 0; y < 320; y += 16) { x.fillStyle = (y / 16) % 2 ? '#6db1ef' : '#1f57c3'; x.fillRect(0, y, 500, 16); }
         dashedCircle(x, 250, 160, 90);
       });
       c.RZ.setTool('select');

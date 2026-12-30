@@ -8,14 +8,13 @@ const PAD = 6;
 const CSS = `
 #lsn-layer { position: fixed; inset: 0; margin: 0; padding: 0; border: 0; width: 100vw; height: 100vh; max-width: none; max-height: none;
   background: none; overflow: visible; pointer-events: none; z-index: 2147483000; }
-#lsn-layer .lsn-shade { position: fixed; background: rgba(10, 12, 20, .62); pointer-events: auto; transition: background .25s ease; }
-#lsn-layer.open .lsn-shade { pointer-events: none; background: rgba(10, 12, 20, .18); }
-#lsn-layer .lsn-ring { position: fixed; border: 3px solid #ffd23f; border-radius: 10px; box-shadow: 0 0 0 4px rgba(255,210,63,.35), 0 0 24px rgba(255,210,63,.6);
+#lsn-layer .lsn-shade { position: fixed; background: rgba(20, 34, 74, .6); pointer-events: auto; transition: background .25s ease; }
+#lsn-layer.open .lsn-shade { pointer-events: none; background: rgba(20, 34, 74, .16); }
+#lsn-layer .lsn-ring { position: fixed; border: 4px solid #fac52b; border-radius: 9px; box-shadow: 0 0 0 3px #14224a;
   animation: lsn-pulse 1.4s ease-in-out infinite; transition: all .25s ease; pointer-events: none; }
-#lsn-layer .lsn-bubble { position: fixed; max-width: min(320px, 86vw); padding: 12px 16px; border-radius: 14px; background: #fffdf3; color: #1d1d24;
-  font: 600 17px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; box-shadow: 0 8px 28px rgba(0,0,0,.45); transition: top .25s ease, left .25s ease; pointer-events: none; }
-#lsn-layer .lsn-bubble::before { content: '👉 '; }
-#lsn-layer .lsn-bubble.done::before { content: '✅ '; }
+#lsn-layer .lsn-bubble { position: fixed; max-width: min(320px, 86vw); padding: 12px 16px; border-radius: 12px; background: #fff; color: #14224a;
+  font: 700 18px/1.35 "Bricolage Grotesque", system-ui, sans-serif; box-shadow: 0 8px 24px rgba(20,34,74,.35); transition: top .25s ease, left .25s ease; pointer-events: none; }
+#lsn-layer .lsn-bubble.done { background: #187a4e; color: #fff; }
 #lsn-layer .lsn-bubble.wiggle { animation: lsn-wiggle .45s ease; }
 @keyframes lsn-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
 @keyframes lsn-wiggle { 0%, 100% { transform: translateX(0); } 20%, 60% { transform: translateX(-8px); } 40%, 80% { transform: translateX(8px); } }

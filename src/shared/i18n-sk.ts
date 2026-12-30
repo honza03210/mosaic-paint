@@ -2760,8 +2760,8 @@ export const SK: Record<string, string> = {
     'Malé úlohy, jeden nástroj po druhom. Žiariaci rámček ukazuje, na čo ťuknúť – stačí ho nasledovať.',
   '← All tasks':
     '← Všetky úlohy',
-  '🔊 Read aloud':
-    '🔊 Prečítať nahlas',
+  'Read aloud':
+    'Prečítať nahlas',
   '↺ Start again':
     '↺ Znova',
   'Well done!':
@@ -2800,4 +2800,10 @@ export const SK: Record<string, string> = {
     'V',
   'Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.':
     'Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady.',
+  'A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.':
+    'Nový vzhľad Kachlíky: v jednoduchom režime a v lekciách sú nástroje, úlohy aj farby farebné glazované kachličky; režim Expert je jeho pokojnejšia verzia – biele panely a jedna modrá.',
+  'Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.':
+    'Jednoduchý režim vektorovej aplikácie: väčšie nástroje, farby v rade pod kresbou na každej obrazovke a vedľa nej len nastavenia vybraného nástroja.',
+  'A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.':
+    'Nová východisková paleta 13 farieb glazúr. Ak ste tú starú nikdy nemenili, nahradí sa; vaše kresby a vlastné palety zostávajú, ako sú.',
 };

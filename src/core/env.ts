@@ -38,7 +38,7 @@ export interface Handle { el: Element; idx: number; x: number; y: number; ctrl?:
 export const state = {
   mode: 'simple',
   tool: 'select',
-  fill: '#e9c46a' as string | null, stroke: '#222222' as string | null, strokeWidth: 2,
+  fill: '#fac52b' as string | null, stroke: '#222222' as string | null, strokeWidth: 2,
   palettes: { [t('My palette')]: [...DEFAULT_PALETTE] } as Record<string, string[]>, paletteName: t('My palette'),
   snap: true, link: true, grid: false, gridSize: 10, border: true, gapPct: 0.4,
   chain: false, sides: 6, ngonMode: 'center', newFill: false,

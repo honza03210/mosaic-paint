@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#27282c">
+<meta name="theme-color" content="#eef1f6">
 <meta name="description" content="Paint mosaics pixel by pixel with your own palette – runs in the browser, works offline.">
 <title>Mosaic Paint – Raster</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -150,14 +150,14 @@
       <h3>Colors</h3>
       <div class="row pal-row">
         <select id="pal-select" title="Your saved palettes (shared with the vector app)"></select>
-        <button id="btn-pal-new" title="New palette">＋</button>
-        <button id="btn-pal-rename" title="Rename this palette">✎</button>
-        <button id="btn-pal-delete" title="Delete this palette">🗑</button>
+        <button id="btn-pal-new" class="icon" title="New palette"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button>
+        <button id="btn-pal-rename" class="icon" title="Rename this palette"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16l.8-3.6L13.500 3.700l2.800 2.800-8.700 8.700zM11.500 5.700l2.800 2.800"/></svg></button>
+        <button id="btn-pal-delete" class="icon" title="Delete this palette"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.500 5.500h13M8 5.500V3.500h4v2M5.500 5.500l.7 11h7.600l.7-11M8.500 8.500v5M11.500 8.500v5"/></svg></button>
       </div>
       <div class="active-colors">
         <div class="ac" title="Paint color – brush, pencil, lines, polygons and the bucket. Click to choose any color"><span>Paint</span><div id="ac-fill" class="acbox"></div></div>
         <div class="ac" title="Outline color – the outline of polygons. Click to choose any color"><span>Outline</span><div id="ac-stroke" class="acbox"></div></div>
-        <button id="btn-swap" title="Swap paint and outline colors (X)">⇄</button>
+        <button id="btn-swap" class="icon" title="Swap paint and outline colors (X)"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.500 3.500L3 7l3.500 3.500M3 7h13M13.500 9.500L17 13l-3.500 3.500M17 13H4"/></svg></button>
         <label class="sw-w" title="Brush, pencil, eraser and line size in pixels ( [ and ] )">Size <input id="opt-size" type="number" min="1" max="500" step="1"></label>
       </div>
       <div id="palette"></div>

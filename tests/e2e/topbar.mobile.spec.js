@@ -17,3 +17,15 @@ for (const url of ['index.html', 'raster.html']) for (const mode of ['simple', '
     await expect(page.locator('body')).toHaveClass(/panel-open/);
   });
 }
+
+test('the lessons page and the quick menu keep inside a phone screen', async ({ page }) => {
+  const out = (sel) => page.evaluate((sel) => [...document.querySelectorAll(sel)].filter(e => e.getClientRects().length && e.getBoundingClientRect().right > innerWidth + 1).map(e => e.id || e.className || e.textContent), sel);
+  await page.goto('learn.html');
+  await expect(page.locator('.card').first()).toBeVisible();
+  expect(await out('body *')).toEqual([]);
+  await page.goto('raster.html');
+  await page.waitForFunction(() => window.RZ && RZ.ready);
+  for (let i = 0; i < 2; i++) await page.touchscreen.tap(220, 400);
+  await expect(page.locator('.qm-card')).toBeVisible();
+  await expect.poll(() => page.evaluate(() => { const c = document.querySelector('.qm-card').getBoundingClientRect(); return [...document.querySelectorAll('.qm-swatch')].filter(e => e.getBoundingClientRect().right > c.right - 4).length; })).toBe(0);
+});

@@ -1381,7 +1381,7 @@
     "Learn the tools": "Nauč se nástroje",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Malé úkoly, jeden nástroj po druhém. Zářící rámeček ukazuje, na co klepnout – stačí ho následovat.",
     "← All tasks": "← Všechny úkoly",
-    "🔊 Read aloud": "🔊 Přečíst nahlas",
+    "Read aloud": "Přečíst nahlas",
     "↺ Start again": "↺ Znovu",
     "Well done!": "Výborně!",
     "All tasks": "Všechny úkoly",
@@ -1400,7 +1400,10 @@
     "Smooth noise": "Vyhladit šum",
     "W": "Š",
     "H": "V",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Zpět, znovu, lupa a tlačítko panelu jsou vždy po ruce: ostatní příkazy jsou v nabídkách Soubor a Exportovat. Lekce ukazují skutečné ikony nástrojů a říkají tlačítkům pravými jmény; doplněny chybějící překlady.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhled Kachlíky: v jednoduchém režimu a v lekcích jsou nástroje, úkoly i barvy barevné glazované kachlíky; režim Expert je jeho klidnější verze – bílé panely a jedna modrá.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorové aplikace: větší nástroje, barvy v řadě pod kresbou na každé obrazovce a vedle ní jen nastavení vybraného nástroje.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová výchozí paleta 13 barev glazur. Pokud jste tu starou nikdy neměnili, nahradí se; vaše kresby a vlastní palety zůstávají, jak jsou."
   };
 
   // src/shared/i18n-de.ts
@@ -2785,7 +2788,7 @@
     "Learn the tools": "Lerne die Werkzeuge",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Kleine Aufgaben, ein Werkzeug nach dem anderen. Ein leuchtender Rahmen zeigt, was du als Nächstes antippst – folge ihm einfach.",
     "← All tasks": "← Alle Aufgaben",
-    "🔊 Read aloud": "🔊 Vorlesen",
+    "Read aloud": "Vorlesen",
     "↺ Start again": "↺ Noch mal",
     "Well done!": "Super gemacht!",
     "All tasks": "Alle Aufgaben",
@@ -2804,7 +2807,10 @@
     "Smooth noise": "Rauschen glätten",
     "W": "B",
     "H": "H",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Rückgängig, Wiederholen, Zoom und der Panel-Knopf sind immer erreichbar: Die übrigen Befehle sind in den Menüs Datei und Exportieren. Die Lektionen zeigen die echten Werkzeugsymbole und nennen die Knöpfe beim Namen; fehlende Übersetzungen ergänzt.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Neues Aussehen „Kachlíky“ (glasierte Kacheln): Im einfachen Modus und in den Lektionen sind Werkzeuge, Aufgaben und Farben bunte Keramikkacheln; der Expertenmodus ist die ruhige Fassung – weiße Flächen und ein Blau.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Einfacher Modus der Vektor-App: größere Werkzeuge, die Farben auf jedem Bildschirm in einer Reihe unter der Zeichnung und daneben nur die Einstellungen des gewählten Werkzeugs.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Eine neue Startpalette mit 13 Glasurfarben. Die alte wird ersetzt, falls Sie sie nie geändert haben; Ihre Zeichnungen und eigenen Paletten bleiben, wie sie sind."
   };
 
   // src/shared/i18n-sk.ts
@@ -4189,7 +4195,7 @@
     "Learn the tools": "Nauč sa nástroje",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Malé úlohy, jeden nástroj po druhom. Žiariaci rámček ukazuje, na čo ťuknúť – stačí ho nasledovať.",
     "← All tasks": "← Všetky úlohy",
-    "🔊 Read aloud": "🔊 Prečítať nahlas",
+    "Read aloud": "Prečítať nahlas",
     "↺ Start again": "↺ Znova",
     "Well done!": "Výborne!",
     "All tasks": "Všetky úlohy",
@@ -4208,7 +4214,10 @@
     "Smooth noise": "Vyhladiť šum",
     "W": "Š",
     "H": "V",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Späť, znova, lupa a tlačidlo panela sú vždy poruke: ostatné príkazy sú v ponukách Súbor a Exportovať. Lekcie ukazujú skutočné ikony nástrojov a volajú tlačidlá pravými menami; doplnené chýbajúce preklady.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nový vzhľad Kachlíky: v jednoduchom režime a v lekciách sú nástroje, úlohy aj farby farebné glazované kachličky; režim Expert je jeho pokojnejšia verzia – biele panely a jedna modrá.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Jednoduchý režim vektorovej aplikácie: väčšie nástroje, farby v rade pod kresbou na každej obrazovke a vedľa nej len nastavenia vybraného nástroja.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nová východisková paleta 13 farieb glazúr. Ak ste tú starú nikdy nemenili, nahradí sa; vaše kresby a vlastné palety zostávajú, ako sú."
   };
 
   // src/shared/i18n-pl.ts
@@ -5593,7 +5602,7 @@
     "Learn the tools": "Poznaj narzędzia",
     "Small tasks, one tool at a time. A glowing frame shows what to tap next – just follow it.": "Małe zadania, jedno narzędzie naraz. Świecąca ramka pokazuje, co stuknąć – po prostu za nią idź.",
     "← All tasks": "← Wszystkie zadania",
-    "🔊 Read aloud": "🔊 Przeczytaj na głos",
+    "Read aloud": "Przeczytaj na głos",
     "↺ Start again": "↺ Od nowa",
     "Well done!": "Brawo!",
     "All tasks": "Wszystkie zadania",
@@ -5612,7 +5621,10 @@
     "Smooth noise": "Wygładź szum",
     "W": "S",
     "H": "W",
-    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia."
+    "Undo, redo, zoom and the panel button are always in reach: the other commands moved into File and Export menus. Lessons show the tools’ own icons and call the buttons by their names; missing translations added.": "Cofnij, ponów, powiększenie i przycisk panelu są zawsze pod ręką: pozostałe polecenia są w menu Plik i Eksportuj. Lekcje pokazują prawdziwe ikony narzędzi i nazywają przyciski po imieniu; uzupełniono brakujące tłumaczenia.",
+    "A new look, Kachlíky (glazed tiles): in Simple mode and the lessons, the tools, tasks and colors are bright ceramic tiles; Expert mode is its calm version – white panels and one blue.": "Nowy wygląd „Kachlíky” (glazurowane kafelki): w trybie prostym i w lekcjach narzędzia, zadania i kolory to barwne kafelki; tryb Ekspert to jego spokojna wersja – białe panele i jeden niebieski.",
+    "Simple mode of the vector app: larger tools, the colors in a row under the drawing on every screen, and only the chosen tool’s settings beside it.": "Tryb prosty aplikacji wektorowej: większe narzędzia, kolory w rzędzie pod rysunkiem na każdym ekranie, a obok tylko ustawienia wybranego narzędzia.",
+    "A new starting palette of 13 glaze colors. If you never changed the old one, it is replaced; your drawings and your own palettes stay as they are.": "Nowa paleta początkowa z 13 kolorami glazury. Jeśli stara nie była zmieniana, zostanie zastąpiona; rysunki i własne palety pozostają bez zmian."
   };
 
   // src/shared/i18n.ts
@@ -5844,17 +5856,17 @@
       setup: (c) => {
         const r = seeded(4);
         picture(c, 600, 400, (x) => {
-          x.fillStyle = "#a8dadc";
+          x.fillStyle = "#6db1ef";
           x.fillRect(0, 0, 600, 140);
-          x.fillStyle = "#8ab17d";
+          x.fillStyle = "#8fc93a";
           x.fillRect(0, 140, 600, 260);
           for (let i = 0; i < 90; i++) {
-            x.fillStyle = ["#f1faee", "#e9c46a", "#f4a261"][i % 3];
+            x.fillStyle = ["#fbf7ec", "#fac52b", "#ef6a1f"][i % 3];
             x.beginPath();
             x.arc(r() * 600, 150 + r() * 245, 3 + r() * 3, 0, 7);
             x.fill();
           }
-          x.fillStyle = "#2a9d8f";
+          x.fillStyle = "#2fa36b";
           x.beginPath();
           x.ellipse(545, 60, 26, 14, -0.4, 0, 7);
           x.fill();
@@ -5900,7 +5912,7 @@
       learned: t("The Brush paints soft lines. Size makes it bigger, and the Soft tip makes it glow at the edges."),
       setup: (c) => {
         picture(c, 500, 300, (x) => {
-          x.fillStyle = "#1d3557";
+          x.fillStyle = "#17307a";
           x.fillRect(0, 0, 500, 300);
           for (const [a, b] of STARS) {
             x.fillStyle = "#8899aa";
@@ -5914,10 +5926,10 @@
       },
       steps: [
         pickTool("brush", t("Tap the Brush.")),
-        { say: t("Tap the yellow color."), at: swatch("#e9c46a"), done: (c) => S(c).fill === "#e9c46a" },
+        { say: t("Tap the yellow color."), at: swatch("#fac52b"), done: (c) => S(c).fill === "#fac52b" },
         { say: t("Choose the Soft tip – it glows at the edges."), at: "#opt-tip", done: (c) => S(c).tip === "soft" },
         sizeAtLeast(30, t("Make the brush big: slide Size to 30 or more.")),
-        { say: t("Paint over the 3 stars."), area: () => around(STARS, 34), done: (c) => STARS.every(([x, y]) => isColor(c, x, y, "#e9c46a", 90)) }
+        { say: t("Paint over the 3 stars."), area: () => around(STARS, 34), done: (c) => STARS.every(([x, y]) => isColor(c, x, y, "#fac52b", 90)) }
       ]
     },
     {
@@ -5933,18 +5945,18 @@
           x.fillRect(0, 0, 13, 13);
           HEART.forEach((row, y) => [...row].forEach((k, i) => {
             if (k === ".") return;
-            x.fillStyle = k === "o" ? "#264653" : "#ffffff";
+            x.fillStyle = k === "o" ? "#14224a" : "#ffffff";
             x.fillRect(i + 1, y + 1, 1, 1);
           }));
         });
         c.RZ.setTool("select");
-        swatch("#264653")(c)?.click();
+        swatch("#14224a")(c)?.click();
       },
       steps: [
         pickTool("pencil", t("Tap the Pencil.")),
-        { say: t("Tap the red color."), at: swatch("#e76f51"), done: (c) => S(c).fill === "#e76f51" },
+        { say: t("Tap the red color."), at: swatch("#d23c26"), done: (c) => S(c).fill === "#d23c26" },
         { say: t("Make the pencil as small as it goes: slide Size all the way left."), at: "#opt-size-range", done: (c) => S(c).size <= 2 },
-        { say: t("Fill the inside of the heart, square by square."), area: () => ({ x: 1, y: 1, w: 11, h: 11 }), done: (c) => share(heartCells("#"), (x, y) => isColor(c, x, y, "#e76f51", 2)) >= 0.9 }
+        { say: t("Fill the inside of the heart, square by square."), area: () => ({ x: 1, y: 1, w: 11, h: 11 }), done: (c) => share(heartCells("#"), (x, y) => isColor(c, x, y, "#d23c26", 2)) >= 0.9 }
       ]
     },
     {
@@ -5956,11 +5968,11 @@
       learned: t("The Eraser takes paint away – where it rubs, the picture becomes see-through (the checkerboard)."),
       setup: (c) => {
         picture(c, 500, 340, (x) => {
-          x.fillStyle = "#f4a261";
+          x.fillStyle = "#ef6a1f";
           x.fillRect(0, 0, 500, 340);
           x.fillStyle = "#7a4b2a";
           x.fillRect(95, 55, 310, 230);
-          x.fillStyle = "#a8dadc";
+          x.fillStyle = "#6db1ef";
           x.fillRect(110, 70, 280, 200);
           x.fillStyle = "#7a4b2a";
           x.fillRect(245, 70, 10, 200);
@@ -5989,7 +6001,7 @@
       learned: t("The color picker takes a color from the picture. (Tip: Alt+click does it with any brush.)"),
       setup: (c) => {
         picture(c, 500, 320, (x) => {
-          x.fillStyle = "#f1faee";
+          x.fillStyle = "#fbf7ec";
           x.fillRect(0, 0, 500, 320);
           x.fillStyle = PURPLE;
           feather(x, 170, 160);
@@ -5997,7 +6009,7 @@
           feather(x, 250, 160);
           x.fill();
           x.fillStyle = "#ffffff";
-          x.strokeStyle = "#264653";
+          x.strokeStyle = "#14224a";
           x.lineWidth = 3;
           feather(x, 330, 160);
           x.fill();
@@ -6047,7 +6059,7 @@
       },
       steps: [
         pickTool("bucket", t("Tap the Paint bucket.")),
-        { say: t("Tap the orange color."), at: swatch("#f4a261"), done: (c) => S(c).fill === "#f4a261" },
+        { say: t("Tap the orange color."), at: swatch("#ef6a1f"), done: (c) => S(c).fill === "#ef6a1f" },
         { say: t("Tap inside the circle, the square and the triangle."), area: () => ({ x: 40, y: 50, w: 440, h: 130 }), done: (c) => [[100, 115], [245, 117], [400, 140]].every(([x, y]) => isColor(c, x, y, S(c).fill, 20)) },
         { say: t("This box is shaded. Slide Tolerance up to 60 or more."), at: "#opt-tolerance", done: (c) => S(c).tolerance >= 60 },
         { say: t("Now tap inside the shaded box – all of it fills."), area: () => ({ x: 120, y: 215, w: 260, h: 100 }), done: (c) => share(grid({ x: 126, y: 221, w: 248, h: 88 }, 6), (x, y) => isColor(c, x, y, S(c).fill, 20)) >= 0.92 }
@@ -6072,9 +6084,9 @@
       learned: t("The Line tool draws straight lines from where you press to where you let go."),
       setup: (c) => {
         picture(c, 500, 320, (x) => {
-          x.fillStyle = "#a8dadc";
+          x.fillStyle = "#6db1ef";
           x.fillRect(0, 0, 500, 180);
-          x.fillStyle = "#8ab17d";
+          x.fillStyle = "#8fc93a";
           x.fillRect(0, 180, 500, 140);
           for (const p of POSTS) {
             dot(x, p, 250);
@@ -6085,7 +6097,7 @@
       },
       steps: [
         pickTool("line", t("Tap the Line tool.")),
-        { say: t("Tap the dark color."), at: swatch("#264653"), done: (c) => S(c).fill === "#264653" },
+        { say: t("Tap the dark color."), at: swatch("#14224a"), done: (c) => S(c).fill === "#14224a" },
         sizeAtLeast(8, t("Make the line thicker: Size 8 or more.")),
         {
           say: t("Draw a line from each bottom dot up to the dot above it."),
@@ -6115,8 +6127,8 @@
         pickTool("ngon", t("Tap the Polygon tool.")),
         { say: t("Tap 6 – a honeycomb cell has 6 sides."), at: '#quick-sides [data-sides="6"]', done: (c) => S(c).sides === 6 },
         { say: t("Turn on Fill – the cells will be full of color."), at: labelOf("#opt-ngon-fill"), done: (c) => S(c).ngonFill },
-        { say: t("Tap the yellow color."), at: swatch("#e9c46a"), done: (c) => S(c).fill === "#e9c46a" },
-        { say: t("Drag from the middle of each cell outwards."), area: () => around(CELLS, 62), done: (c) => CELLS.every(([x, y]) => share([[x, y], ...ring(x, y, 30)], (a, b) => isColor(c, a, b, "#e9c46a", 40)) >= 0.75) }
+        { say: t("Tap the yellow color."), at: swatch("#fac52b"), done: (c) => S(c).fill === "#fac52b" },
+        { say: t("Drag from the middle of each cell outwards."), area: () => around(CELLS, 62), done: (c) => CELLS.every(([x, y]) => share([[x, y], ...ring(x, y, 30)], (a, b) => isColor(c, a, b, "#fac52b", 40)) >= 0.75) }
       ]
     },
     {
@@ -6128,7 +6140,7 @@
       learned: t("The Ellipse tool draws circles and ovals. From center starts in the middle; Fill and Outline decide how it looks."),
       setup: (c) => {
         picture(c, 500, 300, (x) => {
-          x.fillStyle = "#a8dadc";
+          x.fillStyle = "#6db1ef";
           x.fillRect(0, 0, 500, 300);
           for (const [a, b] of CELLS) dashedCircle(x, a, b, 45);
         });
@@ -6145,9 +6157,9 @@
         {
           say: t("Drag from the middle of each bubble to its edge."),
           area: () => around(CELLS, 52),
-          done: (c) => CELLS.every(([x, y]) => isColor(c, x, y, "#a8dadc", 25) && share(ring(x, y, 45, 12), (a, b) => [-9, -5, 0, 5, 9].some((d) => {
+          done: (c) => CELLS.every(([x, y]) => isColor(c, x, y, "#6db1ef", 25) && share(ring(x, y, 45, 12), (a, b) => [-9, -5, 0, 5, 9].some((d) => {
             const q = px(c, a + (a - x) / 45 * d, b + (b - y) / 45 * d);
-            return dist(q.c, rgb("#a8dadc")) > 80;
+            return dist(q.c, rgb("#6db1ef")) > 80;
           })) >= 0.6)
         }
       ]
@@ -6169,12 +6181,12 @@
       },
       steps: [
         pickTool("curve", t("Tap the Curve tool.")),
-        { say: t("Tap the green color."), at: swatch("#2a9d8f"), done: (c) => S(c).fill === "#2a9d8f" },
+        { say: t("Tap the green color."), at: swatch("#2fa36b"), done: (c) => S(c).fill === "#2fa36b" },
         sizeAtLeast(10, t("Make it a fat snake: Size 10 or more.")),
         {
           say: t("Tap the dots one by one from the head to the tail – tap the last one twice to finish."),
           area: () => around(SNAKE, 26),
-          done: (c) => SNAKE.every(([x, y]) => [[0, 0], [5, 0], [-5, 0], [0, 5], [0, -5], [8, 8], [-8, -8], [8, -8], [-8, 8]].some(([a, b]) => isColor(c, x + a, y + b, "#2a9d8f", 40)))
+          done: (c) => SNAKE.every(([x, y]) => [[0, 0], [5, 0], [-5, 0], [0, 5], [0, -5], [8, 8], [-8, -8], [8, -8], [-8, 8]].some(([a, b]) => isColor(c, x + a, y + b, "#2fa36b", 40)))
         }
       ]
     }
@@ -6184,7 +6196,7 @@
   var FISH = { x: 115, y: 110, w: 170, h: 80 };
   var BALLOON = { cx: 140, cy: 125, rx: 45, ry: 55 };
   var drawCat = (x) => {
-    x.fillStyle = "#f4a261";
+    x.fillStyle = "#ef6a1f";
     x.beginPath();
     x.arc(110, 150, 45, 0, 7);
     x.fill();
@@ -6214,9 +6226,9 @@
       learned: t("Select a part of the picture with a box, drag it somewhere else, then Place it."),
       setup: (c) => {
         picture(c, 500, 300, (x) => {
-          x.fillStyle = "#f1faee";
+          x.fillStyle = "#fbf7ec";
           x.fillRect(0, 0, 500, 300);
-          x.fillStyle = "#e76f51";
+          x.fillStyle = "#d23c26";
           x.beginPath();
           x.ellipse(CUSHION.cx, CUSHION.cy, CUSHION.rx, CUSHION.ry, 0, 0, 7);
           x.fill();
@@ -6233,7 +6245,7 @@
           // (or already put down there)
           done: (c) => {
             const m = floatCentre(c);
-            return m ? Math.abs(m.x - CUSHION.cx) < CUSHION.rx && Math.abs(m.y - (CUSHION.cy - 30)) < 60 : isColor(c, CUSHION.cx, CUSHION.cy - 30, "#f4a261", 30);
+            return m ? Math.abs(m.x - CUSHION.cx) < CUSHION.rx && Math.abs(m.y - (CUSHION.cy - 30)) < 60 : isColor(c, CUSHION.cx, CUSHION.cy - 30, "#ef6a1f", 30);
           }
         },
         { say: t("Tap Place – the cat lies down."), at: "#sa-finish", done: (c) => !S(c).floating }
@@ -6248,9 +6260,9 @@
       learned: t("A selection can be flipped, and turned with the round knob above it."),
       setup: (c) => {
         picture(c, 500, 300, (x) => {
-          x.fillStyle = "#457b9d";
+          x.fillStyle = "#1f57c3";
           x.fillRect(0, 0, 500, 300);
-          x.fillStyle = "#f4a261";
+          x.fillStyle = "#ef6a1f";
           x.beginPath();
           x.ellipse(210, 150, 62, 32, 0, 0, 7);
           x.fill();
@@ -6294,15 +6306,15 @@
       learned: t("The Lasso selects any shape you draw around. Duplicate leaves a copy and gives you a new one to move."),
       setup: (c) => {
         picture(c, 500, 320, (x) => {
-          x.fillStyle = "#a8dadc";
+          x.fillStyle = "#6db1ef";
           x.fillRect(0, 0, 500, 320);
-          x.strokeStyle = "#264653";
+          x.strokeStyle = "#14224a";
           x.lineWidth = 2;
           x.beginPath();
           x.moveTo(140, 180);
           x.quadraticCurveTo(130, 230, 145, 285);
           x.stroke();
-          x.fillStyle = "#e76f51";
+          x.fillStyle = "#d23c26";
           x.beginPath();
           x.ellipse(BALLOON.cx, BALLOON.cy, BALLOON.rx, BALLOON.ry, 0, 0, 7);
           x.fill();
@@ -6327,7 +6339,7 @@
           if (m && m.x > 260) c.mem.to = m;
           return !!m && m.x > 260;
         } },
-        { say: t("Tap Place."), at: "#sa-finish", done: (c) => !S(c).floating && !!c.mem.to && isColor(c, c.mem.to.x, c.mem.to.y, "#e76f51", 40) }
+        { say: t("Tap Place."), at: "#sa-finish", done: (c) => !S(c).floating && !!c.mem.to && isColor(c, c.mem.to.x, c.mem.to.y, "#d23c26", 40) }
       ]
     },
     {
@@ -6339,13 +6351,13 @@
       learned: t("The Wand selects everything of one color with a single tap. Clear empties the selection."),
       setup: (c) => {
         picture(c, 500, 320, (x) => {
-          x.fillStyle = "#a8dadc";
+          x.fillStyle = "#6db1ef";
           x.fillRect(0, 0, 500, 320);
-          x.fillStyle = "#8ab17d";
+          x.fillStyle = "#8fc93a";
           x.beginPath();
           x.ellipse(250, 330, 330, 150, 0, 0, 7);
           x.fill();
-          x.fillStyle = "#264653";
+          x.fillStyle = "#14224a";
           x.fillRect(360, 150, 50, 50);
           x.beginPath();
           x.moveTo(350, 150);
@@ -6364,8 +6376,8 @@
         } },
         { say: t("Tap Clear – the sky disappears."), at: "#btn-sel-del", done: (c) => c.RZ.alphaAt(30, 30) < 10 },
         pickTool("bucket", t("Now take the Paint bucket.")),
-        { say: t("Tap the orange color."), at: swatch("#f4a261"), done: (c) => S(c).fill === "#f4a261" },
-        { say: t("Tap the empty sky – a sunset!"), area: () => ({ x: 0, y: 0, w: 500, h: 170 }), done: (c) => isColor(c, 30, 30, "#f4a261", 20) && isColor(c, 470, 40, "#f4a261", 20) }
+        { say: t("Tap the orange color."), at: swatch("#ef6a1f"), done: (c) => S(c).fill === "#ef6a1f" },
+        { say: t("Tap the empty sky – a sunset!"), area: () => ({ x: 0, y: 0, w: 500, h: 170 }), done: (c) => isColor(c, 30, 30, "#ef6a1f", 20) && isColor(c, 470, 40, "#ef6a1f", 20) }
       ]
     }
   ];
@@ -6381,11 +6393,11 @@
       learned: t("The Text tool writes words in any size and font – with an outline, a shadow or bent in a curve."),
       setup: (c) => {
         picture(c, 500, 320, (x) => {
-          x.fillStyle = "#f1faee";
+          x.fillStyle = "#fbf7ec";
           x.fillRect(0, 0, 500, 320);
-          x.fillStyle = "#2a9d8f";
+          x.fillStyle = "#2fa36b";
           x.fillRect(BANNER.x, BANNER.y, BANNER.w, BANNER.h);
-          x.fillStyle = "#e9c46a";
+          x.fillStyle = "#fac52b";
           for (let i = 0; i < 6; i++) {
             x.beginPath();
             x.arc(80 + i * 68, 230, 22, 0, 7);
@@ -6439,7 +6451,7 @@
       learned: t("Clone paints with a copy of another part of the picture: first tap where to copy from, then paint."),
       setup: (c) => {
         picture(c, 500, 320, (x) => {
-          x.fillStyle = "#f1faee";
+          x.fillStyle = "#fbf7ec";
           x.fillRect(0, 0, 500, 320);
           x.fillStyle = "#7a4b2a";
           for (const p of [140, 360]) {
@@ -6450,20 +6462,20 @@
             x.lineTo(p - 32, 300);
             x.fill();
           }
-          x.strokeStyle = "#2a9d8f";
+          x.strokeStyle = "#2fa36b";
           x.lineWidth = 6;
           x.beginPath();
           x.moveTo(140, 230);
           x.lineTo(140, 150);
           x.stroke();
-          x.fillStyle = "#e76f51";
+          x.fillStyle = "#d23c26";
           for (let i = 0; i < 6; i++) {
             const a = i * Math.PI / 3;
             x.beginPath();
             x.arc(FLOWER.cx + 26 * Math.cos(a), FLOWER.cy + 26 * Math.sin(a), 17, 0, 7);
             x.fill();
           }
-          x.fillStyle = "#e9c46a";
+          x.fillStyle = "#fac52b";
           x.beginPath();
           x.arc(FLOWER.cx, FLOWER.cy, 14, 0, 7);
           x.fill();
@@ -6481,7 +6493,7 @@
         {
           say: t("Start in the middle of the dashed circle, then paint all over it – a twin flower grows!"),
           area: () => ({ x: 300, y: 80, w: 120, h: 120 }),
-          done: (c) => share(grid({ x: 318, y: 98, w: 84, h: 84 }, 6), (x, y) => isColor(c, x, y, "#e76f51", 50) || isColor(c, x, y, "#e9c46a", 50)) >= 0.35
+          done: (c) => share(grid({ x: 318, y: 98, w: 84, h: 84 }, 6), (x, y) => isColor(c, x, y, "#d23c26", 50) || isColor(c, x, y, "#fac52b", 50)) >= 0.35
         }
       ]
     },
@@ -6494,13 +6506,13 @@
       learned: t("Heal copies a clean part and blends it in, so spots and scratches disappear."),
       setup: (c) => {
         picture(c, 500, 320, (x) => {
-          x.fillStyle = "#f1faee";
+          x.fillStyle = "#fbf7ec";
           x.fillRect(0, 0, 500, 320);
           x.fillStyle = "#d94b3a";
           x.beginPath();
           x.arc(APPLE.cx, APPLE.cy, APPLE.r, 0, 7);
           x.fill();
-          x.strokeStyle = "#2a9d8f";
+          x.strokeStyle = "#2fa36b";
           x.lineWidth = 8;
           x.beginPath();
           x.moveTo(250, 60);
@@ -6541,7 +6553,7 @@
       learned: t("Remove fills what you paint over from the picture around it – things vanish."),
       setup: (c) => {
         picture(c, 500, 320, (x) => {
-          x.fillStyle = "#457b9d";
+          x.fillStyle = "#1f57c3";
           x.fillRect(0, 0, 500, 110);
           x.fillStyle = SAND;
           x.fillRect(0, 110, 500, 210);
@@ -6573,12 +6585,12 @@
       setup: (c) => {
         picture(c, 500, 320, (x) => {
           const g = x.createLinearGradient(0, 0, 500, 320);
-          g.addColorStop(0, "#2a9d8f");
-          g.addColorStop(1, "#264653");
+          g.addColorStop(0, "#2fa36b");
+          g.addColorStop(1, "#14224a");
           x.fillStyle = g;
           x.fillRect(0, 0, 500, 320);
           noisy(x, 500, 320, 3);
-          x.fillStyle = "#e9c46a";
+          x.fillStyle = "#fac52b";
           x.beginPath();
           STAR.forEach(([a, b], i) => i ? x.lineTo(a, b) : x.moveTo(a, b));
           x.closePath();
@@ -6622,7 +6634,7 @@
       setup: (c) => {
         picture(c, 500, 320, (x) => {
           for (let y = 0; y < 320; y += 16) {
-            x.fillStyle = y / 16 % 2 ? "#a8dadc" : "#457b9d";
+            x.fillStyle = y / 16 % 2 ? "#6db1ef" : "#1f57c3";
             x.fillRect(0, y, 500, 16);
           }
           dashedCircle(x, 250, 160, 90);
@@ -6648,14 +6660,13 @@
   var CSS = `
 #lsn-layer { position: fixed; inset: 0; margin: 0; padding: 0; border: 0; width: 100vw; height: 100vh; max-width: none; max-height: none;
   background: none; overflow: visible; pointer-events: none; z-index: 2147483000; }
-#lsn-layer .lsn-shade { position: fixed; background: rgba(10, 12, 20, .62); pointer-events: auto; transition: background .25s ease; }
-#lsn-layer.open .lsn-shade { pointer-events: none; background: rgba(10, 12, 20, .18); }
-#lsn-layer .lsn-ring { position: fixed; border: 3px solid #ffd23f; border-radius: 10px; box-shadow: 0 0 0 4px rgba(255,210,63,.35), 0 0 24px rgba(255,210,63,.6);
+#lsn-layer .lsn-shade { position: fixed; background: rgba(20, 34, 74, .6); pointer-events: auto; transition: background .25s ease; }
+#lsn-layer.open .lsn-shade { pointer-events: none; background: rgba(20, 34, 74, .16); }
+#lsn-layer .lsn-ring { position: fixed; border: 4px solid #fac52b; border-radius: 9px; box-shadow: 0 0 0 3px #14224a;
   animation: lsn-pulse 1.4s ease-in-out infinite; transition: all .25s ease; pointer-events: none; }
-#lsn-layer .lsn-bubble { position: fixed; max-width: min(320px, 86vw); padding: 12px 16px; border-radius: 14px; background: #fffdf3; color: #1d1d24;
-  font: 600 17px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; box-shadow: 0 8px 28px rgba(0,0,0,.45); transition: top .25s ease, left .25s ease; pointer-events: none; }
-#lsn-layer .lsn-bubble::before { content: '👉 '; }
-#lsn-layer .lsn-bubble.done::before { content: '✅ '; }
+#lsn-layer .lsn-bubble { position: fixed; max-width: min(320px, 86vw); padding: 12px 16px; border-radius: 12px; background: #fff; color: #14224a;
+  font: 700 18px/1.35 "Bricolage Grotesque", system-ui, sans-serif; box-shadow: 0 8px 24px rgba(20,34,74,.35); transition: top .25s ease, left .25s ease; pointer-events: none; }
+#lsn-layer .lsn-bubble.done { background: #187a4e; color: #fff; }
 #lsn-layer .lsn-bubble.wiggle { animation: lsn-wiggle .45s ease; }
 @keyframes lsn-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
 @keyframes lsn-wiggle { 0%, 100% { transform: translateX(0); } 20%, 60% { transform: translateX(-8px); } 40%, 80% { transform: translateX(8px); } }
@@ -6828,12 +6839,12 @@
     const next = TASKS.find((k) => !have.has(k.id));
     UNITS.forEach((name, i) => {
       const sec = document.createElement("section");
-      sec.className = "unit";
-      sec.innerHTML = `<h2><span class="unit-n">${i + 1}</span> ${name}</h2><div class="cards"></div>`;
+      sec.className = "unit u" + (i + 1);
+      sec.innerHTML = `<h2>${name}</h2><div class="cards"></div>`;
       for (const task of TASKS.filter((k) => k.unit === i + 1)) {
         const b = document.createElement("button");
         b.className = "card" + (have.has(task.id) ? " done" : "") + (task === next ? " next" : "");
-        b.innerHTML = `<span class="card-icon" aria-hidden="true"></span><span class="card-title"></span><span class="card-star" aria-hidden="true">${have.has(task.id) ? "⭐" : "☆"}</span>`;
+        b.innerHTML = `<span class="card-icon" aria-hidden="true"></span><span class="card-title"></span><span class="card-star" aria-hidden="true">${have.has(task.id) ? "★" : ""}</span>`;
         b.querySelector(".card-title").textContent = task.title;
         void icons.then((of) => {
           const svg = of(task.tool);
@@ -6847,7 +6858,7 @@
     });
     const n = have.size;
     $("#progress").textContent = t("{n} of {m} tasks done", { n, m: TASKS.length });
-    $("#progress-bar").value = n / TASKS.length;
+    $("#progress-tiles").innerHTML = TASKS.map((k) => `<i class="u${k.unit}${have.has(k.id) ? " on" : ""}"></i>`).join("");
   }
   var light = null;
   var running = null;

@@ -20,7 +20,7 @@ test('the sign spells the word in the letters it knows', () => {
     assert.match(svg, new RegExp(`width="${cols * 6}mm" height="66mm"`));
   }
   // H: 7 + 7 + 3 dark tiles
-  assert.equal((Ex.signSvg('H', 'Sign').match(/fill="#264653"/g) || []).length, 17);
+  assert.equal((Ex.signSvg('H', 'Sign').match(/fill="#14224a"/g) || []).length, 17);
 });
 
 test('the heart and the sunset are images of their colors', () => {

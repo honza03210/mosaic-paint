@@ -251,14 +251,14 @@ export function render(): void {
     vctx.setLineDash([]);
     vctx.beginPath();
     vctx.arc(at.x, at.y, g, 0, Math.PI * 2);
-    vctx.fillStyle = cs.live ? 'rgba(43,140,255,.12)' : 'rgba(43,140,255,.28)';
+    vctx.fillStyle = cs.live ? 'rgba(31,87,195,.12)' : 'rgba(31,87,195,.28)';
     vctx.fill();
     vctx.moveTo(at.x - g * 0.55, at.y);
     vctx.lineTo(at.x + g * 0.55, at.y);
     vctx.moveTo(at.x, at.y - g * 0.55);
     vctx.lineTo(at.x, at.y + g * 0.55);
     vctx.lineWidth = 2 / k;
-    vctx.strokeStyle = '#2b8cff';
+    vctx.strokeStyle = '#1f57c3';
     vctx.stroke();
   }
   if (c && ['brush', 'pencil', 'eraser', 'clone', 'heal', 'blur', 'noise'].includes(state.tool) && !state.space) {

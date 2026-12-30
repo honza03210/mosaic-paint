@@ -21,7 +21,7 @@ ${tiles.map(([x, y, s, c]) => `<rect x="${n(x)}" y="${n(y)}" width="${n(s)}" hei
 
 /** A 100 mm coaster: 10 × 10 tiles in rings of color around the middle. */
 export function coasterSvg(paletteName: string): string {
-  const rings = ['#e76f51', '#f4a261', '#e9c46a', '#2a9d8f', '#264653'], tiles: [number, number, number, string][] = [];
+  const rings = ['#d23c26', '#ef6a1f', '#fac52b', '#2fa36b', '#14224a'], tiles: [number, number, number, string][] = [];
   for (let j = 0; j < 10; j++) for (let i = 0; i < 10; i++) {
     const ring = Math.floor(Math.max(Math.abs(i - 4.5), Math.abs(j - 4.5)));
     tiles.push([i * 10 + 0.75, j * 10 + 0.75, 8.5, rings[ring]]);
@@ -49,9 +49,9 @@ export function signSvg(word: string, paletteName: string): string {
   const letters = [...word.toUpperCase()].filter(c => FONT[c]), pitch = 6, cols = letters.length * 6 + 3, rows = 11;
   const tiles: [number, number, number, string][] = [];
   for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
-    let color = r === 0 || c === 0 || r === rows - 1 || c === cols - 1 ? '#e76f51' : '#f1e3c6';
+    let color = r === 0 || c === 0 || r === rows - 1 || c === cols - 1 ? '#d23c26' : '#f1e3c6';
     const li = Math.floor((c - 2) / 6), lc = (c - 2) % 6, lr = r - 2;
-    if (lr >= 0 && lr < 7 && li >= 0 && li < letters.length && lc < 5 && FONT[letters[li]][lr][lc] === '#') color = '#264653';
+    if (lr >= 0 && lr < 7 && li >= 0 && li < letters.length && lc < 5 && FONT[letters[li]][lr][lc] === '#') color = '#14224a';
     tiles.push([c * pitch + 0.5, r * pitch + 0.5, pitch - 1, color]);
   }
   return tileSvg(cols * pitch, rows * pitch, tiles, paletteName);
