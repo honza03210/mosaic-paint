@@ -33,7 +33,7 @@ const HINTS: Record<string, string> = {
   pan: t('Drag to pan · mouse wheel zooms'),
 };
 /** A tool that Simple mode doesn't have (its key does nothing there; a lesson shows the ones it teaches). */
-const hidden = (tool: string) => state.mode === 'simple' && !LESSON && !!$(`#tools [data-tool="${tool}"]`)?.classList.contains('expert');
+const hidden = (tool: string) => state.mode === 'simple' && !!$(`#tools [data-tool="${tool}"]`)?.matches('.expert:not(.lsn-show)');
 /** The hint in the status bar; Simple mode: only what the tool does, not its keys. */
 function showHint(): void { $('#st-hint').textContent = state.mode === 'simple' ? HINTS[state.tool].split(' · ')[0] : HINTS[state.tool]; }
 export function setTool(tool: string): void {

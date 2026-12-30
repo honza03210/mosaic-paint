@@ -3,7 +3,7 @@
    ("most of the star is yellow" is done). The texts are short – one instruction at a time. */
 import { t } from '../shared/i18n.ts';
 import type { Box, Ctx, Task } from './types.ts';
-import { picture, dashedCircle, dashedPath, dot, swatch, clicks, isColor, px, dist, rgb, share, ring, grid, around, seeded, type RGB } from './helpers.ts';
+import { setCheck, picture, dashedCircle, dashedPath, dot, swatch, clicks, isColor, px, dist, rgb, share, ring, grid, around, seeded, type RGB } from './helpers.ts';
 
 const S = (c: Ctx) => c.RZ.state;
 const tool = (id: string) => `#tools [data-tool="${id}"]`;
@@ -19,8 +19,6 @@ const origAt = (c: Ctx, x: number, y: number): RGB => {
 };
 const changed = (c: Ctx, x: number, y: number, by = 30) => dist(px(c, x, y).c, origAt(c, x, y)) > by;
 const sizeAtLeast = (n: number, say: string) => ({ say, at: '#opt-size-range', done: (c: Ctx) => S(c).size >= n });
-/** Sets an option to a starting value by using its control (so the panel shows it too). */
-function setCheck(c: Ctx, sel: string, on: boolean): void { const i = c.d.querySelector<HTMLInputElement>(sel); if (i && i.checked !== on) i.click(); }
 const labelOf = (sel: string) => (c: Ctx) => c.d.querySelector(sel)?.closest('label') || c.d.querySelector(sel);
 const insideBox = (b: Box, x: number, y: number) => x >= b.x && y >= b.y && x <= b.x + b.w && y <= b.y + b.h;
 const selCovers = (c: Ctx, b: Box) => { const s = S(c).sel; return !!s && s.x <= b.x && s.y <= b.y && s.x + s.w >= b.x + b.w && s.y + s.h >= b.y + b.h; };

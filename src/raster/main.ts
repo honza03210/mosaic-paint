@@ -10,6 +10,7 @@ import { state, rt, loadPrefs, on } from './state.ts';
 import { stage, doc, dctx, getImage, toDoc, fitView, flat, layers, knobAt, pieceCorners } from './canvas.ts';
 import { resetHistory, afterChange, updateTitle, startAutosave, loadAutosave, commit } from './history.ts';
 import { renderPalette, renderPaletteSelect, setFill } from './palette.ts';
+import { LESSON } from '../shared/lesson-mode.ts';
 import { initKidColors } from '../shared/kid-colors.ts';
 import { selectionChanged, pasteImage } from './select.ts';
 import { setTool, setMode } from './tools.ts';
@@ -56,6 +57,7 @@ initHistoryUI({
 }, document.querySelector('#btn-history'));
 initShell(stage);
 renderPaletteSelect();
+if (LESSON) document.body.classList.add('lesson');
 setMode(state.mode);
 setTool(state.tool);
 // a new image starts white
@@ -82,7 +84,7 @@ const RZ = {
     const r = (document.querySelector('#view') as HTMLElement).getBoundingClientRect(), v = state.view;
     return { x: (x - v.x) * v.s + r.left, y: (y - v.y) * v.s + r.top };
   },
-  toDoc, setTool, setMode, commit, fitView, selectionChanged, pasteImage, printPage, vectorSVG,
+  flat, toDoc, setTool, setMode, commit, fitView, selectionChanged, pasteImage, printPage, vectorSVG,
   /** for the lessons (learn.html): a starting picture (a fresh history), the rotate knob and the selection's corners */
   loadPicture: (c: HTMLCanvasElement, name = 'lesson.png') => loadCanvas(c, name), knobAt, pieceCorners,
   /** Replaces the image with a blank one of the given size and color (null = transparent). */

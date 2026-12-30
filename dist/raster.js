@@ -1420,7 +1420,43 @@
     "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Vlevo si vyber nástroj a pod obrázkem barvu. Chybička? Šipka nahoře ji vrátí zpět.",
     "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Tohle tlačítko promění obrázek v dlaždice. Na prázdné stránce si nejdřív řekne o fotku.",
     "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Jednoduchý režim rastrové aplikace je teď opravdu jednoduchý: osm nástrojů s popiskem, barvy pod obrázkem a nahoře Vytvořit mozaiku (na prázdné stránce si řekne o fotku). Všechno ostatní je v režimu Expert – a v lekcích, které ukážou nástroj, který učí.",
-    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Míchání barev v jednoduchém režimu funguje i prstem: klepněte na Míchat v řadě barev a pak na barvy, které chcete."
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Míchání barev v jednoduchém režimu funguje i prstem: klepněte na Míchat v řadě barev a pak na barvy, které chcete.",
+    "The picture to match": "Obrázek, který napodobuješ",
+    "Make this picture": "Udělej tenhle obrázek",
+    "Show it bigger": "Ukázat větší",
+    "Show me a hint": "Napověz mi",
+    "I’m done": "Mám hotovo",
+    "The picture": "Obrázek",
+    "Yours": "Tvůj",
+    "Keep painting": "Malovat dál",
+    "Match it": "Namaluj to stejně",
+    "Copy the picture as well as you can. Any tool will do.": "Napodob obrázek, jak nejlíp umíš. Můžeš použít kterýkoli nástroj.",
+    "{n} of 3 stars": "{n} ze 3 hvězdiček",
+    "Look here: something is missing.": "Podívej se sem: něco tu chybí.",
+    "Look here: this isn’t in the picture.": "Podívej se sem: tohle na obrázku není.",
+    "Look here: another color belongs here.": "Podívej se sem: patří sem jiná barva.",
+    "It matches! Tap “I’m done”.": "Je to stejné! Klepni na „Mám hotovo“.",
+    "A good start!": "Dobrý začátek!",
+    "Nice!": "Pěkné!",
+    "Very close!": "Skoro stejné!",
+    "It matches!": "Je to stejné!",
+    "Your picture looks just like it.": "Tvůj obrázek vypadá úplně stejně.",
+    "Want to get closer? Keep painting – a hint shows you where.": "Chceš se přiblížit ještě víc? Maluj dál – nápověda ti ukáže kde.",
+    "Flag": "Vlajka",
+    "Balloons": "Balónky",
+    "Flower": "Kytka",
+    "Sailing boat": "Plachetnice",
+    "Toadstool": "Muchomůrka",
+    "Mosaic fish": "Mozaiková ryba",
+    "Fill each part of the flag with its color.": "Vybarvi každou část vlajky její barvou.",
+    "Draw three balloons with Circles, then a string for each with Line.": "Nakresli tři balónky nástrojem Kruhy a ke každému provázek nástrojem Čára.",
+    "Make a flower from hexagons with Shapes: start in a dot and drag outwards.": "Slož kytku ze šestiúhelníků nástrojem Tvary: začni v tečce a táhni ven.",
+    "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Nejdřív vybarvi nebe a moře. Pak přidej slunce, plachtu a loď.",
+    "Color the toadstool with the Pencil, square by square. The dots stay white.": "Vybarvi muchomůrku nástrojem Tužka, čtvereček po čtverečku. Tečky zůstanou bílé.",
+    "Lay a fish from tiles: fill them one by one with the Bucket.": "Slož rybu z dlaždic: vybarvuj je jednu po druhé nástrojem Kbelík.",
+    "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Novinka na stránce s lekcemi: Namaluj to stejně – šest obrázků k napodobení, od vlajky po mozaikovou rybu. Nápověda ukáže, kde se váš liší nejvíc, a až tři hvězdičky řeknou, jak blízko jste.",
+    "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.": "Lekce jsou klidnější: během lekce editor ukazuje jen to, co je potřeba ke kreslení – žádné soubory, režimy ani jazyky, ke kterým by se dalo zatoulat.",
+    "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card.": "Opraveno: v jednoduchém režimu rastrové aplikace řada barev označí vybranou barvu a ukáže přidané barvy; „Všechny úkoly“ zavře závěrečnou kartu lekce."
   };
 
   // src/shared/i18n-de.ts
@@ -2844,7 +2880,43 @@
     "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Wähle links ein Werkzeug und unter dem Bild eine Farbe. Vertan? Der Pfeil oben macht es rückgängig.",
     "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Dieser Knopf macht aus deinem Bild Fliesen. Bei leerer Seite fragt er zuerst nach einem Foto.",
     "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Der einfache Modus der Raster-App ist jetzt wirklich einfach: acht beschriftete Werkzeuge, die Farben unter dem Bild und oben „Mosaik erstellen“ (bei leerer Seite fragt es nach einem Foto). Alles andere ist im Expertenmodus – und in den Lektionen, die das Werkzeug zeigen, um das es geht.",
-    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Farben mischen geht im einfachen Modus jetzt mit dem Finger: In der Farbreihe auf Mischen tippen, dann auf die gewünschten Farben."
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Farben mischen geht im einfachen Modus jetzt mit dem Finger: In der Farbreihe auf Mischen tippen, dann auf die gewünschten Farben.",
+    "The picture to match": "Das Bild zum Nachmalen",
+    "Make this picture": "Mach dieses Bild nach",
+    "Show it bigger": "Größer zeigen",
+    "Show me a hint": "Gib mir einen Tipp",
+    "I’m done": "Ich bin fertig",
+    "The picture": "Das Bild",
+    "Yours": "Deins",
+    "Keep painting": "Weitermalen",
+    "Match it": "Mal es nach",
+    "Copy the picture as well as you can. Any tool will do.": "Mal das Bild so gut nach, wie du kannst. Jedes Werkzeug ist erlaubt.",
+    "{n} of 3 stars": "{n} von 3 Sternen",
+    "Look here: something is missing.": "Schau hier: Da fehlt etwas.",
+    "Look here: this isn’t in the picture.": "Schau hier: Das ist nicht auf dem Bild.",
+    "Look here: another color belongs here.": "Schau hier: Da gehört eine andere Farbe hin.",
+    "It matches! Tap “I’m done”.": "Es passt! Tippe auf „Ich bin fertig“.",
+    "A good start!": "Ein guter Anfang!",
+    "Nice!": "Schön!",
+    "Very close!": "Ganz nah dran!",
+    "It matches!": "Es passt!",
+    "Your picture looks just like it.": "Dein Bild sieht genauso aus.",
+    "Want to get closer? Keep painting – a hint shows you where.": "Willst du noch näher heran? Mal weiter – ein Tipp zeigt dir, wo.",
+    "Flag": "Flagge",
+    "Balloons": "Luftballons",
+    "Flower": "Blume",
+    "Sailing boat": "Segelboot",
+    "Toadstool": "Fliegenpilz",
+    "Mosaic fish": "Mosaikfisch",
+    "Fill each part of the flag with its color.": "Fülle jeden Teil der Flagge mit seiner Farbe.",
+    "Draw three balloons with Circles, then a string for each with Line.": "Zeichne drei Ballons mit Kreise und dann mit Linie an jeden eine Schnur.",
+    "Make a flower from hexagons with Shapes: start in a dot and drag outwards.": "Mach mit Formen eine Blume aus Sechsecken: Beginne in einem Punkt und zieh nach außen.",
+    "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Fülle zuerst Himmel und Meer. Dann kommen Sonne, Segel und Boot dazu.",
+    "Color the toadstool with the Pencil, square by square. The dots stay white.": "Male den Fliegenpilz mit dem Stift aus, Kästchen für Kästchen. Die Punkte bleiben weiß.",
+    "Lay a fish from tiles: fill them one by one with the Bucket.": "Leg einen Fisch aus Fliesen: Fülle sie eine nach der anderen mit dem Farbeimer.",
+    "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Neu auf der Lektionen-Seite: Mal es nach – sechs Bilder zum Nachmalen, von der Flagge bis zum Mosaikfisch. Ein Tipp zeigt, wo deins am meisten abweicht, und bis zu drei Sterne sagen, wie nah du dran bist.",
+    "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.": "Die Lektionen sind ruhiger: Während einer Lektion zeigt der Editor nur, was man zum Zeichnen braucht – keine Dateien, Modi oder Sprachen, die ablenken.",
+    "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card.": "Behoben: Im einfachen Modus der Raster-App markiert die Farbreihe die gewählte Farbe und zeigt hinzugefügte Farben; „Alle Aufgaben“ schließt die Abschlusskarte einer Lektion."
   };
 
   // src/shared/i18n-sk.ts
@@ -4268,7 +4340,43 @@
     "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Vľavo si vyber nástroj a pod obrázkom farbu. Chybička? Šípka hore ju vráti späť.",
     "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Toto tlačidlo premení obrázok na dlaždice. Na prázdnej stránke si najprv vypýta fotku.",
     "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Jednoduchý režim rastrovej aplikácie je teraz naozaj jednoduchý: osem nástrojov s popisom, farby pod obrázkom a hore Vytvoriť mozaiku (na prázdnej stránke si vypýta fotku). Všetko ostatné je v režime Expert – a v lekciách, ktoré ukážu nástroj, ktorý učia.",
-    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Miešanie farieb v jednoduchom režime funguje aj prstom: ťuknite na Miešať v rade farieb a potom na farby, ktoré chcete."
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Miešanie farieb v jednoduchom režime funguje aj prstom: ťuknite na Miešať v rade farieb a potom na farby, ktoré chcete.",
+    "The picture to match": "Obrázok, ktorý napodobňuješ",
+    "Make this picture": "Urob tento obrázok",
+    "Show it bigger": "Ukázať väčší",
+    "Show me a hint": "Poraď mi",
+    "I’m done": "Mám hotovo",
+    "The picture": "Obrázok",
+    "Yours": "Tvoj",
+    "Keep painting": "Maľovať ďalej",
+    "Match it": "Namaľuj to rovnako",
+    "Copy the picture as well as you can. Any tool will do.": "Napodobni obrázok, ako najlepšie vieš. Môžeš použiť ktorýkoľvek nástroj.",
+    "{n} of 3 stars": "{n} z 3 hviezdičiek",
+    "Look here: something is missing.": "Pozri sa sem: niečo tu chýba.",
+    "Look here: this isn’t in the picture.": "Pozri sa sem: toto na obrázku nie je.",
+    "Look here: another color belongs here.": "Pozri sa sem: patrí sem iná farba.",
+    "It matches! Tap “I’m done”.": "Je to rovnaké! Ťukni na „Mám hotovo“.",
+    "A good start!": "Dobrý začiatok!",
+    "Nice!": "Pekné!",
+    "Very close!": "Skoro rovnaké!",
+    "It matches!": "Je to rovnaké!",
+    "Your picture looks just like it.": "Tvoj obrázok vyzerá úplne rovnako.",
+    "Want to get closer? Keep painting – a hint shows you where.": "Chceš sa priblížiť ešte viac? Maľuj ďalej – nápoveda ti ukáže kde.",
+    "Flag": "Vlajka",
+    "Balloons": "Balóniky",
+    "Flower": "Kvetinka",
+    "Sailing boat": "Plachetnica",
+    "Toadstool": "Muchotrávka",
+    "Mosaic fish": "Mozaiková ryba",
+    "Fill each part of the flag with its color.": "Vyfarbi každú časť vlajky jej farbou.",
+    "Draw three balloons with Circles, then a string for each with Line.": "Nakresli tri balóniky nástrojom Kruhy a ku každému šnúrku nástrojom Čiara.",
+    "Make a flower from hexagons with Shapes: start in a dot and drag outwards.": "Zlož kvetinku zo šesťuholníkov nástrojom Tvary: začni v bodke a ťahaj von.",
+    "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Najprv vyfarbi oblohu a more. Potom pridaj slnko, plachtu a loď.",
+    "Color the toadstool with the Pencil, square by square. The dots stay white.": "Vyfarbi muchotrávku nástrojom Ceruzka, štvorček po štvorčeku. Bodky ostanú biele.",
+    "Lay a fish from tiles: fill them one by one with the Bucket.": "Zlož rybu z dlaždíc: vyfarbuj ich jednu po druhej nástrojom Vedro.",
+    "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Novinka na stránke s lekciami: Namaľuj to rovnako – šesť obrázkov na napodobnenie, od vlajky po mozaikovú rybu. Nápoveda ukáže, kde sa váš líši najviac, a až tri hviezdičky povedia, ako blízko ste.",
+    "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.": "Lekcie sú pokojnejšie: počas lekcie editor ukazuje len to, čo treba na kreslenie – žiadne súbory, režimy ani jazyky, ku ktorým by sa dalo zatúlať.",
+    "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card.": "Opravené: v jednoduchom režime rastrovej aplikácie rad farieb označí vybranú farbu a ukáže pridané farby; „Všetky úlohy“ zavrie záverečnú kartu lekcie."
   };
 
   // src/shared/i18n-pl.ts
@@ -5692,7 +5800,43 @@
     "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Wybierz narzędzie po lewej i kolor pod obrazem. Pomyłka? Strzałka u góry ją cofa.",
     "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Ten przycisk zamienia obraz w płytki. Przy pustej stronie najpierw prosi o zdjęcie.",
     "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Tryb prosty aplikacji rastrowej jest teraz naprawdę prosty: osiem podpisanych narzędzi, kolory pod obrazem i tworzenie mozaiki u góry (przy pustej stronie prosi o zdjęcie). Cała reszta jest w trybie Ekspert – i w lekcjach, które pokazują omawiane narzędzie.",
-    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Mieszanie kolorów w trybie prostym działa palcem: stuknij Mieszaj w rzędzie kolorów, a potem wybrane kolory."
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Mieszanie kolorów w trybie prostym działa palcem: stuknij Mieszaj w rzędzie kolorów, a potem wybrane kolory.",
+    "The picture to match": "Obrazek do odtworzenia",
+    "Make this picture": "Zrób ten obrazek",
+    "Show it bigger": "Pokaż większy",
+    "Show me a hint": "Pokaż podpowiedź",
+    "I’m done": "Gotowe",
+    "The picture": "Obrazek",
+    "Yours": "Twój",
+    "Keep painting": "Maluj dalej",
+    "Match it": "Odtwórz obrazek",
+    "Copy the picture as well as you can. Any tool will do.": "Odtwórz obrazek najlepiej, jak umiesz. Możesz użyć dowolnego narzędzia.",
+    "{n} of 3 stars": "{n} z 3 gwiazdek",
+    "Look here: something is missing.": "Spójrz tutaj: czegoś brakuje.",
+    "Look here: this isn’t in the picture.": "Spójrz tutaj: tego nie ma na obrazku.",
+    "Look here: another color belongs here.": "Spójrz tutaj: tu pasuje inny kolor.",
+    "It matches! Tap “I’m done”.": "Zgadza się! Stuknij „Gotowe”.",
+    "A good start!": "Dobry początek!",
+    "Nice!": "Ładnie!",
+    "Very close!": "Bardzo blisko!",
+    "It matches!": "Zgadza się!",
+    "Your picture looks just like it.": "Twój obrazek wygląda tak samo.",
+    "Want to get closer? Keep painting – a hint shows you where.": "Chcesz być jeszcze bliżej? Maluj dalej – podpowiedź pokaże gdzie.",
+    "Flag": "Flaga",
+    "Balloons": "Balony",
+    "Flower": "Kwiatek",
+    "Sailing boat": "Żaglówka",
+    "Toadstool": "Muchomor",
+    "Mosaic fish": "Ryba z mozaiki",
+    "Fill each part of the flag with its color.": "Wypełnij każdą część flagi jej kolorem.",
+    "Draw three balloons with Circles, then a string for each with Line.": "Narysuj trzy balony narzędziem Koła, a do każdego sznurek narzędziem Linia.",
+    "Make a flower from hexagons with Shapes: start in a dot and drag outwards.": "Ułóż kwiatek z sześciokątów narzędziem Kształty: zacznij w kropce i przeciągnij na zewnątrz.",
+    "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Najpierw wypełnij niebo i morze. Potem dodaj słońce, żagiel i łódkę.",
+    "Color the toadstool with the Pencil, square by square. The dots stay white.": "Pokoloruj muchomora narzędziem Ołówek, kratka po kratce. Kropki zostają białe.",
+    "Lay a fish from tiles: fill them one by one with the Bucket.": "Ułóż rybę z płytek: wypełniaj je po kolei narzędziem Wiadro.",
+    "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Nowość na stronie z lekcjami: Odtwórz obrazek – sześć obrazków do skopiowania, od flagi po rybę z mozaiki. Podpowiedź pokazuje, gdzie twój różni się najbardziej, a do trzech gwiazdek mówi, jak blisko jesteś.",
+    "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.": "Lekcje są spokojniejsze: podczas lekcji edytor pokazuje tylko to, co potrzebne do rysowania – bez plików, trybów i języków, które rozpraszają.",
+    "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card.": "Naprawiono: w trybie prostym aplikacji rastrowej rząd kolorów zaznacza wybrany kolor i pokazuje dodane kolory; „Wszystkie zadania” zamyka kartę końcową lekcji."
   };
 
   // src/shared/i18n.ts
@@ -8036,6 +8180,7 @@
     save: savePrefs,
     counts: colorCounts,
     usage: (n5) => t("{n} {n|pixel|pixels}", { n: n5 }),
+    rendered: () => emit("palette"),
     names: { fill: t("paint color"), stroke: t("outline color"), none: t("Transparent – paints and fills transparent pixels") },
     docColors() {
       const img = getImage();
@@ -11619,7 +11764,7 @@ ${shapes.join("\n")}
     picker: t("Click to take a color from the image"),
     pan: t("Drag to pan · mouse wheel zooms")
   };
-  var hidden = (tool) => state.mode === "simple" && !LESSON && !!$(`#tools [data-tool="${tool}"]`)?.classList.contains("expert");
+  var hidden = (tool) => state.mode === "simple" && !!$(`#tools [data-tool="${tool}"]`)?.matches(".expert:not(.lsn-show)");
   function showHint() {
     $("#st-hint").textContent = state.mode === "simple" ? HINTS[state.tool].split(" · ")[0] : HINTS[state.tool];
   }
@@ -14180,6 +14325,10 @@ ${GROUPS.map(([title2, sliders]) => `<h3 class="adj-group">${t(title2)}</h3><div
     if (modalOpen()) return;
     const ctrl = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
     if (ctrl) {
+      if (LESSON && "so".includes(k)) {
+        e.preventDefault();
+        return;
+      }
       if (k === "z" && !e.shiftKey) undo();
       else if (k === "y" || k === "z" && e.shiftKey) redo();
       else if (k === "s") save();
@@ -15751,8 +15900,17 @@ ${sections.join("\n")}
   }
 
   // src/shared/whats-new.ts
-  var VERSION = true ? "3.5.0" : "dev";
+  var VERSION = true ? "3.6.0" : "dev";
   var RELEASES = [
+    {
+      version: "3.6.0",
+      date: "2026-12-30",
+      items: [
+        "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.",
+        "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.",
+        "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card."
+      ]
+    },
     {
       version: "3.5.0",
       date: "2026-12-30",
@@ -16142,6 +16300,7 @@ ${sections.join("\n")}
   }, document.querySelector("#btn-history"));
   initShell(stage);
   renderPaletteSelect();
+  if (LESSON) document.body.classList.add("lesson");
   setMode(state.mode);
   setTool(state.tool);
   dctx.fillStyle = "#ffffff";
@@ -16169,6 +16328,7 @@ ${sections.join("\n")}
       const r = document.querySelector("#view").getBoundingClientRect(), v = state.view;
       return { x: (x - v.x) * v.s + r.left, y: (y - v.y) * v.s + r.top };
     },
+    flat,
     toDoc,
     setTool,
     setMode,

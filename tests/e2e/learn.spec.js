@@ -221,7 +221,7 @@ test('the course lists every task by unit; each task can be played to the end an
   test.setTimeout(400000);
   if (process.env.LEARN_LOG) { page.on('pageerror', e => console.log('PERR', e.message)); page.on('console', m => { if (m.type() === 'error') console.log('CERR', m.text()); }); }
   await page.goto('learn.html');
-  await expect(page.locator('.unit')).toHaveCount(5);
+  await expect(page.locator('.unit')).toHaveCount(6); // five of lessons, and the puzzles
   const ids = await page.evaluate(() => window.LEARN.TASKS.map(k => k.id));
   expect(ids.length).toBe(20);
   expect(Object.keys(PLAY).sort()).toEqual([...ids].sort());
@@ -236,6 +236,7 @@ test('the course lists every task by unit; each task can be played to the end an
     await PLAY[id](page);
     await expect(page.locator('#finish'), `task ${id}`).toBeVisible({ timeout: 15000 });
     await page.click('#btn-done-back');
+    await expect(page.locator('#finish')).toBeHidden();
   }
   if (only) return;
   // all stars

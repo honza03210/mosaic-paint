@@ -26,7 +26,7 @@
   #progress-tiles i { width: 14px; height: 14px; border-radius: 3px; background: var(--panel2); }
   #progress-tiles i.on { background: var(--glaze); }
   /* each unit has its glaze */
-  .u1 { --glaze: var(--red); } .u2 { --glaze: var(--teal); } .u3 { --glaze: var(--slate); } .u4 { --glaze: var(--cobalt); } .u5 { --glaze: var(--green); }
+  .u1 { --glaze: var(--red); } .u2 { --glaze: var(--teal); } .u3 { --glaze: var(--slate); } .u4 { --glaze: var(--cobalt); } .u5 { --glaze: var(--green); } .u6 { --glaze: var(--violet); }
   #course { max-width: 900px; margin: 0 auto; }
   .unit h2 { font-size: 21px; font-weight: 700; margin: 26px 0 10px; }
   .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; padding: 6px; background: #fff; border-radius: var(--R); }
@@ -38,6 +38,11 @@
   .card-icon svg { width: 100%; height: 100%; fill: currentColor; }
   .card-icon .st { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
   .card-star { position: absolute; right: 12px; top: 10px; font-size: 24px; line-height: 1; color: #ffd95c; }
+  .card-pic { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: contain; background: #fff; border-radius: 3px; }
+  #puzzles .cards { grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr)); }
+  .card-row { display: flex; flex-wrap: wrap; width: 100%; justify-content: space-between; align-items: center; gap: 6px; }
+  .stars { font-size: 18px; letter-spacing: 1px; white-space: nowrap; color: #ffd95c; }
+  .unit > p { margin: -4px 0 10px; color: var(--muted); }
   /* a lesson */
   #lesson-view { display: none; flex: 1; flex-direction: column; min-height: 0; }
   body.in-lesson #course-view { display: none; }
@@ -50,7 +55,43 @@
   #dots .dot.now { background: #fac52b; box-shadow: 0 0 0 2px var(--text); }
   #dots .dot.ok { background: var(--green); }
   .lesson-head button { min-height: 38px; }
-  #editor { flex: 1; width: 100%; border: 0; background: var(--bg); }
+  body.in-lesson .learn-bar { display: none; }
+  .lesson-body { flex: 1; display: flex; min-height: 0; }
+  /* a puzzle: the picture to match, beside the editor (above it on a narrow screen) */
+  #match { display: none; flex: none; width: 270px; flex-direction: column; gap: 10px; padding: 14px 12px; background: var(--panel); }
+  body.in-match #match { display: flex; }
+  body.in-match :is(#dots, #btn-speak, #lesson-story) { display: none; }
+  body.in-match #btn-again { margin-left: auto; }
+  #match h2 { margin: 0; font-size: 17px; font-weight: 700; }
+  #match-pic { position: relative; display: block; width: 100%; height: auto; min-height: 0; padding: 0; border: 1px solid var(--border-strong); border-radius: var(--r); background: #fff; overflow: hidden; cursor: zoom-in; }
+  #match-pic canvas, #finish-pics canvas { display: block; width: 100%; height: auto; }
+  .pixels { image-rendering: pixelated; }
+  #match-ring { position: absolute; border: 4px solid #fac52b; border-radius: 7px; box-shadow: 0 0 0 2px #14224a; }
+  #match-ring[hidden] { display: none; }
+  #match-msg { margin: 0; font-weight: 700; min-height: 1.4em; }
+  #match button:not(#match-pic) { min-height: 44px; font-size: 16px; }
+  #match-big { max-width: min(92vw, 800px); padding: 10px; border: 0; border-radius: var(--R); }
+  #match-big canvas { display: block; width: min(calc(92vw - 20px), 780px); max-height: 80vh; object-fit: contain; }
+  #match-big::backdrop { background: rgba(20,34,74,.6); }
+  @media (max-width: 1180px) {
+    .lesson-body { flex-direction: column; }
+    #match { width: auto; display: none; padding: 8px 12px; gap: 6px 12px; }
+    body.in-match #match { display: grid; grid-template: "pic msg msg" 1fr "pic hint done" auto / auto 1fr 1fr; }
+    #match h2 { display: none; }
+    #match-pic { grid-area: pic; width: auto; align-self: center; }
+    #match-pic canvas { width: auto; height: 104px; }
+    #match-msg { grid-area: msg; align-self: center; font-size: 15px; line-height: 1.3; }
+    #btn-hint { grid-area: hint; } #btn-match-done { grid-area: done; }
+  }
+  @media (max-width: 1180px) and (max-height: 480px) { #match-pic canvas { height: 72px; } }
+  #finish-stars { font-size: 52px; line-height: 1; letter-spacing: 6px; color: #fac52b; -webkit-text-stroke: 1.5px var(--text); }
+  #finish-stars .off { color: var(--panel2); }
+  #finish-pics { display: flex; gap: 12px; margin: 0 0 18px; }
+  #finish-pics figure { flex: 1; margin: 0; }
+  #finish-pics canvas { border: 1px solid var(--border-strong); border-radius: var(--r); background: #fff; }
+  #finish-pics figcaption { margin-top: 4px; color: var(--muted); font-size: 14px; }
+  #finish :is([hidden]) { display: none; }
+  #editor { flex: 1; min-width: 0; min-height: 0; width: 100%; border: 0; background: var(--bg); }
   #finish { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(20,34,74,.6); z-index: 10; padding: 16px; }
   #finish[hidden] { display: none; }
   .finish-card { max-width: 420px; padding: 24px; border-radius: var(--R); background: var(--panel); text-align: center; box-shadow: var(--shadow); }
@@ -91,15 +132,28 @@
     <button id="btn-speak" title="Read the instruction aloud">Read aloud</button>
     <button id="btn-again" title="Start this task again">↺ Start again</button>
   </div>
-  <iframe id="editor" title="Mosaic Paint Raster"></iframe>
+  <div class="lesson-body">
+    <aside id="match" aria-label="The picture to match">
+      <h2>Make this picture</h2>
+      <button id="match-pic" title="Show it bigger"><canvas></canvas><span id="match-ring" hidden></span></button>
+      <p id="match-msg" role="status" aria-live="polite"></p>
+      <button id="btn-hint">Show me a hint</button>
+      <button id="btn-match-done" class="primary">I’m done</button>
+    </aside>
+    <iframe id="editor" title="Mosaic Paint Raster"></iframe>
+  </div>
+  <dialog id="match-big" aria-label="The picture to match"><canvas></canvas></dialog>
 </section>
 
 <div id="finish" hidden role="dialog" aria-modal="true" aria-labelledby="finish-title">
   <div class="finish-card">
     <svg class="big" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.500l2.500 5.600 6 .6-4.500 4.100 1.300 6L10 14.700l-5.300 3.100 1.300-6L1.500 7.700l6-.6z"/></svg>
+    <div id="finish-stars" role="img" hidden></div>
     <h2 id="finish-title">Well done!</h2>
     <p id="finish-learned"></p>
+    <div id="finish-pics" hidden><figure><canvas></canvas><figcaption>The picture</figcaption></figure><figure><canvas></canvas><figcaption>Yours</figcaption></figure></div>
     <div class="row">
+      <button id="btn-keep" hidden>Keep painting</button>
       <button id="btn-done-back">All tasks</button>
       <button id="btn-next" class="primary"></button>
     </div>

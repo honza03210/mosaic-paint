@@ -1420,7 +1420,43 @@
     "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Vlevo si vyber nástroj a pod obrázkem barvu. Chybička? Šipka nahoře ji vrátí zpět.",
     "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Tohle tlačítko promění obrázek v dlaždice. Na prázdné stránce si nejdřív řekne o fotku.",
     "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Jednoduchý režim rastrové aplikace je teď opravdu jednoduchý: osm nástrojů s popiskem, barvy pod obrázkem a nahoře Vytvořit mozaiku (na prázdné stránce si řekne o fotku). Všechno ostatní je v režimu Expert – a v lekcích, které ukážou nástroj, který učí.",
-    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Míchání barev v jednoduchém režimu funguje i prstem: klepněte na Míchat v řadě barev a pak na barvy, které chcete."
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Míchání barev v jednoduchém režimu funguje i prstem: klepněte na Míchat v řadě barev a pak na barvy, které chcete.",
+    "The picture to match": "Obrázek, který napodobuješ",
+    "Make this picture": "Udělej tenhle obrázek",
+    "Show it bigger": "Ukázat větší",
+    "Show me a hint": "Napověz mi",
+    "I’m done": "Mám hotovo",
+    "The picture": "Obrázek",
+    "Yours": "Tvůj",
+    "Keep painting": "Malovat dál",
+    "Match it": "Namaluj to stejně",
+    "Copy the picture as well as you can. Any tool will do.": "Napodob obrázek, jak nejlíp umíš. Můžeš použít kterýkoli nástroj.",
+    "{n} of 3 stars": "{n} ze 3 hvězdiček",
+    "Look here: something is missing.": "Podívej se sem: něco tu chybí.",
+    "Look here: this isn’t in the picture.": "Podívej se sem: tohle na obrázku není.",
+    "Look here: another color belongs here.": "Podívej se sem: patří sem jiná barva.",
+    "It matches! Tap “I’m done”.": "Je to stejné! Klepni na „Mám hotovo“.",
+    "A good start!": "Dobrý začátek!",
+    "Nice!": "Pěkné!",
+    "Very close!": "Skoro stejné!",
+    "It matches!": "Je to stejné!",
+    "Your picture looks just like it.": "Tvůj obrázek vypadá úplně stejně.",
+    "Want to get closer? Keep painting – a hint shows you where.": "Chceš se přiblížit ještě víc? Maluj dál – nápověda ti ukáže kde.",
+    "Flag": "Vlajka",
+    "Balloons": "Balónky",
+    "Flower": "Kytka",
+    "Sailing boat": "Plachetnice",
+    "Toadstool": "Muchomůrka",
+    "Mosaic fish": "Mozaiková ryba",
+    "Fill each part of the flag with its color.": "Vybarvi každou část vlajky její barvou.",
+    "Draw three balloons with Circles, then a string for each with Line.": "Nakresli tři balónky nástrojem Kruhy a ke každému provázek nástrojem Čára.",
+    "Make a flower from hexagons with Shapes: start in a dot and drag outwards.": "Slož kytku ze šestiúhelníků nástrojem Tvary: začni v tečce a táhni ven.",
+    "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Nejdřív vybarvi nebe a moře. Pak přidej slunce, plachtu a loď.",
+    "Color the toadstool with the Pencil, square by square. The dots stay white.": "Vybarvi muchomůrku nástrojem Tužka, čtvereček po čtverečku. Tečky zůstanou bílé.",
+    "Lay a fish from tiles: fill them one by one with the Bucket.": "Slož rybu z dlaždic: vybarvuj je jednu po druhé nástrojem Kbelík.",
+    "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Novinka na stránce s lekcemi: Namaluj to stejně – šest obrázků k napodobení, od vlajky po mozaikovou rybu. Nápověda ukáže, kde se váš liší nejvíc, a až tři hvězdičky řeknou, jak blízko jste.",
+    "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.": "Lekce jsou klidnější: během lekce editor ukazuje jen to, co je potřeba ke kreslení – žádné soubory, režimy ani jazyky, ke kterým by se dalo zatoulat.",
+    "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card.": "Opraveno: v jednoduchém režimu rastrové aplikace řada barev označí vybranou barvu a ukáže přidané barvy; „Všechny úkoly“ zavře závěrečnou kartu lekce."
   };
 
   // src/shared/i18n-de.ts
@@ -2844,7 +2880,43 @@
     "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Wähle links ein Werkzeug und unter dem Bild eine Farbe. Vertan? Der Pfeil oben macht es rückgängig.",
     "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Dieser Knopf macht aus deinem Bild Fliesen. Bei leerer Seite fragt er zuerst nach einem Foto.",
     "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Der einfache Modus der Raster-App ist jetzt wirklich einfach: acht beschriftete Werkzeuge, die Farben unter dem Bild und oben „Mosaik erstellen“ (bei leerer Seite fragt es nach einem Foto). Alles andere ist im Expertenmodus – und in den Lektionen, die das Werkzeug zeigen, um das es geht.",
-    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Farben mischen geht im einfachen Modus jetzt mit dem Finger: In der Farbreihe auf Mischen tippen, dann auf die gewünschten Farben."
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Farben mischen geht im einfachen Modus jetzt mit dem Finger: In der Farbreihe auf Mischen tippen, dann auf die gewünschten Farben.",
+    "The picture to match": "Das Bild zum Nachmalen",
+    "Make this picture": "Mach dieses Bild nach",
+    "Show it bigger": "Größer zeigen",
+    "Show me a hint": "Gib mir einen Tipp",
+    "I’m done": "Ich bin fertig",
+    "The picture": "Das Bild",
+    "Yours": "Deins",
+    "Keep painting": "Weitermalen",
+    "Match it": "Mal es nach",
+    "Copy the picture as well as you can. Any tool will do.": "Mal das Bild so gut nach, wie du kannst. Jedes Werkzeug ist erlaubt.",
+    "{n} of 3 stars": "{n} von 3 Sternen",
+    "Look here: something is missing.": "Schau hier: Da fehlt etwas.",
+    "Look here: this isn’t in the picture.": "Schau hier: Das ist nicht auf dem Bild.",
+    "Look here: another color belongs here.": "Schau hier: Da gehört eine andere Farbe hin.",
+    "It matches! Tap “I’m done”.": "Es passt! Tippe auf „Ich bin fertig“.",
+    "A good start!": "Ein guter Anfang!",
+    "Nice!": "Schön!",
+    "Very close!": "Ganz nah dran!",
+    "It matches!": "Es passt!",
+    "Your picture looks just like it.": "Dein Bild sieht genauso aus.",
+    "Want to get closer? Keep painting – a hint shows you where.": "Willst du noch näher heran? Mal weiter – ein Tipp zeigt dir, wo.",
+    "Flag": "Flagge",
+    "Balloons": "Luftballons",
+    "Flower": "Blume",
+    "Sailing boat": "Segelboot",
+    "Toadstool": "Fliegenpilz",
+    "Mosaic fish": "Mosaikfisch",
+    "Fill each part of the flag with its color.": "Fülle jeden Teil der Flagge mit seiner Farbe.",
+    "Draw three balloons with Circles, then a string for each with Line.": "Zeichne drei Ballons mit Kreise und dann mit Linie an jeden eine Schnur.",
+    "Make a flower from hexagons with Shapes: start in a dot and drag outwards.": "Mach mit Formen eine Blume aus Sechsecken: Beginne in einem Punkt und zieh nach außen.",
+    "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Fülle zuerst Himmel und Meer. Dann kommen Sonne, Segel und Boot dazu.",
+    "Color the toadstool with the Pencil, square by square. The dots stay white.": "Male den Fliegenpilz mit dem Stift aus, Kästchen für Kästchen. Die Punkte bleiben weiß.",
+    "Lay a fish from tiles: fill them one by one with the Bucket.": "Leg einen Fisch aus Fliesen: Fülle sie eine nach der anderen mit dem Farbeimer.",
+    "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Neu auf der Lektionen-Seite: Mal es nach – sechs Bilder zum Nachmalen, von der Flagge bis zum Mosaikfisch. Ein Tipp zeigt, wo deins am meisten abweicht, und bis zu drei Sterne sagen, wie nah du dran bist.",
+    "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.": "Die Lektionen sind ruhiger: Während einer Lektion zeigt der Editor nur, was man zum Zeichnen braucht – keine Dateien, Modi oder Sprachen, die ablenken.",
+    "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card.": "Behoben: Im einfachen Modus der Raster-App markiert die Farbreihe die gewählte Farbe und zeigt hinzugefügte Farben; „Alle Aufgaben“ schließt die Abschlusskarte einer Lektion."
   };
 
   // src/shared/i18n-sk.ts
@@ -4268,7 +4340,43 @@
     "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Vľavo si vyber nástroj a pod obrázkom farbu. Chybička? Šípka hore ju vráti späť.",
     "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Toto tlačidlo premení obrázok na dlaždice. Na prázdnej stránke si najprv vypýta fotku.",
     "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Jednoduchý režim rastrovej aplikácie je teraz naozaj jednoduchý: osem nástrojov s popisom, farby pod obrázkom a hore Vytvoriť mozaiku (na prázdnej stránke si vypýta fotku). Všetko ostatné je v režime Expert – a v lekciách, ktoré ukážu nástroj, ktorý učia.",
-    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Miešanie farieb v jednoduchom režime funguje aj prstom: ťuknite na Miešať v rade farieb a potom na farby, ktoré chcete."
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Miešanie farieb v jednoduchom režime funguje aj prstom: ťuknite na Miešať v rade farieb a potom na farby, ktoré chcete.",
+    "The picture to match": "Obrázok, ktorý napodobňuješ",
+    "Make this picture": "Urob tento obrázok",
+    "Show it bigger": "Ukázať väčší",
+    "Show me a hint": "Poraď mi",
+    "I’m done": "Mám hotovo",
+    "The picture": "Obrázok",
+    "Yours": "Tvoj",
+    "Keep painting": "Maľovať ďalej",
+    "Match it": "Namaľuj to rovnako",
+    "Copy the picture as well as you can. Any tool will do.": "Napodobni obrázok, ako najlepšie vieš. Môžeš použiť ktorýkoľvek nástroj.",
+    "{n} of 3 stars": "{n} z 3 hviezdičiek",
+    "Look here: something is missing.": "Pozri sa sem: niečo tu chýba.",
+    "Look here: this isn’t in the picture.": "Pozri sa sem: toto na obrázku nie je.",
+    "Look here: another color belongs here.": "Pozri sa sem: patrí sem iná farba.",
+    "It matches! Tap “I’m done”.": "Je to rovnaké! Ťukni na „Mám hotovo“.",
+    "A good start!": "Dobrý začiatok!",
+    "Nice!": "Pekné!",
+    "Very close!": "Skoro rovnaké!",
+    "It matches!": "Je to rovnaké!",
+    "Your picture looks just like it.": "Tvoj obrázok vyzerá úplne rovnako.",
+    "Want to get closer? Keep painting – a hint shows you where.": "Chceš sa priblížiť ešte viac? Maľuj ďalej – nápoveda ti ukáže kde.",
+    "Flag": "Vlajka",
+    "Balloons": "Balóniky",
+    "Flower": "Kvetinka",
+    "Sailing boat": "Plachetnica",
+    "Toadstool": "Muchotrávka",
+    "Mosaic fish": "Mozaiková ryba",
+    "Fill each part of the flag with its color.": "Vyfarbi každú časť vlajky jej farbou.",
+    "Draw three balloons with Circles, then a string for each with Line.": "Nakresli tri balóniky nástrojom Kruhy a ku každému šnúrku nástrojom Čiara.",
+    "Make a flower from hexagons with Shapes: start in a dot and drag outwards.": "Zlož kvetinku zo šesťuholníkov nástrojom Tvary: začni v bodke a ťahaj von.",
+    "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Najprv vyfarbi oblohu a more. Potom pridaj slnko, plachtu a loď.",
+    "Color the toadstool with the Pencil, square by square. The dots stay white.": "Vyfarbi muchotrávku nástrojom Ceruzka, štvorček po štvorčeku. Bodky ostanú biele.",
+    "Lay a fish from tiles: fill them one by one with the Bucket.": "Zlož rybu z dlaždíc: vyfarbuj ich jednu po druhej nástrojom Vedro.",
+    "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Novinka na stránke s lekciami: Namaľuj to rovnako – šesť obrázkov na napodobnenie, od vlajky po mozaikovú rybu. Nápoveda ukáže, kde sa váš líši najviac, a až tri hviezdičky povedia, ako blízko ste.",
+    "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.": "Lekcie sú pokojnejšie: počas lekcie editor ukazuje len to, čo treba na kreslenie – žiadne súbory, režimy ani jazyky, ku ktorým by sa dalo zatúlať.",
+    "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card.": "Opravené: v jednoduchom režime rastrovej aplikácie rad farieb označí vybranú farbu a ukáže pridané farby; „Všetky úlohy“ zavrie záverečnú kartu lekcie."
   };
 
   // src/shared/i18n-pl.ts
@@ -5692,7 +5800,43 @@
     "Pick a tool on the left and a color under the picture. Made a mistake? The arrow at the top takes it back.": "Wybierz narzędzie po lewej i kolor pod obrazem. Pomyłka? Strzałka u góry ją cofa.",
     "This button turns your picture into tiles. With an empty page, it asks for a photo first.": "Ten przycisk zamienia obraz w płytki. Przy pustej stronie najpierw prosi o zdjęcie.",
     "The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.": "Tryb prosty aplikacji rastrowej jest teraz naprawdę prosty: osiem podpisanych narzędzi, kolory pod obrazem i tworzenie mozaiki u góry (przy pustej stronie prosi o zdjęcie). Cała reszta jest w trybie Ekspert – i w lekcjach, które pokazują omawiane narzędzie.",
-    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Mieszanie kolorów w trybie prostym działa palcem: stuknij Mieszaj w rzędzie kolorów, a potem wybrane kolory."
+    "Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.": "Mieszanie kolorów w trybie prostym działa palcem: stuknij Mieszaj w rzędzie kolorów, a potem wybrane kolory.",
+    "The picture to match": "Obrazek do odtworzenia",
+    "Make this picture": "Zrób ten obrazek",
+    "Show it bigger": "Pokaż większy",
+    "Show me a hint": "Pokaż podpowiedź",
+    "I’m done": "Gotowe",
+    "The picture": "Obrazek",
+    "Yours": "Twój",
+    "Keep painting": "Maluj dalej",
+    "Match it": "Odtwórz obrazek",
+    "Copy the picture as well as you can. Any tool will do.": "Odtwórz obrazek najlepiej, jak umiesz. Możesz użyć dowolnego narzędzia.",
+    "{n} of 3 stars": "{n} z 3 gwiazdek",
+    "Look here: something is missing.": "Spójrz tutaj: czegoś brakuje.",
+    "Look here: this isn’t in the picture.": "Spójrz tutaj: tego nie ma na obrazku.",
+    "Look here: another color belongs here.": "Spójrz tutaj: tu pasuje inny kolor.",
+    "It matches! Tap “I’m done”.": "Zgadza się! Stuknij „Gotowe”.",
+    "A good start!": "Dobry początek!",
+    "Nice!": "Ładnie!",
+    "Very close!": "Bardzo blisko!",
+    "It matches!": "Zgadza się!",
+    "Your picture looks just like it.": "Twój obrazek wygląda tak samo.",
+    "Want to get closer? Keep painting – a hint shows you where.": "Chcesz być jeszcze bliżej? Maluj dalej – podpowiedź pokaże gdzie.",
+    "Flag": "Flaga",
+    "Balloons": "Balony",
+    "Flower": "Kwiatek",
+    "Sailing boat": "Żaglówka",
+    "Toadstool": "Muchomor",
+    "Mosaic fish": "Ryba z mozaiki",
+    "Fill each part of the flag with its color.": "Wypełnij każdą część flagi jej kolorem.",
+    "Draw three balloons with Circles, then a string for each with Line.": "Narysuj trzy balony narzędziem Koła, a do każdego sznurek narzędziem Linia.",
+    "Make a flower from hexagons with Shapes: start in a dot and drag outwards.": "Ułóż kwiatek z sześciokątów narzędziem Kształty: zacznij w kropce i przeciągnij na zewnątrz.",
+    "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Najpierw wypełnij niebo i morze. Potem dodaj słońce, żagiel i łódkę.",
+    "Color the toadstool with the Pencil, square by square. The dots stay white.": "Pokoloruj muchomora narzędziem Ołówek, kratka po kratce. Kropki zostają białe.",
+    "Lay a fish from tiles: fill them one by one with the Bucket.": "Ułóż rybę z płytek: wypełniaj je po kolei narzędziem Wiadro.",
+    "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Nowość na stronie z lekcjami: Odtwórz obrazek – sześć obrazków do skopiowania, od flagi po rybę z mozaiki. Podpowiedź pokazuje, gdzie twój różni się najbardziej, a do trzech gwiazdek mówi, jak blisko jesteś.",
+    "Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.": "Lekcje są spokojniejsze: podczas lekcji edytor pokazuje tylko to, co potrzebne do rysowania – bez plików, trybów i języków, które rozpraszają.",
+    "Fixed: in the raster app's Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson's finish card.": "Naprawiono: w trybie prostym aplikacji rastrowej rząd kolorów zaznacza wybrany kolor i pokazuje dodane kolory; „Wszystkie zadania” zamyka kartę końcową lekcji."
   };
 
   // src/shared/i18n.ts
@@ -5863,6 +6007,17 @@
       return ((t2 ^ t2 >>> 14) >>> 0) / 4294967296;
     };
   }
+  function setCheck(c, sel, on) {
+    const i = c.d.querySelector(sel);
+    if (i && i.checked !== on) i.click();
+  }
+  function setValue(c, sel, v) {
+    const i = c.d.querySelector(sel);
+    if (i) {
+      i.value = String(v);
+      i.dispatchEvent(new c.w.Event("input", { bubbles: true }));
+    }
+  }
 
   // src/learn/tasks.ts
   var S = (c) => c.RZ.state;
@@ -5878,10 +6033,6 @@
   };
   var changed = (c, x, y, by = 30) => dist(px(c, x, y).c, origAt(c, x, y)) > by;
   var sizeAtLeast = (n, say) => ({ say, at: "#opt-size-range", done: (c) => S(c).size >= n });
-  function setCheck(c, sel, on) {
-    const i = c.d.querySelector(sel);
-    if (i && i.checked !== on) i.click();
-  }
   var labelOf = (sel) => (c) => c.d.querySelector(sel)?.closest("label") || c.d.querySelector(sel);
   var insideBox = (b, x, y) => x >= b.x && y >= b.y && x <= b.x + b.w && y <= b.y + b.h;
   var selCovers = (c, b) => {
@@ -6887,6 +7038,338 @@
     };
   }
 
+  // src/learn/puzzles.ts
+  var YELLOW = "#fac52b";
+  var ORANGE = "#ef6a1f";
+  var RED = "#d23c26";
+  var PINK = "#e889ac";
+  var PURPLE2 = "#7a3fa0";
+  var BLUE = "#1f57c3";
+  var SKY = "#6db1ef";
+  var GREEN = "#2fa36b";
+  var BROWN = "#7b4a22";
+  var DARK = "#14224a";
+  var GROUT = "#8a93a6";
+  var fill = (x, c, a, b, w, h) => {
+    x.fillStyle = c;
+    x.fillRect(a, b, w, h);
+  };
+  var paper = (x, w, h) => fill(x, "#ffffff", 0, 0, w, h);
+  var poly = (x, pts) => {
+    x.beginPath();
+    pts.forEach(([a, b], i) => i ? x.lineTo(a, b) : x.moveTo(a, b));
+    x.closePath();
+  };
+  var regular = (cx, cy, r, n) => Array.from({ length: n }, (_, i) => [cx + r * Math.sin(i * 2 * Math.PI / n), cy - r * Math.cos(i * 2 * Math.PI / n)]);
+  var line = (x, [a, b], [c, d], w, color) => {
+    x.strokeStyle = color;
+    x.lineWidth = w;
+    x.lineCap = "round";
+    x.beginPath();
+    x.moveTo(a, b);
+    x.lineTo(c, d);
+    x.stroke();
+  };
+  var sketch = (x, path) => {
+    x.save();
+    x.strokeStyle = "#b9bfcc";
+    x.lineWidth = 2;
+    x.setLineDash([6, 5]);
+    path();
+    x.stroke();
+    x.restore();
+  };
+  var dot2 = (x, a, b) => {
+    x.fillStyle = "#b9bfcc";
+    x.beginPath();
+    x.arc(a, b, 3.5, 0, 7);
+    x.fill();
+  };
+  var flagLines = (x) => {
+    x.strokeStyle = DARK;
+    x.lineWidth = 5;
+    x.lineJoin = "round";
+    x.strokeRect(2.5, 2.5, 475, 315);
+    for (const y of [107, 213]) line(x, [0, y], [480, y], 5, DARK);
+    poly(x, [[0, 0], [190, 160], [0, 320]]);
+  };
+  var BALLOONS = [[115, 100, RED], [240, 85, YELLOW], [365, 100, BLUE]];
+  var FLOWER2 = regular(240, 160, 94, 6);
+  var TOADSTOOL = [
+    "............",
+    "...oooooo...",
+    "..orrwwrro..",
+    ".orrrwwrrro.",
+    ".owwrrrrwwo.",
+    "orwwrrrrwwro",
+    "orrrrwwrrrro",
+    ".oooooooooo.",
+    "...oyyyyo...",
+    "...oyyyyo...",
+    "...oyyyyo...",
+    "....oooo...."
+  ];
+  var pixels = (x, colors) => TOADSTOOL.forEach((row, b) => [...row].forEach((ch, a) => {
+    if (colors[ch]) fill(x, colors[ch], a, b, 1, 1);
+  }));
+  var FISH2 = [
+    "........",
+    "..ooo..y",
+    ".odooo.y",
+    "ooooooyy",
+    ".ooooo.y",
+    "..ooo..y"
+  ];
+  var tiles = (x, colors) => {
+    fill(x, GROUT, 0, 0, 484, 364);
+    FISH2.forEach((row, b) => [...row].forEach((ch, a) => fill(x, colors[ch] || "#ffffff", 4 + a * 60, 4 + b * 60, 56, 56)));
+  };
+  var PUZZLES = [
+    {
+      id: "flag",
+      title: t("Flag"),
+      story: t("Fill each part of the flag with its color."),
+      w: 480,
+      h: 320,
+      tol: 8,
+      tool: "bucket",
+      colors: [YELLOW, RED, GREEN, BLUE, DARK],
+      target: (x) => {
+        fill(x, YELLOW, 0, 0, 480, 107);
+        fill(x, RED, 0, 107, 480, 106);
+        fill(x, GREEN, 0, 213, 480, 107);
+        flagLines(x);
+        x.fillStyle = BLUE;
+        x.fill();
+        x.stroke();
+      },
+      start: (x) => {
+        paper(x, 480, 320);
+        flagLines(x);
+        x.fillStyle = "#ffffff";
+        x.fill();
+        x.stroke();
+      }
+    },
+    {
+      id: "balloons",
+      title: t("Balloons"),
+      story: t("Draw three balloons with Circles, then a string for each with Line."),
+      w: 480,
+      h: 320,
+      tol: 13,
+      tool: "ellipse",
+      size: 6,
+      colors: [RED, YELLOW, BLUE, DARK],
+      target: (x) => {
+        paper(x, 480, 320);
+        for (const [a, b, c] of BALLOONS) {
+          line(x, [a, b + 55], [240, 300], 6, DARK);
+          x.fillStyle = c;
+          x.beginPath();
+          x.ellipse(a, b, 48, 58, 0, 0, 7);
+          x.fill();
+        }
+      },
+      start: (x) => {
+        paper(x, 480, 320);
+        for (const [a, b] of BALLOONS) {
+          sketch(x, () => {
+            x.beginPath();
+            x.ellipse(a, b, 48, 58, 0, 0, 7);
+          });
+          sketch(x, () => {
+            x.beginPath();
+            x.moveTo(a, b + 58);
+            x.lineTo(240, 300);
+          });
+        }
+      }
+    },
+    {
+      id: "flower",
+      title: t("Flower"),
+      story: t("Make a flower from hexagons with Shapes: start in a dot and drag outwards."),
+      w: 480,
+      h: 320,
+      tol: 13,
+      tool: "ngon",
+      sides: 3,
+      colors: [PINK, PURPLE2],
+      target: (x) => {
+        paper(x, 480, 320);
+        x.fillStyle = PINK;
+        for (const [a, b] of FLOWER2) {
+          poly(x, regular(a, b, 50, 6));
+          x.fill();
+        }
+        x.fillStyle = PURPLE2;
+        poly(x, regular(240, 160, 50, 6));
+        x.fill();
+      },
+      start: (x) => {
+        paper(x, 480, 320);
+        dot2(x, 240, 160);
+        for (const [a, b] of FLOWER2) dot2(x, a, b);
+        sketch(x, () => poly(x, regular(240, 160, 50, 6)));
+      }
+    },
+    {
+      id: "boat",
+      title: t("Sailing boat"),
+      story: t("Fill the sky and the sea first. Then add the sun, the sail and the boat."),
+      w: 480,
+      h: 320,
+      tol: 15,
+      tool: "bucket",
+      size: 30,
+      sides: 3,
+      colors: [SKY, BLUE, YELLOW, ORANGE, BROWN, DARK],
+      target: (x) => {
+        fill(x, SKY, 0, 0, 480, 220);
+        fill(x, BLUE, 0, 220, 480, 100);
+        line(x, [-5, 220], [485, 220], 5, DARK);
+        x.fillStyle = YELLOW;
+        x.beginPath();
+        x.arc(390, 70, 38, 0, 7);
+        x.fill();
+        x.fillStyle = ORANGE;
+        poly(x, regular(210, 145, 80, 3));
+        x.fill();
+        line(x, [130, 200], [290, 200], 30, BROWN);
+      },
+      start: (x) => {
+        paper(x, 480, 320);
+        line(x, [-5, 220], [485, 220], 5, DARK);
+      }
+    },
+    {
+      id: "toadstool",
+      title: t("Toadstool"),
+      story: t("Color the toadstool with the Pencil, square by square. The dots stay white."),
+      w: 12,
+      h: 12,
+      tol: 0,
+      tool: "pencil",
+      size: 1,
+      colors: [RED, YELLOW, DARK],
+      target: (x) => {
+        paper(x, 12, 12);
+        pixels(x, { o: DARK, r: RED, y: YELLOW });
+      },
+      start: (x) => {
+        paper(x, 12, 12);
+        pixels(x, { o: DARK });
+      }
+    },
+    {
+      id: "fish",
+      title: t("Mosaic fish"),
+      story: t("Lay a fish from tiles: fill them one by one with the Bucket."),
+      w: 484,
+      h: 364,
+      tol: 3,
+      tool: "bucket",
+      colors: [ORANGE, YELLOW, DARK, SKY, GROUT],
+      target: (x) => tiles(x, { o: ORANGE, y: YELLOW, d: DARK, ".": SKY }),
+      start: (x) => tiles(x, {})
+    }
+  ];
+
+  // src/learn/match.ts
+  var STARS2 = [0.35, 0.65, 0.88];
+  var NEAR = 60;
+  var NONE = 255;
+  function classes(p, n, colors) {
+    const list = ["#ffffff", ...colors].map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
+    const out = new Uint8Array(n);
+    for (let i = 0, o = 0; i < n; i++, o += 4) {
+      if (p[o + 3] < 128) continue;
+      let best = NEAR * NEAR, k = NONE;
+      for (let j = 0; j < list.length; j++) {
+        const a = p[o] - list[j][0], b = p[o + 1] - list[j][1], c = p[o + 2] - list[j][2], d = a * a + b * b + c * c;
+        if (d < best) {
+          best = d;
+          k = j;
+        }
+      }
+      out[i] = k;
+    }
+    return out;
+  }
+  function near(cls, w, h, k, r) {
+    const row = new Uint8Array(w * h), out = new Uint8Array(w * h);
+    for (let y = 0; y < h; y++) {
+      for (let x = 0, last = -Infinity; x < w; x++) {
+        if (cls[y * w + x] === k) last = x;
+        if (x - last <= r) row[y * w + x] = 1;
+      }
+      for (let x = w - 1, last = Infinity; x >= 0; x--) {
+        if (cls[y * w + x] === k) last = x;
+        if (last - x <= r) row[y * w + x] = 1;
+      }
+    }
+    for (let x = 0; x < w; x++) {
+      for (let y = 0, last = -Infinity; y < h; y++) {
+        if (row[y * w + x]) last = y;
+        if (y - last <= r) out[y * w + x] = 1;
+      }
+      for (let y = h - 1, last = Infinity; y >= 0; y--) {
+        if (row[y * w + x]) last = y;
+        if (last - y <= r) out[y * w + x] = 1;
+      }
+    }
+    return out;
+  }
+  function compare(target, start2, drawing2, w, h, colors, tol) {
+    const n = w * h, T = classes(target, n, colors), S2 = classes(start2, n, colors), D = classes(drawing2, n, colors);
+    const ks = Array.from({ length: colors.length + 1 }, (_, k) => k), size = ks.map((k) => T.reduce((s, c) => s + (c === k ? 1 : 0), 0));
+    const nearT = ks.map((k) => near(T, w, h, k, tol)), nearD = ks.map((k) => near(D, w, h, k, tol));
+    const mean = (P, nearP) => {
+      let sum = 0, count = 0;
+      for (const k of ks) {
+        if (!size[k]) continue;
+        let found = 0, placed = 0, all = 0, right = 0;
+        for (let i = 0; i < n; i++) {
+          if (T[i] === k) {
+            if (nearP[k][i]) found++;
+            if (P[i] !== 0 && P[i] !== S2[i]) placed++;
+          }
+          if (P[i] === k) {
+            all++;
+            if (nearT[k][i]) right++;
+          }
+        }
+        const recall = found / size[k], precision = all ? right / all : 0;
+        sum += Math.max(recall + precision ? 2 * recall * precision / (recall + precision) : 0, k ? 0.4 * placed / size[k] : 0);
+        count++;
+      }
+      return sum / count;
+    };
+    const before = mean(S2, ks.map((k) => near(S2, w, h, k, tol))), now = mean(D, nearD);
+    const score = Math.max(0, Math.min(1, (now - before) / (1 - before)));
+    const u = Math.max(1, Math.round(w / 40)), bw = Math.ceil(w / u), bh = Math.ceil(h / u);
+    const err = { missing: new Float64Array(bw * bh), extra: new Float64Array(bw * bh), color: new Float64Array(bw * bh) };
+    for (let i = 0; i < n; i++) {
+      const k = T[i];
+      if (k === NONE || nearD[k][i]) continue;
+      err[k === 0 ? "extra" : D[i] === 0 || D[i] === S2[i] ? "missing" : "color"][Math.floor(Math.floor(i / w) / u) * bw + Math.floor(i % w / u)] += 1 / size[k];
+    }
+    const ww = Math.min(bw, Math.ceil(bw / 4)), wh = Math.min(bh, ww);
+    let worst = null, most = 0.04;
+    for (let y = 0; y + wh <= bh; y++) for (let x = 0; x + ww <= bw; x++) {
+      const s = { missing: 0, extra: 0, color: 0 };
+      for (const kind of ["missing", "extra", "color"]) for (let b = y; b < y + wh; b++) for (let a = x; a < x + ww; a++) s[kind] += err[kind][b * bw + a];
+      const sum = s.missing + s.extra + s.color;
+      if (sum > most + 1e-9) {
+        most = sum;
+        const kind = s.missing >= s.extra && s.missing >= s.color ? "missing" : s.extra >= s.color ? "extra" : "color";
+        worst = { x: x * u, y: y * u, w: Math.min(w - x * u, ww * u), h: Math.min(h - y * u, wh * u), kind };
+      }
+    }
+    return { score, stars: STARS2.filter((s) => score >= s).length, worst };
+  }
+
   // src/learn/main.ts
   var $ = (s) => document.querySelector(s);
   var icons = fetch("raster.html").then((r) => r.text()).then((html) => {
@@ -6929,18 +7412,91 @@
       }
       list.append(sec);
     });
+    renderPuzzles(list);
     const n = have.size;
     $("#progress").textContent = t("{n} of {m} tasks done", { n, m: TASKS.length });
     $("#progress-tiles").innerHTML = TASKS.map((k) => `<i class="u${k.unit}${have.has(k.id) ? " on" : ""}"></i>`).join("");
+  }
+  var MATCH_KEY = "mz-match";
+  var matched = () => {
+    try {
+      return JSON.parse(lsGet(MATCH_KEY) || "{}") || {};
+    } catch {
+      return {};
+    }
+  };
+  var starsText = (n) => "★".repeat(n) + "☆".repeat(3 - n);
+  function picture2(p, which) {
+    const c = document.createElement("canvas");
+    copyTo(c, p, (x) => p[which](x));
+    return c;
+  }
+  function copyTo(c, p, draw) {
+    c.width = p.w;
+    c.height = p.h;
+    c.classList.toggle("pixels", p.w < 60);
+    draw(c.getContext("2d"));
+  }
+  function renderPuzzles(list) {
+    const have = matched(), sec = document.createElement("section");
+    sec.className = "unit u6";
+    sec.id = "puzzles";
+    sec.innerHTML = '<h2></h2><p></p><div class="cards"></div>';
+    sec.querySelector("h2").textContent = t("Match it");
+    sec.querySelector("p").textContent = t("Copy the picture as well as you can. Any tool will do.");
+    for (const p of PUZZLES) {
+      const b = document.createElement("button"), n = have[p.id] || 0, pic = picture2(p, "target");
+      b.className = "card puzzle";
+      pic.classList.add("card-pic");
+      b.innerHTML = '<span class="card-row"><span class="card-title"></span><span class="stars" aria-hidden="true"></span></span>';
+      b.prepend(pic);
+      b.querySelector(".card-title").textContent = p.title;
+      b.querySelector(".stars").textContent = starsText(n);
+      b.setAttribute("aria-label", p.title + " – " + t("{n} of 3 stars", { n }));
+      b.onclick = () => startPuzzle(p);
+      sec.querySelector(".cards").append(b);
+    }
+    list.append(sec);
   }
   var light = null;
   var running = null;
   var run = 0;
   function stopLesson() {
+    if (puzzle && ed) drawings.set(puzzle.id, drawing());
     light?.stop();
     light = null;
     running = null;
+    puzzle = null;
+    ed = null;
     run++;
+    document.body.classList.remove("in-match");
+  }
+  async function openEditor(id) {
+    const me = run;
+    const frame = newFrame();
+    const token = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    frame.src = `raster.html?lesson=${encodeURIComponent(id)}&_=${token}`;
+    const editorReady = () => {
+      const fw = frame.contentWindow;
+      try {
+        return fw?.location.href.includes("_=" + token) && fw.RZ?.ready ? fw : null;
+      } catch {
+        return null;
+      }
+    };
+    const w = await new Promise((res) => {
+      const wait = () => {
+        if (me !== run) {
+          res(null);
+          return;
+        }
+        const fw = editorReady();
+        if (fw) res(fw);
+        else setTimeout(wait, 50);
+      };
+      wait();
+    });
+    return w && { w, d: frame.contentDocument, RZ: w.RZ, mem: {} };
   }
   async function start(task) {
     stopLesson();
@@ -6952,33 +7508,15 @@
     $("#lesson-story").textContent = task.story;
     const dots = $("#dots");
     dots.innerHTML = task.steps.map(() => '<span class="dot"></span>').join("");
-    const frame = newFrame();
-    const token = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-    frame.src = `raster.html?lesson=${encodeURIComponent(task.id)}&_=${token}`;
-    const editorReady = () => {
-      const fw = frame.contentWindow;
-      try {
-        return fw?.location.href.includes("_=" + token) && fw.RZ?.ready ? fw : null;
-      } catch {
-        return null;
-      }
-    };
-    const w = await new Promise((res) => {
-      const wait = () => {
-        const fw = editorReady();
-        if (fw) res(fw);
-        else setTimeout(wait, 50);
-      };
-      wait();
-    });
-    if (me !== run) return;
-    const c = { w, d: frame.contentDocument, RZ: w.RZ, mem: {} };
+    const c = await openEditor(task.id);
+    if (!c) return;
     task.setup(c);
     for (const s of task.steps) try {
       reveal(typeof s.at === "string" ? c.d.querySelector(s.at) : s.at?.(c) || null);
     } catch {
     }
     await new Promise((r) => setTimeout(r, 150));
+    if (me !== run) return;
     light = spotlight(c);
     for (let i = 0; i < task.steps.length; i++) {
       if (me !== run) return;
@@ -6993,17 +7531,122 @@
     finish(task);
   }
   function finish(task) {
-    const i = TASKS.indexOf(task), next = TASKS[i + 1];
+    const next = TASKS[TASKS.indexOf(task) + 1];
+    for (const s of ["#finish-stars", "#finish-pics", "#btn-keep"]) $(s).hidden = true;
+    $("#finish .big").style.display = "";
+    $("#finish-title").textContent = t("Well done!");
     $("#finish-learned").textContent = task.learned;
     const b = $("#btn-next");
-    b.hidden = !next;
-    if (next) {
-      b.textContent = t("Next: {title}", { title: next.title });
-      b.onclick = () => start(next);
-    }
+    b.hidden = false;
+    b.textContent = t("Next: {title}", { title: (next || PUZZLES[0]).title });
+    b.onclick = () => {
+      if (next) start(next);
+      else startPuzzle(PUZZLES[0]);
+    };
     $("#finish").hidden = false;
     $("#btn-next").focus();
   }
+  var puzzle = null;
+  var ed = null;
+  var drawings = /* @__PURE__ */ new Map();
+  async function startPuzzle(p, afresh = false) {
+    stopLesson();
+    if (afresh) drawings.delete(p.id);
+    puzzle = p;
+    document.body.classList.add("in-lesson", "in-match");
+    $("#finish").hidden = true;
+    $("#lesson-title").textContent = p.title;
+    $("#lesson-story").textContent = p.story;
+    $("#dots").innerHTML = "";
+    $("#match-msg").textContent = p.story;
+    $("#match-ring").hidden = true;
+    copyTo($("#match-pic canvas"), p, (x) => p.target(x));
+    const c = await openEditor("match-" + p.id);
+    if (!c) return;
+    c.RZ.loadPicture(drawings.get(p.id) || picture2(p, "start"));
+    c.RZ.setMode("simple");
+    setCheck(c, "#opt-ngon-fill", true);
+    setCheck(c, "#opt-ngon-outline", false);
+    if (p.size) setValue(c, "#opt-size-range", p.size);
+    if (p.sides) c.d.querySelector(`#quick-sides [data-sides="${p.sides}"]`)?.click();
+    c.RZ.setTool(p.tool);
+    ed = c;
+  }
+  function drawing() {
+    const c = document.createElement("canvas");
+    if (ed.RZ.state.floating) {
+      const k = ed.RZ.state.tool;
+      ed.RZ.setTool("brush");
+      ed.RZ.setTool(k);
+    }
+    copyTo(c, puzzle, (x) => x.drawImage(ed.RZ.flat(), 0, 0, puzzle.w, puzzle.h));
+    return c;
+  }
+  function judge() {
+    const p = puzzle, px2 = (c) => c.getContext("2d").getImageData(0, 0, p.w, p.h).data;
+    return compare(px2(picture2(p, "target")), px2(picture2(p, "start")), px2(drawing()), p.w, p.h, p.colors, p.tol);
+  }
+  var WORDS = () => ({ missing: t("Look here: something is missing."), extra: t("Look here: this isn’t in the picture."), color: t("Look here: another color belongs here.") });
+  $("#btn-hint").onclick = () => {
+    if (!ed) return;
+    const { worst: b } = judge(), ring2 = $("#match-ring"), p = puzzle, c = ed;
+    c.d.querySelector("#match-here")?.remove();
+    ring2.hidden = !b;
+    $("#match-msg").textContent = b ? WORDS()[b.kind] : t("It matches! Tap “I’m done”.");
+    if (!b) return;
+    Object.assign(ring2.style, { left: 100 * b.x / p.w + "%", top: 100 * b.y / p.h + "%", width: 100 * b.w / p.w + "%", height: 100 * b.h / p.h + "%" });
+    c.d.body.classList.remove("panel-open");
+    c.RZ.fitView();
+    const here = c.d.createElement("div");
+    here.id = "match-here";
+    c.d.body.append(here);
+    const place = () => {
+      if (!here.isConnected) return;
+      const o = c.RZ.screen(b.x, b.y), q = c.RZ.screen(b.x + b.w, b.y + b.h);
+      here.style.cssText = `position:fixed;box-sizing:border-box;pointer-events:none;z-index:50;border:4px solid #fac52b;border-radius:9px;box-shadow:0 0 0 3px #14224a;left:${o.x}px;top:${o.y}px;width:${q.x - o.x}px;height:${q.y - o.y}px`;
+      c.w.requestAnimationFrame(place);
+    };
+    place();
+    c.d.querySelector("#view").addEventListener("pointerdown", () => {
+      here.remove();
+      ring2.hidden = true;
+    }, { once: true });
+  };
+  $("#btn-match-done").onclick = () => {
+    if (!ed) return;
+    const p = puzzle, { stars } = judge(), have = matched();
+    if (stars > (have[p.id] || 0)) lsSet(MATCH_KEY, JSON.stringify({ ...have, [p.id]: stars }));
+    $("#finish .big").style.display = "none";
+    const row = $("#finish-stars");
+    row.hidden = false;
+    row.innerHTML = [0, 1, 2].map((i) => `<span class="${i < stars ? "" : "off"}">★</span>`).join("");
+    row.setAttribute("aria-label", t("{n} of 3 stars", { n: stars }));
+    $("#finish-title").textContent = [t("A good start!"), t("Nice!"), t("Very close!"), t("It matches!")][stars];
+    $("#finish-learned").textContent = stars === 3 ? t("Your picture looks just like it.") : t("Want to get closer? Keep painting – a hint shows you where.");
+    $("#finish-pics").hidden = false;
+    const [a, b] = document.querySelectorAll("#finish-pics canvas"), mine = drawing();
+    copyTo(a, p, (x) => p.target(x));
+    copyTo(b, p, (x) => x.drawImage(mine, 0, 0));
+    const next = PUZZLES[PUZZLES.indexOf(p) + 1], go = $("#btn-next"), keep = $("#btn-keep");
+    go.hidden = !next || !stars;
+    if (next) {
+      go.textContent = t("Next: {title}", { title: next.title });
+      go.onclick = () => startPuzzle(next);
+    }
+    keep.hidden = stars === 3;
+    $("#finish").hidden = false;
+    (go.hidden ? keep.hidden ? $("#btn-done-back") : keep : go).focus();
+  };
+  $("#btn-keep").onclick = () => {
+    $("#finish").hidden = true;
+    $("#editor").focus();
+  };
+  $("#match-pic").onclick = () => {
+    const d = $("#match-big");
+    copyTo(d.querySelector("canvas"), puzzle, (x) => puzzle.target(x));
+    d.showModal();
+  };
+  $("#match-big").onclick = () => $("#match-big").close();
   function newFrame() {
     const old = $("#editor"), f = document.createElement("iframe");
     f.id = "editor";
@@ -7013,6 +7656,7 @@
   }
   function backToCourse() {
     stopLesson();
+    $("#finish").hidden = true;
     document.body.classList.remove("in-lesson");
     newFrame();
     renderCourse();
@@ -7020,7 +7664,8 @@
   $("#btn-back").onclick = backToCourse;
   $("#btn-done-back").onclick = backToCourse;
   $("#btn-again").onclick = () => {
-    if (running) start(running);
+    if (puzzle) startPuzzle(puzzle, true);
+    else if (running) start(running);
   };
   $("#btn-speak").onclick = () => {
     const say = light?.text() || running?.story;
@@ -7037,6 +7682,6 @@
   ls.value = lang;
   ls.onchange = () => setLang(ls.value);
   renderCourse();
-  window.LEARN = { TASKS, start, done };
+  window.LEARN = { TASKS, start, done, PUZZLES, judge };
 })();
 //# sourceMappingURL=learn.js.map

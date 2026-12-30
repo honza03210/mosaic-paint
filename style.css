@@ -674,3 +674,8 @@ button.icon-text svg.ic { width: 16px; height: 16px; }
   #status:has(#st-msg:not(:empty)) #st-hint, #status:has(#st-msg:not(:empty)) #st-pos { display: none; }
   #st-msg { margin-left: 0; text-align: left; }
 }
+
+/* a lesson (learn.html): only what drawing needs – no files, modes, languages, or ways to lose the colors */
+body.lesson .tb-main > :not(.grow), body.lesson #btn-kid-add, body.lesson #panel section:has(> .row > #btn-kid-clear) { display: none !important; }
+body.lesson #topbar { padding-top: 4px; padding-bottom: 4px; }
+body.lesson #st-version { display: none; }

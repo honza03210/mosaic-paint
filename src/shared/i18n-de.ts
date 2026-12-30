@@ -2840,4 +2840,76 @@ export const DE: Record<string, string> = {
     'Der einfache Modus der Raster-App ist jetzt wirklich einfach: acht beschriftete Werkzeuge, die Farben unter dem Bild und oben „Mosaik erstellen“ (bei leerer Seite fragt es nach einem Foto). Alles andere ist im Expertenmodus – und in den Lektionen, die das Werkzeug zeigen, um das es geht.',
   'Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.':
     'Farben mischen geht im einfachen Modus jetzt mit dem Finger: In der Farbreihe auf Mischen tippen, dann auf die gewünschten Farben.',
+  'The picture to match':
+    'Das Bild zum Nachmalen',
+  'Make this picture':
+    'Mach dieses Bild nach',
+  'Show it bigger':
+    'Größer zeigen',
+  'Show me a hint':
+    'Gib mir einen Tipp',
+  'I’m done':
+    'Ich bin fertig',
+  'The picture':
+    'Das Bild',
+  'Yours':
+    'Deins',
+  'Keep painting':
+    'Weitermalen',
+  'Match it':
+    'Mal es nach',
+  'Copy the picture as well as you can. Any tool will do.':
+    'Mal das Bild so gut nach, wie du kannst. Jedes Werkzeug ist erlaubt.',
+  '{n} of 3 stars':
+    '{n} von 3 Sternen',
+  'Look here: something is missing.':
+    'Schau hier: Da fehlt etwas.',
+  'Look here: this isn’t in the picture.':
+    'Schau hier: Das ist nicht auf dem Bild.',
+  'Look here: another color belongs here.':
+    'Schau hier: Da gehört eine andere Farbe hin.',
+  'It matches! Tap “I’m done”.':
+    'Es passt! Tippe auf „Ich bin fertig“.',
+  'A good start!':
+    'Ein guter Anfang!',
+  'Nice!':
+    'Schön!',
+  'Very close!':
+    'Ganz nah dran!',
+  'It matches!':
+    'Es passt!',
+  'Your picture looks just like it.':
+    'Dein Bild sieht genauso aus.',
+  'Want to get closer? Keep painting – a hint shows you where.':
+    'Willst du noch näher heran? Mal weiter – ein Tipp zeigt dir, wo.',
+  'Flag':
+    'Flagge',
+  'Balloons':
+    'Luftballons',
+  'Flower':
+    'Blume',
+  'Sailing boat':
+    'Segelboot',
+  'Toadstool':
+    'Fliegenpilz',
+  'Mosaic fish':
+    'Mosaikfisch',
+  'Fill each part of the flag with its color.':
+    'Fülle jeden Teil der Flagge mit seiner Farbe.',
+  'Draw three balloons with Circles, then a string for each with Line.':
+    'Zeichne drei Ballons mit Kreise und dann mit Linie an jeden eine Schnur.',
+  'Make a flower from hexagons with Shapes: start in a dot and drag outwards.':
+    'Mach mit Formen eine Blume aus Sechsecken: Beginne in einem Punkt und zieh nach außen.',
+  'Fill the sky and the sea first. Then add the sun, the sail and the boat.':
+    'Fülle zuerst Himmel und Meer. Dann kommen Sonne, Segel und Boot dazu.',
+  'Color the toadstool with the Pencil, square by square. The dots stay white.':
+    'Male den Fliegenpilz mit dem Stift aus, Kästchen für Kästchen. Die Punkte bleiben weiß.',
+  'Lay a fish from tiles: fill them one by one with the Bucket.':
+    'Leg einen Fisch aus Fliesen: Fülle sie eine nach der anderen mit dem Farbeimer.',
+  'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.':
+    'Neu auf der Lektionen-Seite: Mal es nach – sechs Bilder zum Nachmalen, von der Flagge bis zum Mosaikfisch. Ein Tipp zeigt, wo deins am meisten abweicht, und bis zu drei Sterne sagen, wie nah du dran bist.',
+  'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.':
+    'Die Lektionen sind ruhiger: Während einer Lektion zeigt der Editor nur, was man zum Zeichnen braucht – keine Dateien, Modi oder Sprachen, die ablenken.',
+  'Fixed: in the raster app\'s Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson\'s finish card.':
+    'Behoben: Im einfachen Modus der Raster-App markiert die Farbreihe die gewählte Farbe und zeigt hinzugefügte Farben; „Alle Aufgaben“ schließt die Abschlusskarte einer Lektion.',
 };

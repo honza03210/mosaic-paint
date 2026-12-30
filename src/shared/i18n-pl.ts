@@ -2840,4 +2840,76 @@ export const PL: Record<string, string> = {
     'Tryb prosty aplikacji rastrowej jest teraz naprawdę prosty: osiem podpisanych narzędzi, kolory pod obrazem i tworzenie mozaiki u góry (przy pustej stronie prosi o zdjęcie). Cała reszta jest w trybie Ekspert – i w lekcjach, które pokazują omawiane narzędzie.',
   'Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.':
     'Mieszanie kolorów w trybie prostym działa palcem: stuknij Mieszaj w rzędzie kolorów, a potem wybrane kolory.',
+  'The picture to match':
+    'Obrazek do odtworzenia',
+  'Make this picture':
+    'Zrób ten obrazek',
+  'Show it bigger':
+    'Pokaż większy',
+  'Show me a hint':
+    'Pokaż podpowiedź',
+  'I’m done':
+    'Gotowe',
+  'The picture':
+    'Obrazek',
+  'Yours':
+    'Twój',
+  'Keep painting':
+    'Maluj dalej',
+  'Match it':
+    'Odtwórz obrazek',
+  'Copy the picture as well as you can. Any tool will do.':
+    'Odtwórz obrazek najlepiej, jak umiesz. Możesz użyć dowolnego narzędzia.',
+  '{n} of 3 stars':
+    '{n} z 3 gwiazdek',
+  'Look here: something is missing.':
+    'Spójrz tutaj: czegoś brakuje.',
+  'Look here: this isn’t in the picture.':
+    'Spójrz tutaj: tego nie ma na obrazku.',
+  'Look here: another color belongs here.':
+    'Spójrz tutaj: tu pasuje inny kolor.',
+  'It matches! Tap “I’m done”.':
+    'Zgadza się! Stuknij „Gotowe”.',
+  'A good start!':
+    'Dobry początek!',
+  'Nice!':
+    'Ładnie!',
+  'Very close!':
+    'Bardzo blisko!',
+  'It matches!':
+    'Zgadza się!',
+  'Your picture looks just like it.':
+    'Twój obrazek wygląda tak samo.',
+  'Want to get closer? Keep painting – a hint shows you where.':
+    'Chcesz być jeszcze bliżej? Maluj dalej – podpowiedź pokaże gdzie.',
+  'Flag':
+    'Flaga',
+  'Balloons':
+    'Balony',
+  'Flower':
+    'Kwiatek',
+  'Sailing boat':
+    'Żaglówka',
+  'Toadstool':
+    'Muchomor',
+  'Mosaic fish':
+    'Ryba z mozaiki',
+  'Fill each part of the flag with its color.':
+    'Wypełnij każdą część flagi jej kolorem.',
+  'Draw three balloons with Circles, then a string for each with Line.':
+    'Narysuj trzy balony narzędziem Koła, a do każdego sznurek narzędziem Linia.',
+  'Make a flower from hexagons with Shapes: start in a dot and drag outwards.':
+    'Ułóż kwiatek z sześciokątów narzędziem Kształty: zacznij w kropce i przeciągnij na zewnątrz.',
+  'Fill the sky and the sea first. Then add the sun, the sail and the boat.':
+    'Najpierw wypełnij niebo i morze. Potem dodaj słońce, żagiel i łódkę.',
+  'Color the toadstool with the Pencil, square by square. The dots stay white.':
+    'Pokoloruj muchomora narzędziem Ołówek, kratka po kratce. Kropki zostają białe.',
+  'Lay a fish from tiles: fill them one by one with the Bucket.':
+    'Ułóż rybę z płytek: wypełniaj je po kolei narzędziem Wiadro.',
+  'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.':
+    'Nowość na stronie z lekcjami: Odtwórz obrazek – sześć obrazków do skopiowania, od flagi po rybę z mozaiki. Podpowiedź pokazuje, gdzie twój różni się najbardziej, a do trzech gwiazdek mówi, jak blisko jesteś.',
+  'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.':
+    'Lekcje są spokojniejsze: podczas lekcji edytor pokazuje tylko to, co potrzebne do rysowania – bez plików, trybów i języków, które rozpraszają.',
+  'Fixed: in the raster app\'s Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson\'s finish card.':
+    'Naprawiono: w trybie prostym aplikacji rastrowej rząd kolorów zaznacza wybrany kolor i pokazuje dodane kolory; „Wszystkie zadania” zamyka kartę końcową lekcji.',
 };

@@ -1,5 +1,6 @@
 /* Pointer, touch (pinch to zoom), keyboard, paste and drag & drop for the raster app. */
 import type { Pt } from '../lib/geometry.ts';
+import { LESSON } from '../shared/lesson-mode.ts';
 import { $, clamp, toast, typingIn, modalOpen } from '../shared/ui.ts';
 import { imageFromPaste } from '../shared/clipboard.ts';
 import { state, on, savePrefs } from './state.ts';
@@ -154,6 +155,7 @@ function onKey(e: KeyboardEvent): void {
   if (modalOpen()) return;
   const ctrl = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
   if (ctrl) {
+    if (LESSON && 'so'.includes(k)) { e.preventDefault(); return; } // no files in a lesson
     if (k === 'z' && !e.shiftKey) undo();
     else if (k === 'y' || (k === 'z' && e.shiftKey)) redo();
     else if (k === 's') save();

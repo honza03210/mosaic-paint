@@ -4,7 +4,7 @@ import * as Colors from '../lib/colors.ts';
 import * as R from '../lib/raster.ts';
 import { kmeans } from '../lib/automosaic.ts';
 import { createPaletteUI } from '../shared/palette-ui.ts';
-import { state, savePrefs, on } from './state.ts';
+import { state, savePrefs, on, emit } from './state.ts';
 import { getImage, dctx } from './canvas.ts';
 import { commit } from './history.ts';
 import { t } from '../shared/i18n.ts';
@@ -28,6 +28,7 @@ const ui = createPaletteUI({
   save: savePrefs,
   counts: colorCounts,
   usage: (n) => t('{n} {n|pixel|pixels}', { n }),
+  rendered: () => emit('palette'),
   names: { fill: t('paint color'), stroke: t('outline color'), none: t('Transparent – paints and fills transparent pixels') },
   docColors() {
     const img = getImage();

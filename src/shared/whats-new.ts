@@ -11,6 +11,13 @@ export const VERSION = typeof __VERSION__ === 'string' ? __VERSION__ : 'dev';
 /** The releases, newest first: version, date, and what changed (English, translated when shown). */
 export const RELEASES: { version: string; date: string; items: string[] }[] = [
   {
+    version: '3.6.0', date: '2026-12-30', items: [
+      'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.',
+      'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.',
+      'Fixed: in the raster app\'s Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson\'s finish card.',
+    ],
+  },
+  {
     version: '3.5.0', date: '2026-12-30', items: [
       'The raster app’s Simple mode is really simple now: eight tools with a word on each, the colors under the picture, and Make a mosaic at the top (with an empty page, it asks for a photo). Everything else is in Expert – and in the lessons, which show the tool they teach.',
       'Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.',

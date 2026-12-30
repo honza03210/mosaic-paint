@@ -87,3 +87,9 @@ export function seeded(seed: number): () => number {
   let s = seed >>> 0;
   return () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 }
+/** Sets an option to a starting value by using its control (so the panel shows it too). */
+export function setCheck(c: Ctx, sel: string, on: boolean): void { const i = c.d.querySelector<HTMLInputElement>(sel); if (i && i.checked !== on) i.click(); }
+export function setValue(c: Ctx, sel: string, v: number): void {
+  const i = c.d.querySelector<HTMLInputElement>(sel);
+  if (i) { i.value = String(v); i.dispatchEvent(new c.w.Event('input', { bubbles: true })); }
+}

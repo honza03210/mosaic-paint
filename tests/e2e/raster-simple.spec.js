@@ -75,10 +75,23 @@ test('nothing sticks out of the side panel', async ({ page }) => {
 
 test('a lesson shows the simple editor with the tool it teaches', async ({ page }) => {
   await page.goto('learn.html');
-  await page.locator('.card').last().click();
+  await page.locator('.card:not(.puzzle)').last().click();
   const ed = page.frameLocator('#editor');
   await expect(ed.locator('[data-tool=twist]')).toBeVisible();
   await expect(ed.locator('[data-tool=twist] .tl')).toHaveText('Twist');
   await expect(ed.locator('[data-tool=clone]')).toBeHidden();
   await expect(ed.locator('#layers-section')).toBeHidden();
+});
+
+test('the color row follows the palette: the color chosen is marked, added ones appear', async ({ page }) => {
+  await open(page);
+  const kc = page.locator('#kid-colors .kc');
+  await kc.nth(7).click();
+  await expect(kc.nth(7)).toHaveClass(/active/);
+  await expect(page.locator('#kid-colors .kc.active')).toHaveCount(1);
+  const n = await kc.count();
+  await page.locator('[data-pal-setup]:visible').click();
+  await page.locator('#dlg-palsetup .ps-text').fill('#010203');
+  await page.locator('#dlg-palsetup .ps-ok').click();
+  await expect(kc).toHaveCount(n + 1);
 });

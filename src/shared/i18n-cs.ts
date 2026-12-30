@@ -2840,4 +2840,76 @@ export const CS: Record<string, string> = {
     'Jednoduchý režim rastrové aplikace je teď opravdu jednoduchý: osm nástrojů s popiskem, barvy pod obrázkem a nahoře Vytvořit mozaiku (na prázdné stránce si řekne o fotku). Všechno ostatní je v režimu Expert – a v lekcích, které ukážou nástroj, který učí.',
   'Mixing colors in Simple mode works with a finger: tap Mix in the color row, then the colors you want.':
     'Míchání barev v jednoduchém režimu funguje i prstem: klepněte na Míchat v řadě barev a pak na barvy, které chcete.',
+  'The picture to match':
+    'Obrázek, který napodobuješ',
+  'Make this picture':
+    'Udělej tenhle obrázek',
+  'Show it bigger':
+    'Ukázat větší',
+  'Show me a hint':
+    'Napověz mi',
+  'I’m done':
+    'Mám hotovo',
+  'The picture':
+    'Obrázek',
+  'Yours':
+    'Tvůj',
+  'Keep painting':
+    'Malovat dál',
+  'Match it':
+    'Namaluj to stejně',
+  'Copy the picture as well as you can. Any tool will do.':
+    'Napodob obrázek, jak nejlíp umíš. Můžeš použít kterýkoli nástroj.',
+  '{n} of 3 stars':
+    '{n} ze 3 hvězdiček',
+  'Look here: something is missing.':
+    'Podívej se sem: něco tu chybí.',
+  'Look here: this isn’t in the picture.':
+    'Podívej se sem: tohle na obrázku není.',
+  'Look here: another color belongs here.':
+    'Podívej se sem: patří sem jiná barva.',
+  'It matches! Tap “I’m done”.':
+    'Je to stejné! Klepni na „Mám hotovo“.',
+  'A good start!':
+    'Dobrý začátek!',
+  'Nice!':
+    'Pěkné!',
+  'Very close!':
+    'Skoro stejné!',
+  'It matches!':
+    'Je to stejné!',
+  'Your picture looks just like it.':
+    'Tvůj obrázek vypadá úplně stejně.',
+  'Want to get closer? Keep painting – a hint shows you where.':
+    'Chceš se přiblížit ještě víc? Maluj dál – nápověda ti ukáže kde.',
+  'Flag':
+    'Vlajka',
+  'Balloons':
+    'Balónky',
+  'Flower':
+    'Kytka',
+  'Sailing boat':
+    'Plachetnice',
+  'Toadstool':
+    'Muchomůrka',
+  'Mosaic fish':
+    'Mozaiková ryba',
+  'Fill each part of the flag with its color.':
+    'Vybarvi každou část vlajky její barvou.',
+  'Draw three balloons with Circles, then a string for each with Line.':
+    'Nakresli tři balónky nástrojem Kruhy a ke každému provázek nástrojem Čára.',
+  'Make a flower from hexagons with Shapes: start in a dot and drag outwards.':
+    'Slož kytku ze šestiúhelníků nástrojem Tvary: začni v tečce a táhni ven.',
+  'Fill the sky and the sea first. Then add the sun, the sail and the boat.':
+    'Nejdřív vybarvi nebe a moře. Pak přidej slunce, plachtu a loď.',
+  'Color the toadstool with the Pencil, square by square. The dots stay white.':
+    'Vybarvi muchomůrku nástrojem Tužka, čtvereček po čtverečku. Tečky zůstanou bílé.',
+  'Lay a fish from tiles: fill them one by one with the Bucket.':
+    'Slož rybu z dlaždic: vybarvuj je jednu po druhé nástrojem Kbelík.',
+  'New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.':
+    'Novinka na stránce s lekcemi: Namaluj to stejně – šest obrázků k napodobení, od vlajky po mozaikovou rybu. Nápověda ukáže, kde se váš liší nejvíc, a až tři hvězdičky řeknou, jak blízko jste.',
+  'Lessons are calmer: during a lesson the editor shows only what drawing needs – no files, modes or languages to wander off to.':
+    'Lekce jsou klidnější: během lekce editor ukazuje jen to, co je potřeba ke kreslení – žádné soubory, režimy ani jazyky, ke kterým by se dalo zatoulat.',
+  'Fixed: in the raster app\'s Simple mode the color row marks the color you chose and shows added colors; “All tasks” closes a lesson\'s finish card.':
+    'Opraveno: v jednoduchém režimu rastrové aplikace řada barev označí vybranou barvu a ukáže přidané barvy; „Všechny úkoly“ zavře závěrečnou kartu lekce.',
 };
