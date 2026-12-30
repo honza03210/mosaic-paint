@@ -2906,6 +2906,10 @@ export const SK: Record<string, string> = {
     'Vyfarbi muchotrávku nástrojom Ceruzka, štvorček po štvorčeku. Bodky ostanú biele.',
   'Lay a fish from tiles: fill them one by one with the Bucket.':
     'Zlož rybu z dlaždíc: vyfarbuj ich jednu po druhej nástrojom Vedro.',
+  'Polygon':
+    'Mnohouholník',
+  'Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.':
+    'Režim Expert: nechaj myš chvíľu na nástrojoch a lišta sa rozbalí a ukáže ich názvy. Rozbalí sa cez obrázok, takže sa nič neposunie.',
   'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.':
     'Opravené: prepínač Vektor | Raster je aj v jednoduchom režime vektorovej aplikácie, takže sa dá prejsť do rastrovej a späť.',
   'Fixed: going to the other app right after drawing no longer loses the last stroke.':

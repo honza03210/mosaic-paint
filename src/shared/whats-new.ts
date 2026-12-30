@@ -11,6 +11,11 @@ export const VERSION = typeof __VERSION__ === 'string' ? __VERSION__ : 'dev';
 /** The releases, newest first: version, date, and what changed (English, translated when shown). */
 export const RELEASES: { version: string; date: string; items: string[] }[] = [
   {
+    version: '3.7.0', date: '2026-12-30', items: [
+      'Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.',
+    ],
+  },
+  {
     version: '3.6.1', date: '2026-12-30', items: [
       'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.',
       'Fixed: going to the other app right after drawing no longer loses the last stroke.',

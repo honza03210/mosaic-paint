@@ -2906,6 +2906,10 @@ export const CS: Record<string, string> = {
     'Vybarvi muchomůrku nástrojem Tužka, čtvereček po čtverečku. Tečky zůstanou bílé.',
   'Lay a fish from tiles: fill them one by one with the Bucket.':
     'Slož rybu z dlaždic: vybarvuj je jednu po druhé nástrojem Kbelík.',
+  'Polygon':
+    'Mnohoúhelník',
+  'Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.':
+    'Režim Expert: nech myš chvíli na nástrojích a lišta se rozbalí a ukáže jejich názvy. Rozbalí se přes obrázek, takže se nic neposune.',
   'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.':
     'Opraveno: přepínač Vektor | Rastr je i v jednoduchém režimu vektorové aplikace, takže se dá přejít do rastrové a zpátky.',
   'Fixed: going to the other app right after drawing no longer loses the last stroke.':

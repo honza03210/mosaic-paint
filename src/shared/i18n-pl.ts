@@ -2906,6 +2906,10 @@ export const PL: Record<string, string> = {
     'Pokoloruj muchomora narzędziem Ołówek, kratka po kratce. Kropki zostają białe.',
   'Lay a fish from tiles: fill them one by one with the Bucket.':
     'Ułóż rybę z płytek: wypełniaj je po kolei narzędziem Wiadro.',
+  'Polygon':
+    'Wielokąt',
+  'Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.':
+    'Tryb Ekspert: zatrzymaj mysz na narzędziach, a pasek się rozwinie i pokaże ich nazwy. Rozwija się nad obrazkiem, więc nic się nie przesuwa.',
   'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.':
     'Naprawiono: przełącznik Wektor | Raster jest też w trybie prostym aplikacji wektorowej, więc można przejść do rastrowej i z powrotem.',
   'Fixed: going to the other app right after drawing no longer loses the last stroke.':

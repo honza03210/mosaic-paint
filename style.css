@@ -111,6 +111,15 @@ body:not([data-mode=simple]) .simple-only { display: none !important; }
 #tools #btn-hand::before { content: ''; position: absolute; left: 4px; right: 4px; top: -6px; border-top: 1px solid var(--border); }
 #tools #btn-hand svg { fill: currentColor; }
 #tools .tl { display: none; }
+/* Expert, with a mouse or the keyboard: the bar opens over the picture to show the tools' names. It waits a moment,
+   so passing across it doesn't open it, and closes at once, out of the way of a stroke; the picture stays where it is (the margin takes back the added width). */
+@media (hover: hover) and (pointer: fine) and (min-width: 901px) {
+  body:not([data-mode=simple]) #tools { --open: 170px; position: relative; z-index: 20; }
+  body:not([data-mode=simple]) #tools button { width: 100%; grid-template-columns: 36px minmax(0, 1fr); }
+  body:not([data-mode=simple]) #tools .tl { display: block; justify-self: stretch; padding-left: 4px; overflow: hidden; white-space: nowrap; text-align: left; visibility: hidden; }
+  body:not([data-mode=simple]) #tools:is(:hover, :has(:focus-visible)) { width: var(--open); margin-right: calc(50px - var(--open)); box-shadow: 6px 0 18px rgb(20 33 74 / .16); transition: width .14s ease-out .25s, margin-right .14s ease-out .25s, box-shadow .14s .25s; }
+  body:not([data-mode=simple]) #tools:is(:hover, :has(:focus-visible)) .tl { visibility: visible; transition: visibility 0s .25s; }
+}
 /* its few commands need no menus */
 body.app-vector[data-mode=simple] .menu, body.app-vector[data-mode=simple] .menu-pop { display: contents; }
 body.app-vector[data-mode=simple] .menu-btn { display: none; }

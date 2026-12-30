@@ -1454,6 +1454,8 @@
     "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Nejdřív vybarvi nebe a moře. Pak přidej slunce, plachtu a loď.",
     "Color the toadstool with the Pencil, square by square. The dots stay white.": "Vybarvi muchomůrku nástrojem Tužka, čtvereček po čtverečku. Tečky zůstanou bílé.",
     "Lay a fish from tiles: fill them one by one with the Bucket.": "Slož rybu z dlaždic: vybarvuj je jednu po druhé nástrojem Kbelík.",
+    "Polygon": "Mnohoúhelník",
+    "Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.": "Režim Expert: nech myš chvíli na nástrojích a lišta se rozbalí a ukáže jejich názvy. Rozbalí se přes obrázek, takže se nic neposune.",
     "Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.": "Opraveno: přepínač Vektor | Rastr je i v jednoduchém režimu vektorové aplikace, takže se dá přejít do rastrové a zpátky.",
     "Fixed: going to the other app right after drawing no longer loses the last stroke.": "Opraveno: když hned po kreslení přejdeš do druhé aplikace, poslední tah se už neztratí.",
     "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Novinka na stránce s lekcemi: Namaluj to stejně – šest obrázků k napodobení, od vlajky po mozaikovou rybu. Nápověda ukáže, kde se váš liší nejvíc, a až tři hvězdičky řeknou, jak blízko jste.",
@@ -2916,6 +2918,8 @@
     "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Fülle zuerst Himmel und Meer. Dann kommen Sonne, Segel und Boot dazu.",
     "Color the toadstool with the Pencil, square by square. The dots stay white.": "Male den Fliegenpilz mit dem Stift aus, Kästchen für Kästchen. Die Punkte bleiben weiß.",
     "Lay a fish from tiles: fill them one by one with the Bucket.": "Leg einen Fisch aus Fliesen: Fülle sie eine nach der anderen mit dem Farbeimer.",
+    "Polygon": "Vieleck",
+    "Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.": "Expertenmodus: Bleibt die Maus kurz auf den Werkzeugen, klappt die Leiste auf und zeigt ihre Namen. Sie öffnet sich über dem Bild, es verschiebt sich also nichts.",
     "Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.": "Behoben: Den Umschalter Vektor | Raster gibt es jetzt auch im einfachen Modus der Vektor-App – so kommt man zur Raster-App und zurück.",
     "Fixed: going to the other app right after drawing no longer loses the last stroke.": "Behoben: Wer gleich nach dem Zeichnen in die andere App wechselt, verliert den letzten Strich nicht mehr.",
     "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Neu auf der Lektionen-Seite: Mal es nach – sechs Bilder zum Nachmalen, von der Flagge bis zum Mosaikfisch. Ein Tipp zeigt, wo deins am meisten abweicht, und bis zu drei Sterne sagen, wie nah du dran bist.",
@@ -4378,6 +4382,8 @@
     "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Najprv vyfarbi oblohu a more. Potom pridaj slnko, plachtu a loď.",
     "Color the toadstool with the Pencil, square by square. The dots stay white.": "Vyfarbi muchotrávku nástrojom Ceruzka, štvorček po štvorčeku. Bodky ostanú biele.",
     "Lay a fish from tiles: fill them one by one with the Bucket.": "Zlož rybu z dlaždíc: vyfarbuj ich jednu po druhej nástrojom Vedro.",
+    "Polygon": "Mnohouholník",
+    "Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.": "Režim Expert: nechaj myš chvíľu na nástrojoch a lišta sa rozbalí a ukáže ich názvy. Rozbalí sa cez obrázok, takže sa nič neposunie.",
     "Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.": "Opravené: prepínač Vektor | Raster je aj v jednoduchom režime vektorovej aplikácie, takže sa dá prejsť do rastrovej a späť.",
     "Fixed: going to the other app right after drawing no longer loses the last stroke.": "Opravené: keď hneď po kreslení prejdeš do druhej aplikácie, posledný ťah sa už nestratí.",
     "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Novinka na stránke s lekciami: Namaľuj to rovnako – šesť obrázkov na napodobnenie, od vlajky po mozaikovú rybu. Nápoveda ukáže, kde sa váš líši najviac, a až tri hviezdičky povedia, ako blízko ste.",
@@ -5840,6 +5846,8 @@
     "Fill the sky and the sea first. Then add the sun, the sail and the boat.": "Najpierw wypełnij niebo i morze. Potem dodaj słońce, żagiel i łódkę.",
     "Color the toadstool with the Pencil, square by square. The dots stay white.": "Pokoloruj muchomora narzędziem Ołówek, kratka po kratce. Kropki zostają białe.",
     "Lay a fish from tiles: fill them one by one with the Bucket.": "Ułóż rybę z płytek: wypełniaj je po kolei narzędziem Wiadro.",
+    "Polygon": "Wielokąt",
+    "Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.": "Tryb Ekspert: zatrzymaj mysz na narzędziach, a pasek się rozwinie i pokaże ich nazwy. Rozwija się nad obrazkiem, więc nic się nie przesuwa.",
     "Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.": "Naprawiono: przełącznik Wektor | Raster jest też w trybie prostym aplikacji wektorowej, więc można przejść do rastrowej i z powrotem.",
     "Fixed: going to the other app right after drawing no longer loses the last stroke.": "Naprawiono: przejście do drugiej aplikacji zaraz po rysowaniu nie gubi już ostatniej kreski.",
     "New on the lessons page: Match it – six pictures to copy, from a flag to a mosaic fish. A hint shows where yours differs most, and up to three stars say how close you are.": "Nowość na stronie z lekcjami: Odtwórz obrazek – sześć obrazków do skopiowania, od flagi po rybę z mozaiki. Podpowiedź pokazuje, gdzie twój różni się najbardziej, a do trzech gwiazdek mówi, jak blisko jesteś.",
@@ -15936,8 +15944,15 @@ ${sections.join("\n")}
   }
 
   // src/shared/whats-new.ts
-  var VERSION = true ? "3.6.1" : "dev";
+  var VERSION = true ? "3.7.0" : "dev";
   var RELEASES = [
+    {
+      version: "3.7.0",
+      date: "2026-12-30",
+      items: [
+        "Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves."
+      ]
+    },
     {
       version: "3.6.1",
       date: "2026-12-30",

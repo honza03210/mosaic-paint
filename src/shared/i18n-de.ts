@@ -2906,6 +2906,10 @@ export const DE: Record<string, string> = {
     'Male den Fliegenpilz mit dem Stift aus, Kästchen für Kästchen. Die Punkte bleiben weiß.',
   'Lay a fish from tiles: fill them one by one with the Bucket.':
     'Leg einen Fisch aus Fliesen: Fülle sie eine nach der anderen mit dem Farbeimer.',
+  'Polygon':
+    'Vieleck',
+  'Expert mode: rest the mouse on the tools and the bar opens to show their names. It opens over the picture, so nothing moves.':
+    'Expertenmodus: Bleibt die Maus kurz auf den Werkzeugen, klappt die Leiste auf und zeigt ihre Namen. Sie öffnet sich über dem Bild, es verschiebt sich also nichts.',
   'Fixed: the vector app’s Simple mode has the Vector | Raster switch too, so you can go to the raster app and back.':
     'Behoben: Den Umschalter Vektor | Raster gibt es jetzt auch im einfachen Modus der Vektor-App – so kommt man zur Raster-App und zurück.',
   'Fixed: going to the other app right after drawing no longer loses the last stroke.':
